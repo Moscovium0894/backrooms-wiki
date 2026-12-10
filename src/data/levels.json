@@ -1,7 +1,7 @@
 {
  "$meta": {
   "count": 46,
-  "fetchedAt": "2026-12-09T17:34:45+00:00",
+  "fetchedAt": "2026-12-10T19:07:45+00:00",
   "license": "CC BY-SA 3.0",
   "source": "https://escapethebackrooms.fandom.com"
  },
@@ -4623,7 +4623,7 @@
    "walkthroughHtml": "<h3>Part 1: The Van</h3>\n<p>Once you get to the Layer from <a href=\"#APP#/levels/level-55-1/\">Level 55.1</a>, you must have a <a href=\"#APP#/items/camera/\">Camera</a> with you, and you must find a Damaged Van in the Level. Once you find it, take a Picture of it and the Photo on the <a href=\"#APP#/items/camera/\">Camera</a> will change to the <a href=\"#APP#/entities/bacteria/\">Bacteria</a>.\n</p>\n<h3>Part 2: The Bacteria</h3>\n<p>Once you've taken a Photo of the Van, you must take a Photo of the <a href=\"#APP#/entities/bacteria/\">Bacteria</a>. A good way of doing this is by getting the <a href=\"#APP#/entities/bacteria/\">Bacteria</a> to spot you and hide in a Locker. When the <a href=\"#APP#/entities/bacteria/\">Bacteria</a> walks away, get out of the Locker and get a Photo of it. Once you have taken a Photo of the <a href=\"#APP#/entities/bacteria/\">Bacteria</a>, you can go to the <a href=\"#APP#/levels/level-0-11/\">Level 0.11</a> Layer to continue <a href=\"#APP#/levels/level-55-1/\">Level 55.1</a>.\n</p>"
   },
   {
-   "appearanceHtml": "<p>██25 appears to be a modern looking location with a room full of doors and windows, and an area with a sloped gate that leads up to another area and a message that reads \"Relax You're Here Forever\".\n</p>",
+   "appearanceHtml": "<p>Level 298 appears to be an outside environment at night with a red sky, snow covering the ground, trees, and a gas station within the snowy fields.\n</p>",
    "difficulty": null,
    "difficultyLabel": "Unknown",
    "entities": [],
@@ -4632,7 +4632,87 @@
    "exitsRaw": "N/A",
    "extraSections": [
     {
-     "html": "<h3>Added in</h3>\n\tN/A (Apart of the \"After Party Update\")\n\n\t\t<h3>Made in Devlog</h3>\n\tN/A",
+     "html": "<h3>Added in</h3>\n\tAfter Party Update (Upcoming update releasing on December 17th)\n\n\t\t<h3>Made in Devlog</h3>\n\tN/A",
+     "title": "Production"
+    },
+    {
+     "html": "<p>N/A\n</p>",
+     "title": "Mission"
+    },
+    {
+     "html": "<p>N/A\n</p>",
+     "title": "Items"
+    },
+    {
+     "html": "<p>N/A\n</p>",
+     "title": "Entities"
+    },
+    {
+     "html": "<p>N/A\n</p>",
+     "title": "Objects"
+    },
+    {
+     "html": "<h3>Entrances</h3>\n<ul><li>N/A</li></ul>\n<h3>Exits</h3>\n<ul><li>N/A</li></ul>",
+     "title": "Entrances & Exits"
+    },
+    {
+     "html": "<table>\n<tbody><tr>\n<th><b>Date</b>\n</th>\n<th><b>Origin</b>\n</th>\n<th><b>Image</b>\n</th>\n<th><b>Description</b>\n</th>\n<th><b>Source</b>\n</th></tr>\n<tr>\n<td>November 13, 2026\n</td>\n<td>NEW LEVEL TEASERS -  After Party Update Steam post\n</td>\n<td><img src=\"#IMG#/images/levels/level-298/body-2.png\" alt=\"NEW LEVEL TEASERS - After Party Update\" width=\"272\" height=\"151\">\n</td>\n<td>The level was revealed for the first time with three pictures under the name \"████████ Winter ████████\", and the reveal that it will be apart of the \"After Party Update\".\n</td>\n<td><a href=\"https://store.steampowered.com/news/app/1943950/view/684144535690806175\" rel=\"noopener nofollow\" target=\"_blank\">Post (Steam)</a>\n</td></tr>\n<tr>\n<td>November 14th, 2026\n</td>\n<td><a href=\"https://www.tiktok.com/@escapethebackroomsgame\" rel=\"noopener nofollow\" target=\"_blank\">Escape the Backrooms TikTok account</a>\n</td>\n<td>N/A\n</td>\n<td>A look at a concrete interior with what appears to be a map of the level with red lights on it, a note, and a fireplace are shown.\n</td>\n<td><a href=\"https://www.tiktok.com/@escapethebackroomsgame/video/7707710669835062550\" rel=\"noopener nofollow\" target=\"_blank\">Video (TikTok)</a>\n</td></tr>\n<tr>\n<td>November 17th, 2026\n</td>\n<td><a href=\"https://www.tiktok.com/@escapethebackroomsgame\" rel=\"noopener nofollow\" target=\"_blank\">Escape the Backrooms TikTok account</a>\n</td>\n<td>N/A\n</td>\n<td>New footage of the level is shown throughout the video. The video caption reads \"M.E.G has recieved a new transmission, picking up Level [REDACTED] More information to follow\".\n</td>\n<td><a href=\"https://www.tiktok.com/@escapethebackroomsgame/video/7709164943450328342\" rel=\"noopener nofollow\" target=\"_blank\">Video (TikTok)</a>\n</td></tr>\n<tr>\n<td>November 28th, 2026\n</td>\n<td><a href=\"https://www.tiktok.com/@escapethebackroomsgame\" rel=\"noopener nofollow\" target=\"_blank\">Escape the Backrooms TikTok account</a>\n</td>\n<td>N/A\n</td>\n<td>New footage of the level is shown throughout the video with a caption in the video that reads \"it's winter in the backrooms\". The video caption reads \"get your big coat, winter is coming\".\n</td>\n<td><a href=\"https://www.tiktok.com/@escapethebackroomsgame/video/7712873149586590998\" rel=\"noopener nofollow\" target=\"_blank\">Video (TikTok)</a>\n</td></tr>\n<tr>\n<td>December 8th, 2026\n</td>\n<td><a href=\"https://www.tiktok.com/@escapethebackroomsgame\" rel=\"noopener nofollow\" target=\"_blank\">Escape the Backrooms TikTok account</a>\n</td>\n<td>N/A\n</td>\n<td>A fireplace in the level is seen throughout the video with a caption in the video that reads \"come relax by the Backrooms fireplace\" that fades out 9 seconds in. The video caption reads \"the nights are drawing in, come get cosy in the backrooms\".\n</td>\n<td><a href=\"https://www.tiktok.com/@escapethebackroomsgame/video/7715110268656815382\" rel=\"noopener nofollow\" target=\"_blank\">Video (TikTok)</a>\n</td></tr>\n<tr>\n<td>December 9th, 2026\n</td>\n<td><a href=\"https://www.tiktok.com/@escapethebackroomsgame\" rel=\"noopener nofollow\" target=\"_blank\">Escape the Backrooms TikTok account</a>\n</td>\n<td>N/A\n</td>\n<td>The release date of the update the level is going to be apart of is revealed along with the level's name revealed to be Winter Playpark, footage of an area in the forest with a lamppost on a seat, and the caption \"DON'T GET LOST IN WINTER PLAYPARK\".\n</td>\n<td><a href=\"https://www.tiktok.com/@escapethebackroomsgame/video/7717325978220891414\" rel=\"noopener nofollow\" target=\"_blank\">Video (TikTok)</a>\n</td></tr></tbody></table>",
+     "title": "History"
+    },
+    {
+     "html": "<h3>The level</h3>\n<ul><li>A look at the gas station of the level from a closer angle can be seen on the cover of the Steam post where the level was announced.</li></ul>\n<h3>Production facts</h3>\n<ul><li>All three of the level teasers from the Steam post where the level was announced have a unreal engine error message at the top left corner.</li></ul>\n<h3>Inspiration</h3>\n<ul><li>This level is based on the Backrooms level \"<a href=\"https://backrooms-wiki.wikidot.com/level-298\" rel=\"noopener nofollow\" target=\"_blank\">Level 298: Winter Playpark</a>\" from the Backrooms wikidot.\n<ul><li>The name Level 298 first appeared on the Lost in Transit cosmetic from the Character Select on a box.</li></ul></li></ul>",
+     "title": "Trivia"
+    }
+   ],
+   "hazards": [],
+   "id": "level-298",
+   "images": [
+    {
+     "file": "levels/level-298/hero.webp",
+     "height": 450,
+     "role": "hero",
+     "sourceFile": "File:████████ Winter ████████ Teaser GIF 2.gif",
+     "width": 800
+    },
+    {
+     "file": "levels/level-298/thumb.webp",
+     "height": 180,
+     "role": "thumb",
+     "sourceFile": "File:████████ Winter ████████ Teaser GIF 2.gif",
+     "width": 320
+    },
+    {
+     "file": "levels/level-298/body-2.png",
+     "height": 151,
+     "role": "body",
+     "sourceFile": "File:NEW LEVEL TEASERS - After Party Update.png",
+     "width": 272
+    }
+   ],
+   "items": [],
+   "kind": "upcoming",
+   "leadHtml": "<b>\"Then I suggest looking away because this is what it looks like in-game.\"</b>\n<p>This page is about an upcoming addition to Escape the Backrooms and contains spoilers, so be warned!<b></b>\n</p>",
+   "name": "Level 298",
+   "order": null,
+   "part": null,
+   "sanity": null,
+   "secretParentId": null,
+   "sourceUrl": "https://escapethebackrooms.fandom.com/wiki/Level_298",
+   "subtitle": "Winter Playpark",
+   "summary": "Level 298 appears to be an outside environment at night with a red sky, snow covering the ground, trees, and a gas station within the snowy fields.",
+   "walkthroughHtml": null
+  },
+  {
+   "appearanceHtml": "<p>Level B25 appears to be a modern fancy looking location with chairs, plants, a pool, and other various locations.\n</p>",
+   "difficulty": null,
+   "difficultyLabel": "Unknown",
+   "entities": [],
+   "entrances": [],
+   "exits": [],
+   "exitsRaw": "N/A",
+   "extraSections": [
+    {
+     "html": "<h3>Added in</h3>\n\tAfter Party Update (Upcoming update releasing on December 17th)\n\n\t\t<h3>Made in Devlog</h3>\n\tN/A",
      "title": "Production"
     },
     {
@@ -4656,33 +4736,33 @@
      "title": "Entrances & Exits"
     },
     {
-     "html": "<table>\n<tbody><tr>\n<th><b>Date</b>\n</th>\n<th><b>Origin</b>\n</th>\n<th><b>Image</b>\n</th>\n<th><b>Description</b>\n</th>\n<th><b>Source</b>\n</th></tr>\n<tr>\n<td>November 13, 2026\n</td>\n<td>NEW LEVEL TEASERS -  After Party Update Steam post\n</td>\n<td><img src=\"#IMG#/images/levels/full-block-full-block-25/body-2.png\" alt=\"NEW LEVEL TEASERS - After Party Update\" width=\"272\" height=\"151\">\n</td>\n<td>The level was revealed for the first time with two pictures, and the reveal that it will be apart of the \"After Party Update\".\n</td>\n<td><a href=\"https://store.steampowered.com/news/app/1943950/view/684144535690806175\" rel=\"noopener nofollow\" target=\"_blank\">Post (Steam)</a>\n</td></tr></tbody></table>",
+     "html": "<table>\n<tbody><tr>\n<th><b>Date</b>\n</th>\n<th><b>Origin</b>\n</th>\n<th><b>Image</b>\n</th>\n<th><b>Description</b>\n</th>\n<th><b>Source</b>\n</th></tr>\n<tr>\n<td>November 13, 2026\n</td>\n<td>NEW LEVEL TEASERS -  After Party Update Steam post\n</td>\n<td><img src=\"#IMG#/images/levels/level-b25/body-2.png\" alt=\"NEW LEVEL TEASERS - After Party Update\" width=\"272\" height=\"151\">\n</td>\n<td>The level was revealed for the first time with two pictures under the name \"██25\", and the reveal that it will be apart of the \"After Party Update\".\n</td>\n<td><a href=\"https://store.steampowered.com/news/app/1943950/view/684144535690806175\" rel=\"noopener nofollow\" target=\"_blank\">Post (Steam)</a>\n</td></tr>\n<tr>\n<td>November 14th, 2026\n</td>\n<td><a href=\"https://www.tiktok.com/@escapethebackroomsgame\" rel=\"noopener nofollow\" target=\"_blank\">Escape the Backrooms TikTok account</a>\n</td>\n<td>N/A\n</td>\n<td>A look at a room with a computer and a \"Relax You're Here Forever\" message are shown.\n</td>\n<td><a href=\"https://www.tiktok.com/@escapethebackroomsgame/video/7707710669835062550\" rel=\"noopener nofollow\" target=\"_blank\">Video (TikTok)</a>\n</td></tr>\n<tr>\n<td>November 24th, 2026\n</td>\n<td><a href=\"https://www.tiktok.com/@escapethebackroomsgame\" rel=\"noopener nofollow\" target=\"_blank\">Escape the Backrooms TikTok account</a>\n</td>\n<td>N/A\n</td>\n<td>New footage of the level is shown throughout the video. The video caption reads \"we all have our loops...\".\n</td>\n<td><a href=\"https://www.tiktok.com/@escapethebackroomsgame/video/7710289558679620886\" rel=\"noopener nofollow\" target=\"_blank\">Video (TikTok)</a>\n</td></tr>\n<tr>\n<td>December 9th, 2026\n</td>\n<td><a href=\"https://www.tiktok.com/@escapethebackroomsgame\" rel=\"noopener nofollow\" target=\"_blank\">Escape the Backrooms TikTok account</a>\n</td>\n<td>N/A\n</td>\n<td>The release date of the update the level is going to be apart of is revealed along with footage of the houses area opening into <a href=\"#APP#/levels/the-afterparty/\">The Afterparty</a> at the beginning, the level's name revealed to be Level B25, footage of a big room with a bunch of chairs and plants, and the caption \"TAKE A SEAT IN LEVEL B25\".\n</td>\n<td><a href=\"https://www.tiktok.com/@escapethebackroomsgame/video/7717325978220891414\" rel=\"noopener nofollow\" target=\"_blank\">Video (TikTok)</a>\n</td></tr></tbody></table>",
      "title": "History"
     },
     {
-     "html": "<h3>The level</h3>\n<ul><li>A look at the doors room of the level from another angle can be seen on the cover of the Steam post where the level was announced, which reveals that there's a pool in the middle of it.</li></ul>",
+     "html": "<h3>The level</h3>\n<ul><li>Various messages seen throughout the level, the currently known ones include \"Relax You're Here Forever\", and \"Same Furniture Different Reality.\" on a framed picture.</li>\n<li>A look at the doors room of the level from another angle can be seen on the cover of the Steam post where the level was announced, which reveals that there's a pool in the middle of it.</li></ul>",
      "title": "Trivia"
     }
    ],
    "hazards": [],
-   "id": "full-block-full-block-25",
+   "id": "level-b25",
    "images": [
     {
-     "file": "levels/full-block-full-block-25/hero.webp",
+     "file": "levels/level-b25/hero.webp",
      "height": 450,
      "role": "hero",
      "sourceFile": "File:██25 Teaser GIF 2.gif",
      "width": 800
     },
     {
-     "file": "levels/full-block-full-block-25/thumb.webp",
+     "file": "levels/level-b25/thumb.webp",
      "height": 180,
      "role": "thumb",
      "sourceFile": "File:██25 Teaser GIF 2.gif",
      "width": 320
     },
     {
-     "file": "levels/full-block-full-block-25/body-2.png",
+     "file": "levels/level-b25/body-2.png",
      "height": 151,
      "role": "body",
      "sourceFile": "File:NEW LEVEL TEASERS - After Party Update.png",
@@ -4692,94 +4772,14 @@
    "items": [],
    "kind": "upcoming",
    "leadHtml": "<b>\"Then I suggest looking away because this is what it looks like in-game.\"</b>\n<p>This page is about an upcoming addition to Escape the Backrooms and contains spoilers, so be warned!<b></b>\n</p>",
-   "name": "██25",
+   "name": "Level B25",
    "order": null,
    "part": null,
    "sanity": null,
    "secretParentId": null,
-   "sourceUrl": "https://escapethebackrooms.fandom.com/wiki/██25",
+   "sourceUrl": "https://escapethebackrooms.fandom.com/wiki/Level_B25",
    "subtitle": null,
-   "summary": "██25 appears to be a modern looking location with a room full of doors and windows, and an area with a sloped gate that leads up to another area and a message that reads \"Relax You're Here Forever\".",
-   "walkthroughHtml": null
-  },
-  {
-   "appearanceHtml": "<p>████████ Winter ████████ appears to be an outside environment at night with a red sky, snow covering the ground, and a gas station within the snowy fields.\n</p>",
-   "difficulty": null,
-   "difficultyLabel": "Unknown",
-   "entities": [],
-   "entrances": [],
-   "exits": [],
-   "exitsRaw": "N/A",
-   "extraSections": [
-    {
-     "html": "<h3>Added in</h3>\n\tN/A (Apart of the \"After Party Update\")\n\n\t\t<h3>Made in Devlog</h3>\n\tN/A",
-     "title": "Production"
-    },
-    {
-     "html": "<p>N/A\n</p>",
-     "title": "Mission"
-    },
-    {
-     "html": "<p>N/A\n</p>",
-     "title": "Items"
-    },
-    {
-     "html": "<p>N/A\n</p>",
-     "title": "Entities"
-    },
-    {
-     "html": "<p>N/A\n</p>",
-     "title": "Objects"
-    },
-    {
-     "html": "<h3>Entrances</h3>\n<ul><li>N/A</li></ul>\n<h3>Exits</h3>\n<ul><li>N/A</li></ul>",
-     "title": "Entrances & Exits"
-    },
-    {
-     "html": "<table>\n<tbody><tr>\n<th><b>Date</b>\n</th>\n<th><b>Origin</b>\n</th>\n<th><b>Image</b>\n</th>\n<th><b>Description</b>\n</th>\n<th><b>Source</b>\n</th></tr>\n<tr>\n<td>November 13, 2026\n</td>\n<td>NEW LEVEL TEASERS -  After Party Update Steam post\n</td>\n<td><img src=\"#IMG#/images/levels/full-block-full-block-full-block-full-block-full-block-full-block-full-block-full-block-winter-full-block-full-block-full-block-full-block-full-block-full-block-full-block-full-block/body-2.png\" alt=\"NEW LEVEL TEASERS - After Party Update\" width=\"272\" height=\"151\">\n</td>\n<td>The level was revealed for the first time with three pictures, and the reveal that it will be apart of the \"After Party Update\".\n</td>\n<td><a href=\"https://store.steampowered.com/news/app/1943950/view/684144535690806175\" rel=\"noopener nofollow\" target=\"_blank\">Post (Steam)</a>\n</td></tr></tbody></table>",
-     "title": "History"
-    },
-    {
-     "html": "<h3>The level</h3>\n<ul><li>A look at the gas station of the level from a closer angle can be seen on the cover of the Steam post where the level was announced.</li></ul>\n<h3>Production facts</h3>\n<ul><li>All three of the level teasers from the Steam post where the level was announced have a unreal engine error message at the top left corner.</li></ul>\n<h3>Inspiration</h3>\n<ul><li>It seems that this level is based on the Backrooms level \"<a href=\"https://backrooms-wiki.wikidot.com/level-298\" rel=\"noopener nofollow\" target=\"_blank\">Level 298: Winter Playpark</a>\" from the Backrooms wikidot.\n<ul><li>What proves this even further is the number of redacted boxes in the revealed name of the level matches the number of characters the full name of Level 298 has.</li>\n<li>The name Level 298 first appeared on the Lost in Transit cosmetic from the Character Select on a box.</li></ul></li></ul>",
-     "title": "Trivia"
-    }
-   ],
-   "hazards": [],
-   "id": "full-block-full-block-full-block-full-block-full-block-full-block-full-block-full-block-winter-full-block-full-block-full-block-full-block-full-block-full-block-full-block-full-block",
-   "images": [
-    {
-     "file": "levels/full-block-full-block-full-block-full-block-full-block-full-block-full-block-full-block-winter-full-block-full-block-full-block-full-block-full-block-full-block-full-block-full-block/hero.webp",
-     "height": 450,
-     "role": "hero",
-     "sourceFile": "File:████████ Winter ████████ Teaser GIF 2.gif",
-     "width": 800
-    },
-    {
-     "file": "levels/full-block-full-block-full-block-full-block-full-block-full-block-full-block-full-block-winter-full-block-full-block-full-block-full-block-full-block-full-block-full-block-full-block/thumb.webp",
-     "height": 180,
-     "role": "thumb",
-     "sourceFile": "File:████████ Winter ████████ Teaser GIF 2.gif",
-     "width": 320
-    },
-    {
-     "file": "levels/full-block-full-block-full-block-full-block-full-block-full-block-full-block-full-block-winter-full-block-full-block-full-block-full-block-full-block-full-block-full-block-full-block/body-2.png",
-     "height": 151,
-     "role": "body",
-     "sourceFile": "File:NEW LEVEL TEASERS - After Party Update.png",
-     "width": 272
-    }
-   ],
-   "items": [],
-   "kind": "upcoming",
-   "leadHtml": "<b>\"Then I suggest looking away because this is what it looks like in-game.\"</b>\n<p>This page is about an upcoming addition to Escape the Backrooms and contains spoilers, so be warned!<b></b>\n</p>",
-   "name": "████████ Winter ████████",
-   "order": null,
-   "part": null,
-   "sanity": null,
-   "secretParentId": null,
-   "sourceUrl": "https://escapethebackrooms.fandom.com/wiki/████████_Winter_████████",
-   "subtitle": null,
-   "summary": "████████ Winter ████████ appears to be an outside environment at night with a red sky, snow covering the ground, and a gas station within the snowy fields.",
+   "summary": "Level B25 appears to be a modern fancy looking location with chairs, plants, a pool, and other various locations.",
    "walkthroughHtml": null
   },
   {
@@ -4795,7 +4795,7 @@
    "exitsRaw": "N/A",
    "extraSections": [
     {
-     "html": "<h3>Added in</h3>\n\tAfter Party Update (Upcoming update)\n\n\t\t<h3>Made in Devlog</h3>\n\t<a href=\"https://www.youtube.com/watch?v=vgVEkrmMycA&amp;t=31s\" rel=\"noopener nofollow\" target=\"_blank\">13</a>",
+     "html": "<h3>Added in</h3>\n\tAfter Party Update (Upcoming update releasing on December 17th)\n\n\t\t<h3>Made in Devlog</h3>\n\t<a href=\"https://www.youtube.com/watch?v=vgVEkrmMycA&amp;t=31s\" rel=\"noopener nofollow\" target=\"_blank\">13</a>",
      "title": "Production"
     },
     {
