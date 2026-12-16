@@ -1,7 +1,7 @@
 {
  "$meta": {
   "count": 32,
-  "fetchedAt": "2026-12-16T00:01:46+00:00",
+  "fetchedAt": "2026-12-16T15:03:57+00:00",
   "license": "CC BY-SA 3.0",
   "source": "https://escapethebackrooms.fandom.com"
  },
@@ -1975,8 +1975,7 @@
     }
    ],
    "levels": [
-    "level-421",
-    "unknown-dark-level"
+    "level-421"
    ],
    "name": "Unknown Dark Entity",
    "sections": [
