@@ -1,7 +1,7 @@
 {
  "$meta": {
   "count": 46,
-  "fetchedAt": "2026-12-17T10:46:56+00:00",
+  "fetchedAt": "2026-12-18T10:16:57+00:00",
   "license": "CC BY-SA 3.0",
   "source": "https://escapethebackrooms.fandom.com"
  },
@@ -281,7 +281,7 @@
    "walkthroughHtml": "<h3>Part 1: Unlock the Elevator</h3>\n<p>Once you first spawn in, you will find an Elevator with a Color-Coded Lock that will send you to floor 2, but you need a code to access it. You will need to explore the level to find a red door that leads to a room with 4 different colored cars. The colors of the cars are the code, so remember the colors so you can enter the code in the elevator to enter the next area. For example, if 1 car is blue, 2 cars are red and 1 car is green, the code is 1 blue button, 2 red buttons and 1 green button. Inside the office rooms around the level, you can find useful Items such as <a href=\"#APP#/items/almond-water/\">Almond Water</a> and <a href=\"#APP#/items/flashlight/\">Flashlights</a>. Use <a href=\"#APP#/items/almond-water/\">Almond Water</a> to restore your <a href=\"#APP#/guides/sanity/\">Sanity</a>, because it will begin to drain in this floor.\n</p>\n<h3>Part 2: Get the Keys</h3>\n<p>Floor 2 is just like the first one, but much bigger. In this floor, you need to explore the rooms in order to find 4 Keys. The Keys can be found on desks, closets, and open drawers. You can also find <a href=\"#APP#/items/almond-water/\">Almond Water</a> and <a href=\"#APP#/items/flashlight/\">Flashlights</a> in this floor just like the first one. There is also a <a href=\"#APP#/entities/skin-stealer/\">Skin-Stealer</a> in this floor (2 if you are playing in Multiplayer with 3 or more Players), so be careful. After you find all 4 of the Keys, look around for a room that has a vault door. The vault door leads to floor 3, however it needs the Keys to open. Insert the 4 Keys into 4 different Keyholes that are around the room and have them all turned at the same time. They will unturn over time, so you have to be quick. If they're all turned at the same time, the vault door will open, allowing you to move onto floor 3.\n</p>\n<h3>Part 3: Find the Elevator</h3>\n<p>Floor 3 is a dimly-lit-area that has 3 individual floors. All of the floors are the exact same thing, except each one has a slight layout change. At the start, you'll be in a room made out of bricks, and it has an opening to stairs. Go down the stairs, and you'll find a more normal looking room with shelves containing <a href=\"#APP#/items/flashlight/\">Flashlights</a> and <a href=\"#APP#/items/almond-water/\">Almond Water</a>. Open the door, and you'll find the main part of the Level. To move on, look around for an Elevator that will bring you to floor 4. There is one possible Elevator spawn location for each floor, and the floor the Elevator is on is random. If you find a locked door, that means that door is the one the Elevator would've spawned on in the floor you're on, but it didn't. You're not alone in this floor however, because there is a <a href=\"#APP#/entities/skin-stealer/\">Skin-Stealer</a> roaming around. There's also only Items at the start of the floor, so make sure to use them wisely.\n</p>\n<h3>Part 4: Unlock the Gate</h3>\n<p>Floor 4 is a small room with much rougher concrete walls, and a closed gate. You must get through this gate in order to escape, but security override is needed to flip the switch to open the gate. In order to get access to flip the switch, you will need to go to <a href=\"#APP#/levels/the-hub/\">The Hub</a>. <a href=\"#APP#/levels/the-hub/\">The Hub</a> Door will be on the left side of the room and should be fairly simple to find. Once you enter, use the Computers in <a href=\"#APP#/levels/the-m-e-g-base/\">The M.E.G. Base</a> to get access to the switch and then return to the Level.\n</p>\n<h3>Part 5: STAY iN THE LiGHT</h3>\n<p>Once the gate is open, you'll find an area resembling a parking garage. There are a few small hallways which the Player will have to run toward to survive all the <a href=\"#APP#/entities/smiler/\">Smilers</a> when the lights turn off, and they contain two blue Double Doors which can either lead to a small empty room, a small room with a few Office Drawers (which can contain <a href=\"#APP#/items/flashlight/\">Flashlights</a> and <a href=\"#APP#/items/almond-water/\">Almond Water</a>), or the entrance to <a href=\"#APP#/levels/level-2/\">Level 2</a> (which will be random each time). After the lights switch back on, it will be safe to proceed to the next hallway. It's recommended you only go to one hallway at a time, because the lights only stay on for 5-10 seconds, and very rarely stay on for up to 20 seconds. There is also a ramp leading to a second floor in this floor, but it's highly recommended not to go to unless you've discovered the Wrong Door <a href=\"#APP#/guides/endings/\">Ending</a>, because that would allow you to use an ID Card on a M.E.G. sealed door to get to <a href=\"#APP#/levels/level-9223372036854775807/\">Level 9223372036854775807</a>.\n</p>"
   },
   {
-   "appearanceHtml": "<p>The Hub is a large underground tunnel that has Doors to most of the Levels in the game. There are 10 of these Doors along with an abandoned <a href=\"#APP#/levels/the-m-e-g-base/\">M.E.G. Base</a>. \n</p>",
+   "appearanceHtml": "<p>The Hub is a large underground tunnel that has Doors to most of the Levels in the game. There are 10 of these Doors along with an abandoned M.E.G. Base. \n</p>",
    "difficulty": null,
    "difficultyLabel": "Habitable",
    "entities": [
@@ -379,7 +379,7 @@
    "secretParentId": null,
    "sourceUrl": "https://escapethebackrooms.fandom.com/wiki/The_Hub",
    "subtitle": null,
-   "summary": "The Hub is a large underground tunnel that has Doors to most of the Levels in the game. There are 10 of these Doors along with an abandoned M.E.G. Base .",
+   "summary": "The Hub is a large underground tunnel that has Doors to most of the Levels in the game. There are 10 of these Doors along with an abandoned M.E.G. Base.",
    "walkthroughHtml": "<h3>Part 1: Opening the Gate</h3>\n<p>Once you arrive from <a href=\"#APP#/levels/level-1/\">Level 1</a>, you must go to <a href=\"#APP#/levels/the-m-e-g-base/\">The M.E.G. Base</a> and enter it. Unlock the entrance to the <a href=\"#APP#/levels/the-m-e-g-base/\">Base</a> and enter it. Unlock a Computer by putting in the password \"itheardyou\" and open the file \"Gate.exe\" to unlock the gate.\n</p>\n<h3>Part 2: Returning to Level 1</h3>\n<p>Once the gate has been unlocked, you can return to <a href=\"#APP#/levels/level-1/\">Level 1</a> and you will be able to open the gate.\n</p>"
   },
   {
@@ -737,10 +737,10 @@
    "difficulty": 4,
    "difficultyLabel": "Class 4",
    "entities": [
-    "male-deathmoth",
     "female-deathmoth",
     "skin-stealer",
     "hound",
+    "male-deathmoth",
     "smiler"
    ],
    "entrances": [
@@ -764,7 +764,7 @@
      "title": "Production"
     },
     {
-     "html": "<h3>The Main Hall</h3>\n<p>The Main Hall is the main floor of Level 5 and the spawning location of the player when they first enter Level 5. These halls branch off into smaller rooms. The Main Hall has several pieces of furniture with a 30s era design. There are chandeliers on the ceiling, some lamps, couches, pillars, chairs, and plants on the side. \n</p><p>The Main Hall has differentiating rooms with one being a café, another room being The Beverly Room, and another room that looks like a completely different hotel. There are many branching areas, and also two bathrooms, a staircase going to an upper area, and a Lobby. The Lobby has a few seating areas and a check in. Only <a href=\"#APP#/entities/male-deathmoth/\">Male Deathmoths</a> spawn in The Main Hall.\n</p>\n<h3>The Hotel</h3>\n<p>The Hotel Floor is simply a hotel. It has carpeted flooring and a bunch of numbered rooms. It also has 3 smaller rooms that contain Items. The spawn room has a bar and some Mailboxes. <a href=\"#APP#/items/almond-water/\">Almond Water</a>, <a href=\"#APP#/items/energy-bar/\">Energy Bars</a>, and <a href=\"#APP#/items/juice/\">Juice</a> can be found everywhere in The Hotel. The lights may be off in some places, making those areas dark. The majority of the hotel rooms have a Bed, a dresser, a mirror, a Closet, a nightstand, and a connecting bathroom with a bathtub and toilet.\n</p>\n<h3>The Boiler Room</h3>\n<p>The Boiler Room is very different compared to The Main Hall and The Hotel. It has pipes running along the walls similar to <a href=\"#APP#/levels/level-2/\">Level 2</a> and has stone walls and floors. The floor is also the main home of <a href=\"#APP#/entities/female-deathmoth/\">Female Deathmoths</a>. There are occasionally pipes with Valves that spew large amounts of <a href=\"#APP#/items/bug-spray/\">Bug Spray</a> to scare off the <a href=\"#APP#/entities/female-deathmoth/\">Deathmoths</a>. Occasionally, hotter areas and boilers can be found scattered throughout the Boiler Room.\n</p>",
+     "html": "<h3>The Main Hall</h3>\n<p>The Main Hall is the main floor of Level 5 and the spawning location of the player when they first enter Level 5. These halls branch off into smaller rooms. The Main Hall has several pieces of furniture with a 30s era design. There are chandeliers on the ceiling, some lamps, couches, pillars, chairs, and plants on the side. \n</p><p>The Main Hall has differentiating rooms with one being a café, another room being The Beverly Room, and another room that looks like a completely different hotel. There are many branching areas, and also two bathrooms, a staircase going to an upper area, and a Lobby. The Lobby has a few seating areas and a check in. Only Male Deathmoths spawn in The Main Hall.\n</p>\n<h3>The Hotel</h3>\n<p>The Hotel Floor is simply a hotel. It has carpeted flooring and a bunch of numbered rooms. It also has 3 smaller rooms that contain Items. The spawn room has a bar and some Mailboxes. <a href=\"#APP#/items/almond-water/\">Almond Water</a>, <a href=\"#APP#/items/energy-bar/\">Energy Bars</a>, and <a href=\"#APP#/items/juice/\">Juice</a> can be found everywhere in The Hotel. The lights may be off in some places, making those areas dark. The majority of the hotel rooms have a Bed, a dresser, a mirror, a Closet, a nightstand, and a connecting bathroom with a bathtub and toilet.\n</p>\n<h3>The Boiler Room</h3>\n<p>The Boiler Room is very different compared to The Main Hall and The Hotel. It has pipes running along the walls similar to <a href=\"#APP#/levels/level-2/\">Level 2</a> and has stone walls and floors. The floor is also the main home of <a href=\"#APP#/entities/female-deathmoth/\">Female Deathmoths</a>. There are occasionally pipes with Valves that spew large amounts of <a href=\"#APP#/items/bug-spray/\">Bug Spray</a> to scare off the <a href=\"#APP#/entities/female-deathmoth/\">Deathmoths</a>. Occasionally, hotter areas and boilers can be found scattered throughout the Boiler Room.\n</p>",
      "title": "The Floors"
     },
     {
@@ -800,7 +800,7 @@
      "title": "Update History"
     },
     {
-     "html": "<ul><li>This is currently the longest level in the game due to it being split into 3 decently large areas.</li>\n<li>There is a single patch of <a href=\"#APP#/entities/male-deathmoth/\">Male Deathmoths</a> on the Hotel floor that is guaranteed to spawn in Room 280, which connect both sides of the level.</li>\n<li>Occasionally in The Hotel, non-harmful <a href=\"#APP#/entities/smiler/\">Smilers</a> can appear in paintings for a split second.</li>\n<li>The code in The Hotel is chosen between 3 combinations for the Number Lock.</li>\n<li>The letters needed to fill up the Mailboxes are located in the respective rooms that the open Mailboxes represent.</li>\n<li>If you stay in the Boiler Room for too long with the VHS filter on, it will disappear.</li>\n<li>This Level (and Level 1) are the only levels in the game that have 3 Notes.</li>\n<li><a href=\"#APP#/levels/the-snackrooms/\">The Snackrooms</a> could be found in this Level using the UUU Client when the Level was added up until Part 4, except it doesn't have any Items and Typewriter, and it was located in The Main Hall. An empty space now occupies the area.</li>\n<li>The Hotel was the first floor to be teased of this level, and this was in August of 2022 in Fancy's 3rd Devlog.</li>\n<li>In Fancy's 5th Devlog, he showed footage of a player running away from a <a href=\"#APP#/entities/female-deathmoth/\">Female Deathmoth</a> and looking at a Bug Spray Valve, but the center crosshair didn't disappear. This was likely a mistake.</li>\n<li>The individuals pictured in the painting puzzle include, in order, Augusta Currie Bradhurst Field, John Calhoun Chamberlain, Francis L. Hawks, and President Zachary Taylor.</li></ul>\n<h3>Bugs</h3>\n<ul><li>There is a persistent bug associated with the <a href=\"#APP#/entities/skin-stealer/\">Skin-Stealer</a>. If you hide under the Bed or in the Closet, the <a href=\"#APP#/entities/skin-stealer/\">Skin-Stealer</a> will be stuck on the spot and loops the sound cue of a <a href=\"#APP#/entities/skin-stealer/\">Skin-Stealer</a> chasing. If you get out, the <a href=\"#APP#/entities/skin-stealer/\">Skin-Stealer</a> would not attack unless you try to move, where the jumpscare will be played.</li></ul>",
+     "html": "<ul><li>This is currently the longest level in the game due to it being split into 3 decently large areas.</li>\n<li>There is a single patch of Male Deathmoths on the Hotel floor that is guaranteed to spawn in Room 280, which connect both sides of the level.</li>\n<li>Occasionally in The Hotel, non-harmful <a href=\"#APP#/entities/smiler/\">Smilers</a> can appear in paintings for a split second.</li>\n<li>The code in The Hotel is chosen between 3 combinations for the Number Lock.</li>\n<li>The letters needed to fill up the Mailboxes are located in the respective rooms that the open Mailboxes represent.</li>\n<li>If you stay in the Boiler Room for too long with the VHS filter on, it will disappear.</li>\n<li>This Level (and Level 1) are the only levels in the game that have 3 Notes.</li>\n<li><a href=\"#APP#/levels/the-snackrooms/\">The Snackrooms</a> could be found in this Level using the UUU Client when the Level was added up until Part 4, except it doesn't have any Items and Typewriter, and it was located in The Main Hall. An empty space now occupies the area.</li>\n<li>The Hotel was the first floor to be teased of this level, and this was in August of 2022 in Fancy's 3rd Devlog.</li>\n<li>In Fancy's 5th Devlog, he showed footage of a player running away from a <a href=\"#APP#/entities/female-deathmoth/\">Female Deathmoth</a> and looking at a Bug Spray Valve, but the center crosshair didn't disappear. This was likely a mistake.</li>\n<li>The individuals pictured in the painting puzzle include, in order, Augusta Currie Bradhurst Field, John Calhoun Chamberlain, Francis L. Hawks, and President Zachary Taylor.</li></ul>\n<h3>Bugs</h3>\n<ul><li>There is a persistent bug associated with the <a href=\"#APP#/entities/skin-stealer/\">Skin-Stealer</a>. If you hide under the Bed or in the Closet, the <a href=\"#APP#/entities/skin-stealer/\">Skin-Stealer</a> will be stuck on the spot and loops the sound cue of a <a href=\"#APP#/entities/skin-stealer/\">Skin-Stealer</a> chasing. If you get out, the <a href=\"#APP#/entities/skin-stealer/\">Skin-Stealer</a> would not attack unless you try to move, where the jumpscare will be played.</li></ul>",
      "title": "Trivia"
     }
    ],
@@ -893,10 +893,10 @@
    "sourceUrl": "https://escapethebackrooms.fandom.com/wiki/Level_5",
    "subtitle": "Terror Hotel",
    "summary": "Level 5 is a hotel complex, with many rooms and halls. This level itself seems to have been constructed in the 1930s, with furniture dating back to 1920.",
-   "walkthroughHtml": "<h3>Part 1: The Main Hall</h3>\n<h4>The Paintings</h4>\n<p>Once you first spawn in, you will find yourself in the Lobby of The Main Hall. There are four paintings on the walls and a check-in desk with 4 cans of <a href=\"#APP#/items/bug-spray/\">Bug Spray</a>. Make sure to grab some, you'll need it for later. Each one of the paintings is a person of a different age: A young girl, a young adult man, a middle-aged man, and an old man. Under each painting is a button. Press the buttons in order from the youngest person in the painting to the oldest person. Once you do that, the door to the rest of The Main Hall will open.\n</p>\n<h4>The Male Deathmoths Search</h4>\n<p>Directly in front of the now open door is a glass door that has an Elevator, but it has three locks on it, and the locks require Keys. There are hallways to the left and right in this area as well. Down the left hallway is a Dumbwaiter with a Note that says \"<i>iF YOU FEED THEM THEY WiLL REWARD YOU</i>\" and the option to put an Item inside to send down. Using the <a href=\"#APP#/items/bug-spray/\">Bug Spray</a>, you need to search the whole floor for three clusters of <a href=\"#APP#/entities/male-deathmoth/\">Male Deathmoths</a> to get <a href=\"#APP#/items/moth-jelly/\">Moth Jelly</a>. Use the <a href=\"#APP#/items/bug-spray/\">Bug Spray</a> on a cluster of <a href=\"#APP#/entities/male-deathmoth/\">Male Deathmoths</a> and they will die and turn into <a href=\"#APP#/items/moth-jelly/\">Moth Jelly</a>. Putting the <a href=\"#APP#/items/moth-jelly/\">Moth Jelly</a> in the Dumbwaiter and sending it down will reward a Key when it comes back up, so you will need three things of the <a href=\"#APP#/items/moth-jelly/\">Moth Jelly</a>. When you kill the last remaining <a href=\"#APP#/entities/male-deathmoth/\">Male Deathmoth</a>, one more will spawn somewhere else, so don't worry if you accidentally eat a <a href=\"#APP#/items/moth-jelly/\">Moth Jelly</a>. Using all three Keys on the locks on the glass door will open a hallway and at the end is an Elevator. Enter the Elevator and it will take you to the next floor: The Hotel.\n</p>\n<h3>Part 2: The Hotel</h3>\n<h4>Find the Letters</h4>\n<p>This is where the terror begins. The Elevator will lead you to the Hotel, and once you make it to the floor, you will notice a Mailbox that has compartments for each main room. There is also a room labelled as Room 235, but there's a Lock on it with a 5-digit code. This room leads to the Boiler Room. The Mailbox rooms are all listed in order, and 7 of the boxes will be open (the open boxes are different every time) and you will need to travel to those rooms and collect papers that are on a drawer in the room. Once you collect a paper, you can place it in the mailbox, and it will automatically be placed in its position. Be careful, though, because the Hotel has a <a href=\"#APP#/entities/skin-stealer/\">Skin-Stealer</a> and a <a href=\"#APP#/entities/hound/\">Hound</a> roaming around. There's also more <a href=\"#APP#/entities/male-deathmoth/\">Male Deathmoths</a> around the place, so if you still have some <a href=\"#APP#/items/bug-spray/\">Bug Spray</a>, you can get some <a href=\"#APP#/items/moth-jelly/\">Moth Jelly</a> if you find any. Once you put all of the papers into the open Mailboxes, a code will appear on the ceiling. The papers spell out \"LOOK UP\", hinting at the ceiling code. Put the code into the Number Lock on the Room 235 door and it will open, allowing you to proceed onto The Boiler Room. \n</p><p>There are only 3 possible codes for the Number Lock, and these codes are:\n</p>\n<ul><li>17564</li>\n<li>05938</li>\n<li>89472</li></ul>\n<h3>Part 3: The Boiler Room</h3>\n<p>After entering the door to Room 235 and going up the stairs, you will end up in The Boiler Room. The room at the start is a small area with a table at the front that has 4 <a href=\"#APP#/items/thermometer/\">Thermometers</a> and a Note. In order to leave The Boiler Room, you must navigate through the place and find the exit to <a href=\"#APP#/levels/level-2/\">Level 2</a>. The Boiler Room is far from being safe, because the entire place is infested with <a href=\"#APP#/entities/female-deathmoth/\">Female Deathmoths</a> and their nests. Using the <a href=\"#APP#/items/thermometer/\">Thermometer</a>, you can find where the warm areas are. The warm areas are where the <a href=\"#APP#/entities/female-deathmoth/\">Female Deathmoths</a> spawn the most. Moth Jelly puddles also appear on the ground nearby <a href=\"#APP#/entities/female-deathmoth/\">Female Deathmoths</a>. If the <a href=\"#APP#/items/thermometer/\">Thermometer</a> says anything other than 72 degrees, that means there's danger nearby. The Boiler Room also has 3 checkpoints around the Level in case you die. There are 4 total doors in The Boiler Room, and only one is the exit, so don't fall for the fake doors. Purple doors have Deathmoth Hives behind them. The real exit has an exit sign over it. Ignore any door without it.\n</p>"
+   "walkthroughHtml": "<h3>Part 1: The Main Hall</h3>\n<h4>The Paintings</h4>\n<p>Once you first spawn in, you will find yourself in the Lobby of The Main Hall. There are four paintings on the walls and a check-in desk with 4 cans of <a href=\"#APP#/items/bug-spray/\">Bug Spray</a>. Make sure to grab some, you'll need it for later. Each one of the paintings is a person of a different age: A young girl, a young adult man, a middle-aged man, and an old man. Under each painting is a button. Press the buttons in order from the youngest person in the painting to the oldest person. Once you do that, the door to the rest of The Main Hall will open.\n</p>\n<h4>The Male Deathmoths Search</h4>\n<p>Directly in front of the now open door is a glass door that has an Elevator, but it has three locks on it, and the locks require Keys. There are hallways to the left and right in this area as well. Down the left hallway is a Dumbwaiter with a Note that says \"<i>iF YOU FEED THEM THEY WiLL REWARD YOU</i>\" and the option to put an Item inside to send down. Using the <a href=\"#APP#/items/bug-spray/\">Bug Spray</a>, you need to search the whole floor for three clusters of Male Deathmoths to get <a href=\"#APP#/items/moth-jelly/\">Moth Jelly</a>. Use the <a href=\"#APP#/items/bug-spray/\">Bug Spray</a> on a cluster of Male Deathmoths and they will die and turn into <a href=\"#APP#/items/moth-jelly/\">Moth Jelly</a>. Putting the <a href=\"#APP#/items/moth-jelly/\">Moth Jelly</a> in the Dumbwaiter and sending it down will reward a Key when it comes back up, so you will need three things of the <a href=\"#APP#/items/moth-jelly/\">Moth Jelly</a>. When you kill the last remaining Male Deathmoth, one more will spawn somewhere else, so don't worry if you accidentally eat a <a href=\"#APP#/items/moth-jelly/\">Moth Jelly</a>. Using all three Keys on the locks on the glass door will open a hallway and at the end is an Elevator. Enter the Elevator and it will take you to the next floor: The Hotel.\n</p>\n<h3>Part 2: The Hotel</h3>\n<h4>Find the Letters</h4>\n<p>This is where the terror begins. The Elevator will lead you to the Hotel, and once you make it to the floor, you will notice a Mailbox that has compartments for each main room. There is also a room labelled as Room 235, but there's a Lock on it with a 5-digit code. This room leads to the Boiler Room. The Mailbox rooms are all listed in order, and 7 of the boxes will be open (the open boxes are different every time) and you will need to travel to those rooms and collect papers that are on a drawer in the room. Once you collect a paper, you can place it in the mailbox, and it will automatically be placed in its position. Be careful, though, because the Hotel has a <a href=\"#APP#/entities/skin-stealer/\">Skin-Stealer</a> and a <a href=\"#APP#/entities/hound/\">Hound</a> roaming around. There's also more Male Deathmoths around the place, so if you still have some <a href=\"#APP#/items/bug-spray/\">Bug Spray</a>, you can get some <a href=\"#APP#/items/moth-jelly/\">Moth Jelly</a> if you find any. Once you put all of the papers into the open Mailboxes, a code will appear on the ceiling. The papers spell out \"LOOK UP\", hinting at the ceiling code. Put the code into the Number Lock on the Room 235 door and it will open, allowing you to proceed onto The Boiler Room. \n</p><p>There are only 3 possible codes for the Number Lock, and these codes are:\n</p>\n<ul><li>17564</li>\n<li>05938</li>\n<li>89472</li></ul>\n<h3>Part 3: The Boiler Room</h3>\n<p>After entering the door to Room 235 and going up the stairs, you will end up in The Boiler Room. The room at the start is a small area with a table at the front that has 4 <a href=\"#APP#/items/thermometer/\">Thermometers</a> and a Note. In order to leave The Boiler Room, you must navigate through the place and find the exit to <a href=\"#APP#/levels/level-2/\">Level 2</a>. The Boiler Room is far from being safe, because the entire place is infested with <a href=\"#APP#/entities/female-deathmoth/\">Female Deathmoths</a> and their nests. Using the <a href=\"#APP#/items/thermometer/\">Thermometer</a>, you can find where the warm areas are. The warm areas are where the <a href=\"#APP#/entities/female-deathmoth/\">Female Deathmoths</a> spawn the most. Moth Jelly puddles also appear on the ground nearby <a href=\"#APP#/entities/female-deathmoth/\">Female Deathmoths</a>. If the <a href=\"#APP#/items/thermometer/\">Thermometer</a> says anything other than 72 degrees, that means there's danger nearby. The Boiler Room also has 3 checkpoints around the Level in case you die. There are 4 total doors in The Boiler Room, and only one is the exit, so don't fall for the fake doors. Purple doors have Deathmoth Hives behind them. The real exit has an exit sign over it. Ignore any door without it.\n</p>"
   },
   {
-   "appearanceHtml": "<p>Level Fun is a children's birthday party with orange walls and fuzzy blue carpets. The level also has Tables to hide under. This level is the home of the <a href=\"#APP#/entities/partygoer/\">Partygoers</a>.\n</p>",
+   "appearanceHtml": "<p>Level Fun is a children's birthday party with orange walls and fuzzy blue carpets. The level also has Tables to hide under. This level is the home of the Partygoers.\n</p>",
    "difficulty": 3,
    "difficultyLabel": "Class 3",
    "entities": [
@@ -909,7 +909,7 @@
    "exits": [
     "level-37"
    ],
-   "exitsRaw": "Level 37",
+   "exitsRaw": "Level 37 After Party",
    "extraSections": [
     {
      "html": "<h3>File name</h3>\n\tLevel Fun\n\n\t\t<h3>Description</h3>\n\tM.E.G. Notice: The information on this level has been removed as it has been vandalized by the Partygoers. They have breached the credential system and any information here should not be trusted.\n\n\t\t<h3>Survival Difficulty</h3>\n\tClass 0 - No danger at all ;)\n\n\t\t<h3>Sanity Danger</h3>\n\tClass 1 - Minimal Sanity Risk",
@@ -932,7 +932,7 @@
      "title": "Objects"
     },
     {
-     "html": "<h3>Entrances</h3>\n<ul><li>Go right in <a href=\"#APP#/levels/level-2/\">Level 2</a> after escaping <a href=\"#APP#/levels/level-5/\">Level 5</a> and find the entrance containing a ladder to get here.</li></ul>\n<h3>Exits</h3>\n<ul><li>Find the poolroom and go down one of the 4 Slides to get to <a href=\"#APP#/levels/level-37/\">Level 37</a>.</li></ul>",
+     "html": "<h3>Entrances</h3>\n<ul><li>Go right in <a href=\"#APP#/levels/level-2/\">Level 2</a> after escaping <a href=\"#APP#/levels/level-5/\">Level 5</a> and find the entrance containing a ladder to get here.</li></ul>\n<h3>Exits</h3>\n<ul><li>Find the poolroom and go down one of the 4 Slides to get to <a href=\"#APP#/levels/level-37/\">Level 37</a>.</li>\n<li>Walk down the hall on the other side of the blue door on the right-hand wall in the party room to enter <a href=\"#APP#/levels/afterparty/\">The After Party</a>.</li></ul>",
      "title": "Entrances & Exits"
     },
     {
@@ -948,7 +948,7 @@
      "title": "Achievements"
     },
     {
-     "html": "<p>This level was one that was added on the game's Release. The level layout is the same as it is now except there wasn't the room that teaches you to sneak by the <a href=\"#APP#/entities/partygoer/\">Partygoers</a>. The <a href=\"#APP#/entities/partygoer/\">Partygoers</a> also had their original model. The other difference was the party room was an arcade room and the <a href=\"#APP#/levels/level-37/\">Level 37</a> entrance was completely different. The arcade room had the wall texture of the room that contains the blue key in <a href=\"#APP#/levels/level-fun-plus/\">Level Fun+</a>. The arcade room had some arcade machines that <a href=\"#APP#/entities/partygoer/\">Partygoers</a> were playing, 2 long Tables, and <a href=\"#APP#/entities/partygoer/\">Partygoers</a> that were watching the Table on the left. You would have to quickly run into the Table before the <a href=\"#APP#/entities/partygoer/\">Partygoers</a> reached you and then go to the other side. Once on the other side, you would have to get out of the Table and quickly run over to the one on the right and then get to the middle of that Table. Then, you would have to make a run for the open hallway that has the normal Level Fun orange walls and get chased by the <a href=\"#APP#/entities/partygoer/\">Partygoers</a>. After running down the hallway for a bit, you would arrive at the exit room and the <a href=\"#APP#/entities/partygoer/\">Partygoers</a> wouldn't be able to enter. There was an LED Light, and all you had to do was touch it to be instantly sent to <a href=\"#APP#/levels/level-37/\">Level 37</a>.\n</p>",
+     "html": "<p>This level was one that was added on the game's Release. The level layout is the same as it is now except there wasn't the room that teaches you to sneak by the Partygoers. The Partygoers also had their original model. The other difference was the party room was an arcade room and the <a href=\"#APP#/levels/level-37/\">Level 37</a> entrance was completely different. The arcade room had the wall texture of the room that contains the blue key in <a href=\"#APP#/levels/level-fun-plus/\">Level Fun+</a>. The arcade room had some arcade machines that Partygoers were playing, 2 long Tables, and Partygoers that were watching the Table on the left. You would have to quickly run into the Table before the Partygoers reached you and then go to the other side. Once on the other side, you would have to get out of the Table and quickly run over to the one on the right and then get to the middle of that Table. Then, you would have to make a run for the open hallway that has the normal Level Fun orange walls and get chased by the Partygoers. After running down the hallway for a bit, you would arrive at the exit room and the Partygoers wouldn't be able to enter. There was an LED Light, and all you had to do was touch it to be instantly sent to <a href=\"#APP#/levels/level-37/\">Level 37</a>.\n</p>",
      "title": "Release Version"
     },
     {
@@ -1020,6 +1020,110 @@
    "walkthroughHtml": "<h3>Part 1: The First Half</h3>\n<p>Once you first spawn in, you're going to want to travel until you find a Table blocking the path. Crouch underneath this Table to get through it, and on the other side there is another Table. Pop the Balloons on this Table to attract the nearby <a href=\"#APP#/entities/partygoer/\">Partygoer's</a> attention and then hide underneath it. This should turn the <a href=\"#APP#/entities/partygoer/\">Partygoer</a> around that was previously looking straight at the pathway. Crouch your way past these nearby <a href=\"#APP#/entities/partygoer/\">Partygoers</a> until arriving at the hallway at the end. In the next room, you're going to want to head down the straightforward hallway and crouch behind a turned around <a href=\"#APP#/entities/partygoer/\">Partygoer</a> and stay next to the wall of the open area. Just don't go right, because that area is a trap, and don't go left before heading down the straightforward hallway.\n</p>\n<h3>Part 2: The Second Half</h3>\n<p>Upon getting to the next hallway, you'll come across a larger area with a lot of <a href=\"#APP#/entities/partygoer/\">Partygoers</a> around. Once you get into the room, head straight up from the hallway and at the end of the hallway, go right. You'll need to alert the <a href=\"#APP#/entities/partygoer/\">Partygoers</a> and go down the nearby hallway, which has a Table in it. Hide underneath the Table and head back out into the hallway. This time, run down the hallway where the <a href=\"#APP#/entities/partygoer/\">Partygoers</a> see you and go through the left hallway once reaching the end. Keep running down the hallway until you see a room on the right with 2 Tables. Hide underneath one. In the next area, you're going to want to crouch next to the right wall to avoid a <a href=\"#APP#/entities/partygoer/\">Partygoer</a> and get to the next hallway.\n</p>\n<h3>Part 3: The Party</h3>\n<p>This hallway connects to a room that looks completely different from the rest of the level. It appears much more colorful and has some Tables with items. There are no <a href=\"#APP#/entities/partygoer/\">Partygoers</a> here either. To escape the level, find the hallway with white tiles that's located in this room, and it will lead to a poolroom. The poolroom has 4 tube-shaped Slides that lead to the next level. Go down one (doesn't matter which one) and you'll arrive at <a href=\"#APP#/levels/level-37/\">Level 37</a>.\n</p>"
   },
   {
+   "appearanceHtml": "<p>The Afterparty is a series of abandoned and strange fancy rooms with various party things such as cake, Balloons, playgrounds, and dead <a href=\"#APP#/entities/partypooper/\">Partypoopers</a>.\n</p>",
+   "difficulty": null,
+   "difficultyLabel": "Unknown",
+   "entities": [
+    "partygoer",
+    "partypooper"
+   ],
+   "entrances": [
+    "level-fun"
+   ],
+   "exits": [
+    "level-37"
+   ],
+   "exitsRaw": "Level 37",
+   "extraSections": [
+    {
+     "html": "<h3>Added in</h3>\n\tAfter Party Update (Upcoming update releasing on December 17th)\n\n\t\t<h3>Made in Devlog</h3>\n\t<a href=\"https://www.youtube.com/watch?v=vgVEkrmMycA&amp;t=31s\" rel=\"noopener nofollow\" target=\"_blank\">13</a>",
+     "title": "Production"
+    },
+    {
+     "html": "<p>N/A\n</p>",
+     "title": "Mission"
+    },
+    {
+     "html": "<ul><li><a href=\"#APP#/items/almond-water/\">Almond Water</a></li>\n<li><a href=\"#APP#/items/moth-jelly/\">Moth Jelly</a></li>\n<li><a href=\"#APP#/items/juice/\">Juice</a></li>\n<li><a href=\"#APP#/items/liquid-pain/\">Liquid Pain</a></li>\n<li><a href=\"#APP#/items/glowstick/\">Glowsticks</a></li></ul>",
+     "title": "Items"
+    },
+    {
+     "html": "<ul><li><a href=\"#APP#/entities/partygoer/\">Partygoers</a></li>\n<li><a href=\"#APP#/entities/partypooper/\">Partypoopers</a> (dead)</li></ul>",
+     "title": "Entities"
+    },
+    {
+     "html": "<p>Most objects appear in the larger rooms.\n</p>\n<ul><li>Doors</li>\n<li>Tables</li>\n<li>Balloons</li>\n<li>Slides</li></ul>",
+     "title": "Objects"
+    },
+    {
+     "html": "<h3>Entrances</h3>\n<ul><li>Open the blue door on the right-hand wall in the final party room of <a href=\"#APP#/levels/level-fun/\">Level Fun</a> and walk down the hall.</li></ul>\n<h3>Exits</h3>\n<ul><li><a href=\"#APP#/levels/level-37/\">Level 37</a></li></ul>",
+     "title": "Entrances & Exits"
+    },
+    {
+     "html": "<p>The level's music from the game files. The tracks start when an undetermined trigger activates, always play at their fixed playback rate, and are stopped upon an undetermined trigger. Each track is cycled through once before repeating. \n</p>\n<table>\n<tbody><tr>\n<th><b>Audio</b>\n</th>\n<th><b>Description</b>\n</th>\n<th><b>File Name</b>\n</th></tr>\n<tr>\n<td>\n</td>\n<td>Always plays first upon loading the level.\n</td>\n<td>AcapellaCrazy_Edit\n</td></tr>\n<tr>\n<td>\n</td>\n<td>One of the randomly-selected tracks.\n</td>\n<td>HipHopDrift_Edit\n</td></tr>\n<tr>\n<td>\n</td>\n<td>One of the randomly-selected tracks.\n</td>\n<td>Tumbba_Edit\n</td></tr>\n<tr>\n<td>\n</td>\n<td>One of the randomly-selected tracks.\n</td>\n<td>HappyUpbeatRetroAd_Edit\n</td></tr>\n<tr>\n<td>\n</td>\n<td>One of the randomly-selected tracks.\n</td>\n<td>UpbeatDanceParty_Edit\n</td></tr>\n<tr>\n<td>\n</td>\n<td>One of the randomly-selected tracks.\n</td>\n<td>Dance_Edit\n</td></tr>\n<tr>\n<td>\n</td>\n<td>It is undetermined where this track plays.\n</td>\n<td>Daisy_Bell__aka_Bicycle_Built_for_Two_\n</td></tr></tbody></table>",
+     "title": "Soundtrack"
+    },
+    {
+     "html": "<table>\n<tbody><tr>\n<th><b>Date</b>\n</th>\n<th><b>Origin</b>\n</th>\n<th><b>Image</b>\n</th>\n<th><b>Description</b>\n</th>\n<th><b>Source</b>\n</th></tr>\n<tr>\n<td>June 19, 2026\n</td>\n<td><a href=\"https://www.youtube.com/watch?v=vgVEkrmMycA\" rel=\"noopener nofollow\" target=\"_blank\">I Spent a 4 YEARS Turning the Backrooms into a GAME...</a>\n</td>\n<td><img src=\"#IMG#/images/levels/afterparty/body-2.jpg\" alt=\"I Spent a 4 YEARS Turning the Backrooms into a GAME... Thumbnail\" width=\"640\" height=\"360\">\n</td>\n<td>Fancy discussed a few things about the level in this devlog.\n</td>\n<td><a href=\"https://www.youtube.com/watch?v=vgVEkrmMycA&amp;t=31s\" rel=\"noopener nofollow\" target=\"_blank\">Video scene (YouTube)</a>\n</td></tr>\n<tr>\n<td>October 1, 2026\n</td>\n<td><a href=\"https://store.steampowered.com/news/app/1943950/view/692022026548805864?l=english\" rel=\"noopener nofollow\" target=\"_blank\">Steam post</a>\n</td>\n<td>N/A\n</td>\n<td>It is revealed that something will be announced for Escape the Backrooms at <a href=\"https://iii-initiative.com/en/\" rel=\"noopener nofollow\" target=\"_blank\">The Triple-i Initiative</a>.\n</td>\n<td><a href=\"https://store.steampowered.com/news/app/1943950/view/692022026548805864?l=english\" rel=\"noopener nofollow\" target=\"_blank\">Post (Steam)</a>\n</td></tr>\n<tr>\n<td>October 8, 2026\n</td>\n<td><a href=\"https://www.youtube.com/watch?v=LVlyMMWeXfQ\" rel=\"noopener nofollow\" target=\"_blank\">The Triple-i Initiative October 2026</a>\n</td>\n<td><img src=\"#IMG#/images/levels/afterparty/body-3.jpg\" alt=\"Escape the Backrooms - After Party Update Trailer Thumbnail\" width=\"640\" height=\"360\">\n</td>\n<td>A trailer for the release date of The Afterparty and more unconfirmed new levels was released during <a href=\"https://iii-initiative.com/en/\" rel=\"noopener nofollow\" target=\"_blank\">The Triple-i Initiative</a>.\n</td>\n<td><a href=\"https://www.youtube.com/watch?v=csuzytGT-G0\" rel=\"noopener nofollow\" target=\"_blank\">Trailer (YouTube)</a>\n</td></tr>\n<tr>\n<td>November 3rd, 2026\n</td>\n<td><a href=\"https://www.tiktok.com/@escapethebackroomsgame\" rel=\"noopener nofollow\" target=\"_blank\">Escape the Backrooms TikTok account</a>\n</td>\n<td>N/A\n</td>\n<td>New images of presumably The Afterparty are shown throughout the video with the level under the name \"Level [REDACTED]\".\n</td>\n<td><a href=\"https://www.tiktok.com/@escapethebackroomsgame/video/7703983291015236886\" rel=\"noopener nofollow\" target=\"_blank\">Video (TikTok)</a>\n</td></tr>\n<tr>\n<td>November 10th, 2026\n</td>\n<td><a href=\"https://www.tiktok.com/@escapethebackroomsgame\" rel=\"noopener nofollow\" target=\"_blank\">Escape the Backrooms TikTok account</a>\n</td>\n<td>N/A\n</td>\n<td>More new footage of presumably The Afterparty was shown throughout the video with the level still under the name \"Level [REDACTED]\".\n</td>\n<td><a href=\"https://www.tiktok.com/@escapethebackroomsgame/video/7706544215823584534\" rel=\"noopener nofollow\" target=\"_blank\">Video (TikTok)</a>\n</td></tr></tbody></table>",
+     "title": "History"
+    },
+    {
+     "html": "<h3>The level</h3>\n<ul><li>This level has 6 music tracks, making it the level with the most.\n<ul><li>This is the only level whose music tracks alternate.</li></ul></li>\n<li>In Fancy's 13th Escape the Backrooms devlog, it was said that the level is a class variable danger level, which means the actual danger of the level is uncertain. No level in the game so far has been a class variable, however.</li>\n<li>This is the only level planned to release in the After Party Update that has been discussed in a Fancy Devlog so far.</li>\n<li>This level had a partially dedicated <a href=\"https://www.youtube.com/watch?v=csuzytGT-G0\" rel=\"noopener nofollow\" target=\"_blank\">trailer</a> for it.\n<ul><li>This is one of the only two levels to have its own trailer, the other being <a href=\"#APP#/levels/level-421/\">Level 421</a>.</li></ul></li></ul>\n<h3>Production facts</h3>\n<ul><li>The highlighted wiki text when Fancy explained this level in his 13th Escape the Backrooms devlog reads, \"<b>The Afterparty</b> appears to be an abandoned series of party rooms. Popped balloons, deflated balloons, unpopped balloons, and birthday cakes can be found all around the level.\". What Fancy said is, \"which appears to be an abandoned series of party rooms with balloons and birthday cakes found all around.\".</li>\n<li>In Fancy's 13th Escape the Backrooms devlog, Fancy described the party rooms as \"super liminal rooms with tables that kind of remind you of the ones you'd see at a party\".</li></ul>\n<h3>Lore &amp; theories</h3>\n<ul><li>In Fancy's 13th Escape the Backrooms devlog, Fancy said the lore of this level is that \"after the Partygoers won the Fun War, they threw the craziest party in Backrooms history\" and that \"word around the Backrooms is that the Partygoers really know how to have a good time.\". Right after this in that same devlog, a montage plays of the Partygoers partying in the <a href=\"#APP#/levels/level-fun-plus/\">Level Fun+</a> arcade sector, <a href=\"#APP#/levels/level-52/\">Level 52</a> and The Afterparty while the song \"<a href=\"https://www.youtube.com/watch?v=NWCNpCHeMf0\" rel=\"noopener nofollow\" target=\"_blank\">BACK2BACK</a>\" plays.</li></ul>\n<h3>Level inspiration</h3>\n<ul><li>This level is based on the Backrooms level \"<a href=\"https://backrooms-freewriting.fandom.com/wiki/The_Afterparty\" rel=\"noopener nofollow\" target=\"_blank\">The Afterparty</a>\".</li></ul>",
+     "title": "Trivia"
+    }
+   ],
+   "hazards": [],
+   "id": "afterparty",
+   "images": [
+    {
+     "file": "levels/afterparty/hero.png",
+     "height": 450,
+     "role": "hero",
+     "sourceFile": "File:The Afterparty Party Room.png",
+     "width": 800
+    },
+    {
+     "file": "levels/afterparty/thumb.png",
+     "height": 180,
+     "role": "thumb",
+     "sourceFile": "File:The Afterparty Party Room.png",
+     "width": 320
+    },
+    {
+     "file": "levels/afterparty/body-2.jpg",
+     "height": 360,
+     "role": "body",
+     "sourceFile": "File:I Spent a 4 YEARS Turning the Backrooms into a GAME... Thumbnail.jpg",
+     "width": 640
+    },
+    {
+     "file": "levels/afterparty/body-3.jpg",
+     "height": 360,
+     "role": "body",
+     "sourceFile": "File:Escape the Backrooms - After Party Update Trailer Thumbnail.jpg",
+     "width": 640
+    }
+   ],
+   "items": [
+    "almond-water",
+    "moth-jelly",
+    "juice",
+    "liquid-pain",
+    "glowstick"
+   ],
+   "kind": "main",
+   "leadHtml": "<b>\"All hail Plankton!\"</b>\n<p>This page is about something connected to the lore of Escape the Backrooms and likely contains theories.<b></b>\n</p>\n\n<p><i>\"So the lore behind this level is that after the <a href=\"#APP#/entities/partygoer/\">Partygoers</a> won The Fun War, they threw the craziest party in Backrooms history\"</i>\n</p><p><small>- Fancy in his <a href=\"https://www.youtube.com/watch?v=vgVEkrmMycA\" rel=\"noopener nofollow\" target=\"_blank\">13th</a> Escape the Backrooms Devlog.</small>\n</p>",
+   "name": "Afterparty",
+   "order": 8,
+   "part": null,
+   "sanity": null,
+   "secretParentId": "level-fun",
+   "sourceUrl": "https://escapethebackrooms.fandom.com/wiki/Afterparty",
+   "subtitle": "The Afterparty",
+   "summary": "The Afterparty is a series of abandoned and strange fancy rooms with various party things such as cake, Balloons, playgrounds, and dead Partypoopers .",
+   "walkthroughHtml": null
+  },
+  {
    "appearanceHtml": "<p>Level 37 is a large complex of pools slightly submerged in lukewarm water. Areas that have windows appear to be completely white on the outside.\n</p>",
    "difficulty": 1,
    "difficultyLabel": "Class 1",
@@ -1028,7 +1132,8 @@
     "bacteria"
    ],
    "entrances": [
-    "level-fun"
+    "level-fun",
+    "afterparty"
    ],
    "exits": [
     "level-exclamation"
@@ -1135,7 +1240,7 @@
    "kind": "main",
    "leadHtml": "<p><br><i>\"There's actually natural light and windows in the Level so you can get some fresh air to restore your Sanity.\"</i>\n</p><p><small>- Fancy in his 2nd Devlog</small>\n</p>",
    "name": "Level 37",
-   "order": 8,
+   "order": 9,
    "part": null,
    "sanity": "Class 1 - Minimal Sanity Risk",
    "secretParentId": "level-fun",
@@ -1241,14 +1346,14 @@
    "kind": "main",
    "leadHtml": "<p><i>\"Well this doesn't look good...\"</i>\n</p><p><small>- The player at the start of the Level</small>\n</p>",
    "name": "Level !",
-   "order": 9,
+   "order": 10,
    "part": null,
    "sanity": "Class 0 - No Sanity Risk",
    "secretParentId": "level-37",
    "sourceUrl": "https://escapethebackrooms.fandom.com/wiki/Level_!",
    "subtitle": "Run For Your Life!",
    "summary": "Run for your Life! is fairly uncomplicated in appearance and layout, though that does not take away from the ever-present danger here. The level consists entirely of one long, narrow hallway reminiscent of hallways commonly found inside modern hospitals.",
-   "walkthroughHtml": "<p>Once you first spawn in, you must enter the hallway, and you will get chased by a <a href=\"#APP#/entities/smiler/\">Smiler</a> and a group of 6 <a href=\"#APP#/entities/partygoer/\">Partygoers</a>. You will then have to run down the hallway and as you go through the Level, doors will open up and act as obstacles. Eventually, the path will be blocked off and you will have to take an open path on the left to proceed on. In this hallway, one of the <a href=\"#APP#/entities/partygoer/\">Partygoers</a> will enter it and chase you. Shortly after leaving this hallway you should arrive at the exit door. Push it and enter it and then you will fall down a hole and get to <a href=\"#APP#/levels/the-end/\">The End</a>.\n</p>"
+   "walkthroughHtml": "<p>Once you first spawn in, you must enter the hallway, and you will get chased by a <a href=\"#APP#/entities/smiler/\">Smiler</a> and a group of 6 Partygoers. You will then have to run down the hallway and as you go through the Level, doors will open up and act as obstacles. Eventually, the path will be blocked off and you will have to take an open path on the left to proceed on. In this hallway, one of the Partygoers will enter it and chase you. Shortly after leaving this hallway you should arrive at the exit door. Push it and enter it and then you will fall down a hole and get to <a href=\"#APP#/levels/the-end/\">The End</a>.\n</p>"
   },
   {
    "appearanceHtml": "<p>The End is a trap level made to trick unsuspecting wanderers into thinking they have escaped the backrooms. The Level is presumably a \"web\" created by its only <a href=\"#APP#/entities/scratcher/\">Entity</a>. The level resembles an abandoned library with no books on its shelves. There is also a Computer in the center desk in the level that turns on whenever you spawn into the level.\n</p>",
@@ -1373,7 +1478,7 @@
    "kind": "main",
    "leadHtml": "<p><i>\"I don't think that thing can see me. I just need to stay quiet...\"</i>\n</p><p><small>- The Player at the start of the Level</small>\n</p>",
    "name": "The End",
-   "order": 10,
+   "order": 11,
    "part": null,
    "sanity": "Class 1 - Minimal Sanity Risk",
    "secretParentId": "level-exclamation",
@@ -1523,7 +1628,7 @@
    "kind": "main",
    "leadHtml": "<p><i>\"BE iNSiDE AND TURN THE LiGHTS OFF BEFORE THE 10PM CURFEW\"</i>\n</p><p><small>- The Note at the start of the Level</small>\n</p>",
    "name": "Level 94",
-   "order": 11,
+   "order": 12,
    "part": 2,
    "sanity": "Class 3 - Severe Sanity Risk",
    "secretParentId": "the-end",
@@ -1628,7 +1733,7 @@
    "kind": "main",
    "leadHtml": "<p><i>\"Who's that breathing coming from? I should probably sneak so whatever it is doesn't hear me.\"</i>\n</p><p><small>- The Player after encountering the Wretch for the first time</small>\n</p>",
    "name": "Level 6",
-   "order": 12,
+   "order": 13,
    "part": 2,
    "sanity": "N/A",
    "secretParentId": "level-94",
@@ -1755,7 +1860,7 @@
    "kind": "main",
    "leadHtml": "<p><i>\"BEWARE OF THE THiNG\"</i>\n</p><p><small>- The Note at the start of Level 7</small>\n</p>",
    "name": "Level 7",
-   "order": 13,
+   "order": 14,
    "part": 3,
    "sanity": "Class 1 - Minimal Sanity Risk",
    "secretParentId": "level-6",
@@ -1868,7 +1973,7 @@
    "kind": "main",
    "leadHtml": "<p><i>\"This stuff smells familiar...kind of like that bug spray...\"</i>\n<small>- The Player in the first Transporter</small>\n</p>",
    "name": "Level 8",
-   "order": 14,
+   "order": 15,
    "part": 3,
    "sanity": "Class 3 - Extreme Sanity Risk",
    "secretParentId": "level-7",
@@ -1927,7 +2032,7 @@
      "title": "Update History"
     },
     {
-     "html": "<ul><li>This level has gone through many changes. Originally, this level was actually the rest of the <a href=\"#APP#/levels/level-188/\">Level 188</a> courtyard, and Fancy thought it looked too generic. Then, he added <a href=\"#APP#/levels/level-moyai/\">Level 🗿</a> but just ended up making Level 0.11 instead because of how similar they look. However, the <a href=\"#APP#/entities/moai-statue/\">Moai Statues</a> were still included throughout the Level in open areas. After a while of the <a href=\"#APP#/entities/moai-statue/\">Statues</a> being in the level, he thought they looked absolutely ridiculous, and then he just deleted them all. The statues still somehow made a small cameo in the Level 0.11 layer in <a href=\"#APP#/levels/level-55-1/\">Level 55.1</a>, and they are one of the things you must take a picture of in the Sub-Level.</li>\n<li>In Multiplayer, the host is always the one that will spawn at the player spawn in Singleplayer.</li>\n<li>The reason why you don't get an <a href=\"#APP#/guides/achievements/\">Achievement</a> for completing this Sub-Level is because of the original idea that this level was originally going to be the rest of the <a href=\"#APP#/levels/level-188/\">Level 188</a> courtyard.</li>\n<li>When Part 3 came out, the <a href=\"#APP#/levels/level-188/\">Level 188</a> courtyard was originally <a href=\"#APP#/levels/level-188/\">Level 188</a>, but in Part 4, a completed <a href=\"#APP#/levels/level-188/\">Level 188</a> was added, making the <a href=\"#APP#/levels/level-188/\">Level 188</a> courtyard a part of Level 0.11.</li>\n<li>The fireplace in the hotel area in the <a href=\"#APP#/levels/level-188/\">Level 188</a> courtyard doesn't have sound, but fans on <a href=\"#APP#/levels/level-1/\">Level 1</a> do have sound when getting close to them.</li>\n<li>The ambience for this level is the same as <a href=\"#APP#/levels/level-0/\">Level 0's</a> Ambience, but with more unnerving sounds included.</li>\n<li>The <a href=\"#APP#/levels/level-188/\">Level 188</a> courtyard is connected to the level because it does not have a loading screen.</li>\n<li>Just like <a href=\"#APP#/levels/level-94/\">Level 94</a> and <a href=\"#APP#/levels/level-6/\">Level 6</a>, the main render of this level and a picture from this wiki page were used on a rewrite of <a href=\"https://backrooms.fandom.com/wiki/Level_0.11\" rel=\"noopener nofollow\" target=\"_blank\">Level 0.11</a>'s page on the Backrooms Fandom wiki.</li></ul>",
+     "html": "<ul><li>This level has gone through many changes. Originally, this level was actually the rest of the <a href=\"#APP#/levels/level-188/\">Level 188</a> courtyard, and Fancy thought it looked too generic. Then, he added <a href=\"#APP#/levels/level-moyai/\">Level 🗿</a> but just ended up making Level 0.11 instead because of how similar they look. However, the Moai Statues were still included throughout the Level in open areas. After a while of the Statues being in the level, he thought they looked absolutely ridiculous, and then he just deleted them all. The statues still somehow made a small cameo in the Level 0.11 layer in <a href=\"#APP#/levels/level-55-1/\">Level 55.1</a>, and they are one of the things you must take a picture of in the Sub-Level.</li>\n<li>In Multiplayer, the host is always the one that will spawn at the player spawn in Singleplayer.</li>\n<li>The reason why you don't get an <a href=\"#APP#/guides/achievements/\">Achievement</a> for completing this Sub-Level is because of the original idea that this level was originally going to be the rest of the <a href=\"#APP#/levels/level-188/\">Level 188</a> courtyard.</li>\n<li>When Part 3 came out, the <a href=\"#APP#/levels/level-188/\">Level 188</a> courtyard was originally <a href=\"#APP#/levels/level-188/\">Level 188</a>, but in Part 4, a completed <a href=\"#APP#/levels/level-188/\">Level 188</a> was added, making the <a href=\"#APP#/levels/level-188/\">Level 188</a> courtyard a part of Level 0.11.</li>\n<li>The fireplace in the hotel area in the <a href=\"#APP#/levels/level-188/\">Level 188</a> courtyard doesn't have sound, but fans on <a href=\"#APP#/levels/level-1/\">Level 1</a> do have sound when getting close to them.</li>\n<li>The ambience for this level is the same as <a href=\"#APP#/levels/level-0/\">Level 0's</a> Ambience, but with more unnerving sounds included.</li>\n<li>The <a href=\"#APP#/levels/level-188/\">Level 188</a> courtyard is connected to the level because it does not have a loading screen.</li>\n<li>Just like <a href=\"#APP#/levels/level-94/\">Level 94</a> and <a href=\"#APP#/levels/level-6/\">Level 6</a>, the main render of this level and a picture from this wiki page were used on a rewrite of <a href=\"https://backrooms.fandom.com/wiki/Level_0.11\" rel=\"noopener nofollow\" target=\"_blank\">Level 0.11</a>'s page on the Backrooms Fandom wiki.</li></ul>",
      "title": "Trivia"
     }
    ],
@@ -1976,7 +2081,7 @@
    "kind": "main",
    "leadHtml": "<p><i>\"PULL ALL THE LEVERS AND RUN THROUGH THE GATE SO iT CAN'T FOLLOW YOU\"</i>\n</p><p><small>- The Note in Level 0.11</small>\n</p>",
    "name": "Level 0.11",
-   "order": 15,
+   "order": 16,
    "part": 3,
    "sanity": null,
    "secretParentId": "level-0",
@@ -2020,11 +2125,11 @@
      "title": "Bases & Outposts"
     },
     {
-     "html": "<p>Sometimes, you may spot some <a href=\"#APP#/entities/male-deathmoth/\">Male Deathmoths</a> underneath a streetlight, but you might not be able to reach them. <a href=\"#APP#/entities/male-deathmoth/\">Male Deathmoths</a> can also be spotted in a house. If you have <a href=\"#APP#/items/bug-spray/\">Bug Spray</a>, you can use it to get <a href=\"#APP#/items/moth-jelly/\">Moth Jelly</a>.\n</p>",
+     "html": "<p>Sometimes, you may spot some Male Deathmoths underneath a streetlight, but you might not be able to reach them. <a href=\"#APP#/entities/male-deathmoth/\">Male Deathmoths</a> can also be spotted in a house. If you have <a href=\"#APP#/items/bug-spray/\">Bug Spray</a>, you can use it to get <a href=\"#APP#/items/moth-jelly/\">Moth Jelly</a>.\n</p>",
      "title": "Male Deathmoths"
     },
     {
-     "html": "<p>This Level has a ton of items you can find. These items include:\n</p>\n<ul><li><a href=\"#APP#/items/almond-water/\">Almond Water</a></li>\n<li><a href=\"#APP#/items/juice/\">Juice</a></li>\n<li><a href=\"#APP#/items/energy-bar/\">Energy Bar</a></li>\n<li><a href=\"#APP#/items/liquid-pain/\">Liquid Pain</a></li>\n<li><a href=\"#APP#/items/flashlight/\">Flashlight</a></li>\n<li><a href=\"#APP#/items/walkie-talkie/\">Walkie Talkie</a></li>\n<li><a href=\"#APP#/items/bug-spray/\">Bug Spray</a></li>\n<li><a href=\"#APP#/items/moth-jelly/\">Moth Jelly</a> (can be obtained by using <a href=\"#APP#/items/bug-spray/\">Bug Spray</a> on <a href=\"#APP#/entities/male-deathmoth/\">Male Deathmoths</a>)</li></ul>",
+     "html": "<p>This Level has a ton of items you can find. These items include:\n</p>\n<ul><li><a href=\"#APP#/items/almond-water/\">Almond Water</a></li>\n<li><a href=\"#APP#/items/juice/\">Juice</a></li>\n<li><a href=\"#APP#/items/energy-bar/\">Energy Bar</a></li>\n<li><a href=\"#APP#/items/liquid-pain/\">Liquid Pain</a></li>\n<li><a href=\"#APP#/items/flashlight/\">Flashlight</a></li>\n<li><a href=\"#APP#/items/walkie-talkie/\">Walkie Talkie</a></li>\n<li><a href=\"#APP#/items/bug-spray/\">Bug Spray</a></li>\n<li><a href=\"#APP#/items/moth-jelly/\">Moth Jelly</a> (can be obtained by using <a href=\"#APP#/items/bug-spray/\">Bug Spray</a> on Male Deathmoths)</li></ul>",
      "title": "Items"
     },
     {
@@ -2100,7 +2205,7 @@
    "kind": "main",
    "leadHtml": "<p><i>\"LOCK THE DOORS BEHIND YOU\"</i>\n</p><p><small>- The Note in Level 9</small>\n</p>",
    "name": "Level 9",
-   "order": 16,
+   "order": 17,
    "part": 3,
    "sanity": "Class 3 - Extreme Sanity Risk",
    "secretParentId": "level-8",
@@ -2212,7 +2317,7 @@
    "kind": "main",
    "leadHtml": "<p><i>\"TURN ON THE WiNDMiLLS, THE LiGHTS WiLL POiNT TOWARDS THE WAY OUT\"</i>\n</p><p><small>- The Note in Level 10</small>\n</p>",
    "name": "Level 10",
-   "order": 17,
+   "order": 18,
    "part": 3,
    "sanity": "Class 2 - Moderate Sanity Risk",
    "secretParentId": "level-9",
@@ -2328,7 +2433,7 @@
    "kind": "main",
    "leadHtml": "<p><i>\"THE CODE SHOULD BE SOMEWHERE AROUND HERE...\"</i>\n</p><p><small>- The Note next to the Elevator</small>\n</p>",
    "name": "Level 3999",
-   "order": 18,
+   "order": 19,
    "part": 3,
    "sanity": "Class 0 - No Sanity Risk",
    "secretParentId": "level-10",
@@ -2444,7 +2549,7 @@
    "kind": "main",
    "leadHtml": "<p><i>\"THE DOORS ARE LOCKED FROM BELOW\"</i>\n</p><p><small>- The Note near the Start of the Level</small>\n</p>",
    "name": "Level 0.2",
-   "order": 19,
+   "order": 20,
    "part": 4,
    "sanity": null,
    "secretParentId": "level-3999",
@@ -2548,7 +2653,7 @@
    "kind": "main",
    "leadHtml": null,
    "name": "The Snackrooms",
-   "order": 20,
+   "order": 21,
    "part": 4,
    "sanity": "Class 0 - No Sanity Risk",
    "secretParentId": "level-0-2",
@@ -2663,7 +2768,7 @@
    "kind": "main",
    "leadHtml": "<p><i>\"FOLLOW THE BLUE LiGHT\"</i>\n</p><p><small>- The Note at the start of the Level</small>\n</p>",
    "name": "Level !~!",
-   "order": 21,
+   "order": 22,
    "part": 4,
    "sanity": null,
    "secretParentId": "the-snackrooms",
@@ -2726,7 +2831,7 @@
      "title": "Soundtrack"
     },
     {
-     "html": "<ul><li>The Courtyard in this Level is designed after a real place, the Holiday Inn at Terminal 4 of Heathrow Airport in London England.</li>\n<li>A smaller version of this Level can be found in <a href=\"#APP#/levels/level-0-11/\">Level 0.11</a> at the end of the Level.</li>\n<li>The Courtyard has 114 windows, which is not enough to fill out all the Levels in the game with them since Fancy mentioned in his 7th Devlog that every window would eventually be another Level for him to add.\n<ul><li>The game currently only has 33 major Levels, which means if you started filling out the windows with the Levels on the left or right side, you wouldn't even be able to complete either of the sides since both of them have 42 windows each. The front side only has 30 windows however, which is more than how many Levels there are in the game.</li></ul></li>\n<li>You won't get the Escape Level 188 <a href=\"#APP#/guides/achievements/\">Achievement</a> for completing Level 188 because it is given for escaping <a href=\"#APP#/levels/level-0-11/\">Level 0.11</a> since Level 188 was once the Level 188 Courtyard in <a href=\"#APP#/levels/level-0-11/\">Level 0.11</a>.</li>\n<li>Originally, <a href=\"#APP#/levels/level-0-11/\">Level 0.11</a> was entirely going to look like Level 188 instead of just having the Courtyard at the end, but later on Fancy thought it looked way too boring and changed it to look like <a href=\"#APP#/levels/level-0-11/\">Level 0.11</a> but never changed the last area featuring the Courtyard likely to keep them as 2 separate Levels. In Part 4, he added what is now entirely Level 188.</li>\n<li>Sometimes the Elevator will take you to floor 3 of The Hotel. This can happen randomly. floor 3 is identical to floor 2, and you will be brought up to the higher balcony when you get there.</li>\n<li>If you are holding an Item in front of a bathroom mirror, you will only see the player's hands.</li></ul>\n<h3>Bugs</h3>\n<ul><li>If you put a TV next to a wall and run and grab it while pushing it into the wall a little, eventually it will go into the wall, and you can grab it while it’s in the wall to clip through the wall. This can be used to entirely skip the level.</li></ul>",
+     "html": "<ul><li>The Courtyard in this Level is designed after a real place, the Holiday Inn at Terminal 4 of Heathrow Airport in London England.</li>\n<li>A smaller version of this Level can be found in <a href=\"#APP#/levels/level-0-11/\">Level 0.11</a> at the end of the Level.</li>\n<li>The Courtyard has 114 windows, which is not enough to fill out all the Levels in the game with them since Fancy mentioned in his 7th Devlog that every window would eventually be another Level for him to add.\n<ul><li>The game currently only has 36 major Levels, which means if you started filling out the windows with the Levels on the left or right side, you wouldn't even be able to complete either of the sides since both of them have 42 windows each. The front side only has 30 windows however, which is more than how many Levels there are in the game.</li></ul></li>\n<li>You won't get the Escape Level 188 <a href=\"#APP#/guides/achievements/\">Achievement</a> for completing Level 188 because it is given for escaping <a href=\"#APP#/levels/level-0-11/\">Level 0.11</a> since Level 188 was once the Level 188 Courtyard in <a href=\"#APP#/levels/level-0-11/\">Level 0.11</a>.</li>\n<li>Originally, <a href=\"#APP#/levels/level-0-11/\">Level 0.11</a> was entirely going to look like Level 188 instead of just having the Courtyard at the end, but later on Fancy thought it looked way too boring and changed it to look like <a href=\"#APP#/levels/level-0-11/\">Level 0.11</a> but never changed the last area featuring the Courtyard likely to keep them as 2 separate Levels. In Part 4, he added what is now entirely Level 188.</li>\n<li>Sometimes the Elevator will take you to floor 3 of The Hotel. This can happen randomly. floor 3 is identical to floor 2, and you will be brought up to the higher balcony when you get there.</li>\n<li>If you are holding an Item in front of a bathroom mirror, you will only see the player's hands.</li></ul>\n<h3>Bugs</h3>\n<ul><li>If you put a TV next to a wall and run and grab it while pushing it into the wall a little, eventually it will go into the wall, and you can grab it while it’s in the wall to clip through the wall. This can be used to entirely skip the level.</li></ul>",
      "title": "Trivia"
     }
    ],
@@ -2776,7 +2881,7 @@
    "kind": "main",
    "leadHtml": null,
    "name": "Level 188",
-   "order": 22,
+   "order": 23,
    "part": 4,
    "sanity": "Class 2 - Moderate Sanity Risk",
    "secretParentId": "level-exclamation-tilde-exclamation",
@@ -2899,7 +3004,7 @@
    "kind": "main",
    "leadHtml": "<p><i>\"THAT STUFF WiLL iNFECT YOU IF YOU WALK iNSiDE iT\"</i>\n</p><p><small>- The Note at the start of the Expanded Poolrooms</small>\n</p>",
    "name": "Level 37.2",
-   "order": 23,
+   "order": 24,
    "part": 4,
    "sanity": null,
    "secretParentId": "level-188",
@@ -2909,13 +3014,13 @@
    "walkthroughHtml": "<h3>Part 1: Entering the Expanded Poolrooms</h3>\n<p>Once you first spawn in, you will find yourself in a big room with windows, and a hole that you must enter to proceed onto the rest of the Level. When you enter the next area, there will be a pool that has the <a href=\"#APP#/entities/hydrolitis-plague/\">Hydrolitis Plague</a>. Then you will find a Floatie Boat. Get in the Boat and start travelling. Shortly in, the path will have no more water, which means you will have to take a ladder to go up to the Valves. There are 4 Valves, and all you need to do is turn them all on. They are on the right side as well. Once you turn on all the Valves, the path will fill with water, and you will be able to continue on. You will then go down a very fast water path. In the next area, the water will be too low to continue. There will be a nearby ladder, and when you get up, the entrance to the first Dark Poolrooms area will be accessible. There will be 3 ladders, and you will arrive in the first Dark Poolrooms area after going down any one of them.\n</p>\n<h3>Part 2: Visiting the Dark Poolrooms</h3>\n<p>In the Dark Poolrooms, you must go around and turn 4 Valves in order to fill up a tank with water in it. There are also rooms that contain grass, fake outside walls, and giant mushrooms. These rooms resemble Level -33.5 from the <a href=\"https://backrooms.fandom.com/es/wiki/Wiki_Backrooms\" rel=\"noopener nofollow\" target=\"_blank\">Spanish Backrooms Wiki</a>. Each area has one of these rooms. Just make sure you keep an eye out for the <a href=\"#APP#/entities/clump/\">Clumps</a> in the Level. If it spots you, just hide in the water and he will leave you alone. Once all of the Valves are turned, you can go back to the Expanded Poolrooms.\n</p>\n<h3>Part 3: Back on the Surface</h3>\n<p>When you get back to the Expanded Poolrooms, the water will be filled, and you will be able to get back in the Floatie Boat and continue on. However, shortly into travelling, you run into another obstacle, which is a giant pit. You must then once again go up the ladder on the left or right and turn all the valves (this time there's 4 on the left and the right) there's also a bridge that will let you easily get to the other side. However, if you run on it, it will break so be careful. Once all the Valves are turned, the pit will be filled, and you can get back in the Floatie Boat and continue travelling. However, soon enough, there will be another obstacle. The path cuts off, so you must get the boat to the other side by lowering the water level. There will be another ladder that you must go up and the entrance to the second Dark Poolrooms area will be there.\n</p>\n<h3>Part 4: Back to the Dark Poolrooms</h3>\n<p>The Second Dark Poolrooms area is similar to the first one, but with a different map layout and with 3 Valves instead of 4. It's the easiest area. However, there is <a href=\"#APP#/entities/hydrolitis-plague/\">Hydrolitis Plague</a> in some parts of the Level. Turn all 3 valves and leave.\n</p>\n<h3>Part 5: Back to the Expanded Poolrooms</h3>\n<p>After leaving the second Dark Poolrooms area, go through the triangular entrance to get to the next part of The Expanded Poolrooms. There will be a hole, and inside is the Floatie Boat. After travelling for a bit, you will run into yet again another obstacle. The water won't be high enough to proceed. So, you will have to take the nearby ladder, and then you will have to take the stairs and then you will arrive at the above part of this area. In this above part, the entrance to the third Dark Poolrooms area will be there.\n</p>\n<h3>Part 6: Down to the Dark Poolrooms Again</h3>\n<p>You know how it works. Same as last time, but just a different map layout. Except this time there are 7 valves instead of 4. Turn all 7 and leave.\n</p>\n<h3>Part 7: Escape!</h3>\n<p>Once you return to the Expanded Poolrooms, the water will be high enough to continue. At this point, you will no longer need the boat, so just get on the stairs and on the other side is a pool with 3 entrances to a big room. This big room has a bunch of colored slides with a staircase leading up to them. It also has a beach ball, and life savers from the original <a href=\"#APP#/levels/level-37/\">Level 37</a>. Go up the staircase and at the top is a room with all 4 of the slides. Enter one of the slides (doesn't matter which one) and you will find yourself in <a href=\"#APP#/levels/level-fun-plus/\">Level Fun+</a>.\n</p>"
   },
   {
-   "appearanceHtml": "<p>Level Fun+ is an open party area with many plastic Tables and chairs present throughout the level. Unlike <a href=\"#APP#/levels/level-fun/\">Level Fun</a>, this level has different colored walls, tons of areas, and more open ones. The floor is covered by a carpet made for little kids, and there are 4 sectors that you must go to in order to escape. The Level is also the home of the leader of the <a href=\"#APP#/entities/partygoer/\">Partygoers</a>: The <a href=\"#APP#/entities/party-host/\">Party Host</a>.\n</p>",
+   "appearanceHtml": "<p>Level Fun+ is an open party area with many plastic Tables and chairs present throughout the level. Unlike <a href=\"#APP#/levels/level-fun/\">Level Fun</a>, this level has different colored walls, tons of areas, and more open ones. The floor is covered by a carpet made for little kids, and there are 4 sectors that you must go to in order to escape. The Level is also the home of the leader of the Partygoers: The <a href=\"#APP#/entities/party-host/\">Party Host</a>.\n</p>",
    "difficulty": 4,
    "difficultyLabel": "Class 4",
    "entities": [
-    "partygoer",
     "party-host",
-    "partypooper"
+    "partypooper",
+    "partygoer"
    ],
    "entrances": [
     "level-37-2"
@@ -3033,22 +3138,182 @@
    "kind": "main",
    "leadHtml": "<p><i>\"EACH AREA HAS A KEY TO PUT iN HERE...\"</i>\n</p><p><small>- The Note in the Party Room</small>\n</p>",
    "name": "Level Fun+",
-   "order": 24,
+   "order": 25,
    "part": 4,
    "sanity": "None",
    "secretParentId": "level-37-2",
    "sourceUrl": "https://escapethebackrooms.fandom.com/wiki/Level_Fun+",
    "subtitle": null,
    "summary": "None",
-   "walkthroughHtml": "<h3>Part 1: The Party Room</h3>\n<p>Once you first spawn in, you will be in a ball pit and connected to it will be the Party Room. The Party Room contains a bunch of Tables with chairs along with 4 different colored hallways. Each hallway leads to a different sector. In every sector, there will be a key that you must obtain to escape. The order of the sectors you go into doesn't matter as you just need all of the keys.\n</p>\n<h3>Part 2: Getting Used to the Sectors</h3>\n<p>The sectors you can find include:\n</p>\n<ul><li>The Party Sector (the bright blue hallway with clouds on the wall)</li>\n<li>The Playhouse Sector (the pink hallway with clouds on the wall)</li>\n<li>The Arcade Sector (the red hallway)</li>\n<li>The Funhouse Sector (the dark blue hallway with plastic balls)</li></ul>\n<ul><li>The Party Sector </li><li>The Playhouse Sector </li><li>The Arcade Sector </li><li>The Funhouse Sector </li></ul>\nThe Party Sector is a massive area with a bunch of walls, Tables, and a large room in the middle containing tables, chairs, and a different wall design. Your goal here is to go around and pop all of the Balloons scattered around because one of them will contain the yellow key. However, the Balloon the yellow key will be in a different room each time. The sector has 3 <a href=\"#APP#/entities/partygoer/\">Partygoers</a> roaming around, so keep an eye out for them.\nThe Playhouse Sector starts off with rooms similar to the original <a href=\"#APP#/levels/level-fun/\">Level Fun</a>, just much smaller. In here you can find a big square room with Balloons everywhere, and a hallway that connects to 3 rooms. These rooms look just like nostalgic houses, and you must find a Tape in one of the 3 rooms. The Tapes only have 1 spawn for each room, so it shouldn't be too hard to find. Once you have the Tape, go back to the room with the Balloons and insert the Tape into the TV. The video shows a Balloon icon, and then the color green will flash on the screen. You must then simply pop a green Balloon. Then, it will do it again, but after green it will show yellow. Then, you have to pop a green and then yellow Balloon. The next color it will show is blue. And then it will show Red. And lastly, pink. If you get a color wrong, all of the Balloons will respawn and you will have to start over. Once all of the Balloons are popped, the secured vault door will open, and inside is a room very similar to the original photo of <a href=\"#APP#/levels/level-fun/\">Level Fun</a>. There is a wooden Table in this room as well as artwork of <a href=\"#APP#/entities/partygoer/\">Partygoers</a> and <a href=\"#APP#/entities/partypooper/\">Partypoopers</a>. On the wooden table is the green key.\nThe Arcade Sector is a neon-type area with an area that features a bunch of golf courses, and also some tables that contain <a href=\"#APP#/items/glowstick/\">Glowsticks</a> as well as a Bowling Alley. In the Golf Area, there are 4 <a href=\"#APP#/items/glowstick/\">Glowstick</a> tables, and each one has a different color glowstick. The colors include green, blue, red, and yellow. You will need one of every color as well as an extra one. Once you've collected all of the <a href=\"#APP#/items/glowstick/\">Glowsticks</a> you need, go up the stairs and enter the dark zone. Get out one of the <a href=\"#APP#/items/glowstick/\">Glowsticks</a> to brighten up the place, as <a href=\"#APP#/items/flashlight/\">Flashlights</a> do not work in the Zone, and then you must go around the darkness and find 4 different symbols. 3 of the symbols are on the walls in the halls, and one of them is in a closet in one of the rooms. The symbols include balloons, a present, an eye, and a rainbow. The rainbow is the one stored in the closet. Once you find a symbol, you must place down the correct <a href=\"#APP#/items/glowstick/\">Glowstick</a> right below it. When you are holding the correct <a href=\"#APP#/items/glowstick/\">Glowstick</a>, the Symbol will light up. The Balloons need a green <a href=\"#APP#/items/glowstick/\">Glowstick</a>, the present will need a red one, the eye will need a yellow one, and the rainbow will need a blue one. There is a <a href=\"#APP#/entities/partygoer/\">Partygoer</a> roaming around the dark zone, so keep an eye out for it. Once all of the <a href=\"#APP#/items/glowstick/\">Glowsticks</a> are placed down, you can leave the dark zone and go to the locked door, and it will be open. Inside will be the blue key.\n<p>The Funhouse Sector is a cluster of rooms with different fun children's activities in them like trampolines, a rock-climbing wall, and more. The room you start off in is fairly normal and appears to be a school classroom. There's a locked blue door and steel gray doors that have bars around them, and on the roof of this classroom lies a <a href=\"#APP#/entities/party-host/\">Party Host</a>. In order to move on, you must kill it. In order to kill it, grab a <a href=\"#APP#/items/firework/\">Firework</a> from a table and throw it at the <a href=\"#APP#/entities/party-host/\">Party Host</a>. Then, the blue door will be unlocked. You will then find yourself in a much bigger room with a wooden pathway as well as other segments. There are more steel doors, but there are no longer bars around them. The next <a href=\"#APP#/entities/party-host/\">Party Host</a> is also above the doors. Every now and then, <a href=\"#APP#/entities/partygoer/\">Partygoers</a> will come out of the doors so killing the <a href=\"#APP#/entities/party-host/\">Party Hosts</a> now won't be that easy. Once you kill the <a href=\"#APP#/entities/party-host/\">Party Host</a>, the next room has a lot of stuff including a rock-climbing wall in the middle, and the <a href=\"#APP#/entities/party-host/\">Party Host</a> is on the top right of the room. Once again, beware of the <a href=\"#APP#/entities/partygoer/\">Partygoers</a>. Once you kill the <a href=\"#APP#/entities/party-host/\">Party Host</a>, you must go into the room on the right side of the room first. \n</p>\nThis room has the <a href=\"#APP#/entities/party-host/\">Party Host</a> above a box with a bunch of presents, and letters reading \"HAPPY BIRTHDAY\". There are no steel doors in this room, however the <a href=\"#APP#/entities/partygoer/\">Partygoers</a> will come from the previous room. After killing the <a href=\"#APP#/entities/party-host/\">Party Host</a>, you can go into the room on the left side. This room is a ball pit with balloons on the wall. There are also pillars, and there actually is a steel door. The <a href=\"#APP#/entities/party-host/\">Party Host</a> in this room is on the ceiling. Kill it, and then you can move onto the next room. The doors to proceed on will be at the top of the room, and this next area is the hardest in this sector. It features a pathway to walk on and a ball pit. The pathway will lead to the <a href=\"#APP#/entities/party-host/\">Party Host</a> right above the steel door. After killing the <a href=\"#APP#/entities/party-host/\">Party Host</a>, you can go up a slope that leads down into an area that doesn't have a ball pit, but does have a trampoline and structural support. The Party Host here is quite high, because it's on the ceiling. Make sure to keep an eye on the steel door as well. Kill the <a href=\"#APP#/entities/party-host/\">Party Host</a>, and a room on the bottom right of this area will unlock that has a ball pit, a slide to go down into the ball pit, and the red key. Collecting the Red Key will make the Sector safe to traverse.\n<h3>Part 3: Opening the Gate</h3>\n<p>Once you have all 4 of the Keys, you can go back to the main area and go up to a Key Machine. In the Key Machine, you must move around the thing in the Machine and go to the Keyhole that corresponds with the color of the Key it has out. Once that is done, insert the key into the hole, and another key will pop out. The previous one will fall down. Now, you must go to the keyhole that corresponds with that key. Then, the key will be swapped out again. And then again. However, after using the last key, the exit gate will open, and you can get to Level 52.\n</p>"
+   "walkthroughHtml": "<h3>Part 1: The Party Room</h3>\n<p>Once you first spawn in, you will be in a ball pit and connected to it will be the Party Room. The Party Room contains a bunch of Tables with chairs along with 4 different colored hallways. Each hallway leads to a different sector. In every sector, there will be a key that you must obtain to escape. The order of the sectors you go into doesn't matter as you just need all of the keys.\n</p>\n<h3>Part 2: Getting Used to the Sectors</h3>\n<p>The sectors you can find include:\n</p>\n<ul><li>The Party Sector (the bright blue hallway with clouds on the wall)</li>\n<li>The Playhouse Sector (the pink hallway with clouds on the wall)</li>\n<li>The Arcade Sector (the red hallway)</li>\n<li>The Funhouse Sector (the dark blue hallway with plastic balls)</li></ul>\n<ul><li>The Party Sector </li><li>The Playhouse Sector </li><li>The Arcade Sector </li><li>The Funhouse Sector </li></ul>\nThe Party Sector is a massive area with a bunch of walls, Tables, and a large room in the middle containing tables, chairs, and a different wall design. Your goal here is to go around and pop all of the Balloons scattered around because one of them will contain the yellow key. However, the Balloon the yellow key will be in a different room each time. The sector has 3 Partygoers roaming around, so keep an eye out for them.\nThe Playhouse Sector starts off with rooms similar to the original <a href=\"#APP#/levels/level-fun/\">Level Fun</a>, just much smaller. In here you can find a big square room with Balloons everywhere, and a hallway that connects to 3 rooms. These rooms look just like nostalgic houses, and you must find a Tape in one of the 3 rooms. The Tapes only have 1 spawn for each room, so it shouldn't be too hard to find. Once you have the Tape, go back to the room with the Balloons and insert the Tape into the TV. The video shows a Balloon icon, and then the color green will flash on the screen. You must then simply pop a green Balloon. Then, it will do it again, but after green it will show yellow. Then, you have to pop a green and then yellow Balloon. The next color it will show is blue. And then it will show Red. And lastly, pink. If you get a color wrong, all of the Balloons will respawn and you will have to start over. Once all of the Balloons are popped, the secured vault door will open, and inside is a room very similar to the original photo of <a href=\"#APP#/levels/level-fun/\">Level Fun</a>. There is a wooden Table in this room as well as artwork of Partygoers and <a href=\"#APP#/entities/partypooper/\">Partypoopers</a>. On the wooden table is the green key.\nThe Arcade Sector is a neon-type area with an area that features a bunch of golf courses, and also some tables that contain <a href=\"#APP#/items/glowstick/\">Glowsticks</a> as well as a Bowling Alley. In the Golf Area, there are 4 <a href=\"#APP#/items/glowstick/\">Glowstick</a> tables, and each one has a different color glowstick. The colors include green, blue, red, and yellow. You will need one of every color as well as an extra one. Once you've collected all of the <a href=\"#APP#/items/glowstick/\">Glowsticks</a> you need, go up the stairs and enter the dark zone. Get out one of the <a href=\"#APP#/items/glowstick/\">Glowsticks</a> to brighten up the place, as <a href=\"#APP#/items/flashlight/\">Flashlights</a> do not work in the Zone, and then you must go around the darkness and find 4 different symbols. 3 of the symbols are on the walls in the halls, and one of them is in a closet in one of the rooms. The symbols include balloons, a present, an eye, and a rainbow. The rainbow is the one stored in the closet. Once you find a symbol, you must place down the correct <a href=\"#APP#/items/glowstick/\">Glowstick</a> right below it. When you are holding the correct <a href=\"#APP#/items/glowstick/\">Glowstick</a>, the Symbol will light up. The Balloons need a green <a href=\"#APP#/items/glowstick/\">Glowstick</a>, the present will need a red one, the eye will need a yellow one, and the rainbow will need a blue one. There is a Partygoer roaming around the dark zone, so keep an eye out for it. Once all of the <a href=\"#APP#/items/glowstick/\">Glowsticks</a> are placed down, you can leave the dark zone and go to the locked door, and it will be open. Inside will be the blue key.\n<p>The Funhouse Sector is a cluster of rooms with different fun children's activities in them like trampolines, a rock-climbing wall, and more. The room you start off in is fairly normal and appears to be a school classroom. There's a locked blue door and steel gray doors that have bars around them, and on the roof of this classroom lies a <a href=\"#APP#/entities/party-host/\">Party Host</a>. In order to move on, you must kill it. In order to kill it, grab a <a href=\"#APP#/items/firework/\">Firework</a> from a table and throw it at the <a href=\"#APP#/entities/party-host/\">Party Host</a>. Then, the blue door will be unlocked. You will then find yourself in a much bigger room with a wooden pathway as well as other segments. There are more steel doors, but there are no longer bars around them. The next <a href=\"#APP#/entities/party-host/\">Party Host</a> is also above the doors. Every now and then, Partygoers will come out of the doors so killing the <a href=\"#APP#/entities/party-host/\">Party Hosts</a> now won't be that easy. Once you kill the <a href=\"#APP#/entities/party-host/\">Party Host</a>, the next room has a lot of stuff including a rock-climbing wall in the middle, and the <a href=\"#APP#/entities/party-host/\">Party Host</a> is on the top right of the room. Once again, beware of the Partygoers. Once you kill the <a href=\"#APP#/entities/party-host/\">Party Host</a>, you must go into the room on the right side of the room first. \n</p>\nThis room has the <a href=\"#APP#/entities/party-host/\">Party Host</a> above a box with a bunch of presents, and letters reading \"HAPPY BIRTHDAY\". There are no steel doors in this room, however the Partygoers will come from the previous room. After killing the <a href=\"#APP#/entities/party-host/\">Party Host</a>, you can go into the room on the left side. This room is a ball pit with balloons on the wall. There are also pillars, and there actually is a steel door. The <a href=\"#APP#/entities/party-host/\">Party Host</a> in this room is on the ceiling. Kill it, and then you can move onto the next room. The doors to proceed on will be at the top of the room, and this next area is the hardest in this sector. It features a pathway to walk on and a ball pit. The pathway will lead to the <a href=\"#APP#/entities/party-host/\">Party Host</a> right above the steel door. After killing the <a href=\"#APP#/entities/party-host/\">Party Host</a>, you can go up a slope that leads down into an area that doesn't have a ball pit, but does have a trampoline and structural support. The Party Host here is quite high, because it's on the ceiling. Make sure to keep an eye on the steel door as well. Kill the <a href=\"#APP#/entities/party-host/\">Party Host</a>, and a room on the bottom right of this area will unlock that has a ball pit, a slide to go down into the ball pit, and the red key. Collecting the Red Key will make the Sector safe to traverse.\n<h3>Part 3: Opening the Gate</h3>\n<p>Once you have all 4 of the Keys, you can go back to the main area and go up to a Key Machine. In the Key Machine, you must move around the thing in the Machine and go to the Keyhole that corresponds with the color of the Key it has out. Once that is done, insert the key into the hole, and another key will pop out. The previous one will fall down. Now, you must go to the keyhole that corresponds with that key. Then, the key will be swapped out again. And then again. However, after using the last key, the exit gate will open, and you can get to Level 52.\n</p>"
   },
   {
-   "appearanceHtml": "<p>Level 52 is a school infested with <a href=\"#APP#/entities/partygoer/\">Partygoers</a>, and also where The Fun War happened. Near the beginning of the Level, there are some dead <a href=\"#APP#/entities/partypooper/\">Partypoopers</a>, with graffiti on the wall saying, \"WE WON THE WAR\". Despite <a href=\"#APP#/entities/partypooper/\">Partypoopers</a> seemingly having gone extinct due to The Fun War, 1 <a href=\"#APP#/entities/partypooper/\">Partypooper</a> is still alive in this Level. \n</p>",
+   "appearanceHtml": "<p>Winter Playpark appears to be an outside environment at night with a red sky, snow covering the ground, trees, and a gas station within the snowy fields.\n</p>",
+   "difficulty": null,
+   "difficultyLabel": "Unknown",
+   "entities": [],
+   "entrances": [],
+   "exits": [],
+   "exitsRaw": "N/A",
+   "extraSections": [
+    {
+     "html": "<h3>Added in</h3>\n\tAfter Party Update (Upcoming update releasing on December 17th)\n\n\t\t<h3>Made in Devlog</h3>\n\tN/A",
+     "title": "Production"
+    },
+    {
+     "html": "<p>TBA\n</p>",
+     "title": "Mission"
+    },
+    {
+     "html": "<p>TBA\n</p>",
+     "title": "Items"
+    },
+    {
+     "html": "<p>TBA\n</p>",
+     "title": "Entities"
+    },
+    {
+     "html": "<p>TBA\n</p>",
+     "title": "Objects"
+    },
+    {
+     "html": "<h3>Entrances</h3>\n<ul><li>Completing <a href=\"#APP#/levels/level-fun-plus/\">Level Fun+</a> and jumping down the well will lead here.</li></ul>\n<h3>Exits</h3>\n<ul><li>Burning all six Plushies and going through the portal will lead to <a href=\"#APP#/levels/level-b25/\">Level B25</a>.</li></ul>",
+     "title": "Entrances & Exits"
+    },
+    {
+     "html": "<table>\n<tbody><tr>\n<th><b>Date</b>\n</th>\n<th><b>Origin</b>\n</th>\n<th><b>Image</b>\n</th>\n<th><b>Description</b>\n</th>\n<th><b>Source</b>\n</th></tr>\n<tr>\n<td>November 13, 2026\n</td>\n<td>NEW LEVEL TEASERS -  After Party Update Steam post\n</td>\n<td><img src=\"#IMG#/images/levels/level-298/body-1.png\" alt=\"NEW LEVEL TEASERS - After Party Update\" width=\"272\" height=\"151\">\n</td>\n<td>The level was revealed for the first time with three pictures under the name \"████████ Winter ████████\", and the reveal that it will be apart of the \"After Party Update\".\n</td>\n<td><a href=\"https://store.steampowered.com/news/app/1943950/view/684144535690806175\" rel=\"noopener nofollow\" target=\"_blank\">Post (Steam)</a>\n</td></tr>\n<tr>\n<td>November 14th, 2026\n</td>\n<td><a href=\"https://www.tiktok.com/@escapethebackroomsgame\" rel=\"noopener nofollow\" target=\"_blank\">Escape the Backrooms TikTok account</a>\n</td>\n<td>N/A\n</td>\n<td>A look at a concrete interior with what appears to be a map of the level with red lights on it, a note, and a fireplace are shown.\n</td>\n<td><a href=\"https://www.tiktok.com/@escapethebackroomsgame/video/7707710669835062550\" rel=\"noopener nofollow\" target=\"_blank\">Video (TikTok)</a>\n</td></tr>\n<tr>\n<td>November 17th, 2026\n</td>\n<td><a href=\"https://www.tiktok.com/@escapethebackroomsgame\" rel=\"noopener nofollow\" target=\"_blank\">Escape the Backrooms TikTok account</a>\n</td>\n<td>N/A\n</td>\n<td>New footage of the level is shown throughout the video. The video caption reads \"M.E.G has recieved a new transmission, picking up Level [REDACTED] More information to follow\".\n</td>\n<td><a href=\"https://www.tiktok.com/@escapethebackroomsgame/video/7709164943450328342\" rel=\"noopener nofollow\" target=\"_blank\">Video (TikTok)</a>\n</td></tr>\n<tr>\n<td>November 28th, 2026\n</td>\n<td><a href=\"https://www.tiktok.com/@escapethebackroomsgame\" rel=\"noopener nofollow\" target=\"_blank\">Escape the Backrooms TikTok account</a>\n</td>\n<td>N/A\n</td>\n<td>New footage of the level is shown throughout the video with a caption in the video that reads \"it's winter in the backrooms\". The video caption reads \"get your big coat, winter is coming\".\n</td>\n<td><a href=\"https://www.tiktok.com/@escapethebackroomsgame/video/7712873149586590998\" rel=\"noopener nofollow\" target=\"_blank\">Video (TikTok)</a>\n</td></tr>\n<tr>\n<td>December 8th, 2026\n</td>\n<td><a href=\"https://www.tiktok.com/@escapethebackroomsgame\" rel=\"noopener nofollow\" target=\"_blank\">Escape the Backrooms TikTok account</a>\n</td>\n<td>N/A\n</td>\n<td>A fireplace in the level is seen throughout the video with a caption in the video that reads \"come relax by the Backrooms fireplace\" that fades out 9 seconds in. The video caption reads \"the nights are drawing in, come get cosy in the backrooms\".\n</td>\n<td><a href=\"https://www.tiktok.com/@escapethebackroomsgame/video/7715110268656815382\" rel=\"noopener nofollow\" target=\"_blank\">Video (TikTok)</a>\n</td></tr>\n<tr>\n<td>December 9th, 2026\n</td>\n<td><a href=\"https://www.tiktok.com/@escapethebackroomsgame\" rel=\"noopener nofollow\" target=\"_blank\">Escape the Backrooms TikTok account</a>\n</td>\n<td>N/A\n</td>\n<td>The release date of the update the level is going to be apart of is revealed along with the level's name revealed to be Winter Playpark, footage of an area in the forest with a lamppost on a seat, and the caption \"DON'T GET LOST IN WINTER PLAYPARK\".\n</td>\n<td><a href=\"https://www.tiktok.com/@escapethebackroomsgame/video/7717325978220891414\" rel=\"noopener nofollow\" target=\"_blank\">Video (TikTok)</a>\n</td></tr></tbody></table>",
+     "title": "History"
+    },
+    {
+     "html": "<h3>The level</h3>\n<ul><li>A look at the gas station of the level from a closer angle can be seen on the cover of the Steam post where the level was announced.</li></ul>\n<h3>Production facts</h3>\n<ul><li>All three of the level teasers from the Steam post where the level was announced have a unreal engine error message at the top left corner.</li></ul>\n<h3>Inspiration</h3>\n<ul><li>This level is based on the Backrooms level \"<a href=\"https://backrooms-wiki.wikidot.com/level-298\" rel=\"noopener nofollow\" target=\"_blank\">Level 298: Winter Playpark</a>\" from the Backrooms wikidot.\n<ul><li>The name Level 298 first appeared on the Lost in Transit cosmetic from the Character Select on a box.</li></ul></li></ul>",
+     "title": "Trivia"
+    }
+   ],
+   "hazards": [],
+   "id": "level-298",
+   "images": [
+    {
+     "file": "levels/level-298/hero.webp",
+     "height": 450,
+     "role": "hero",
+     "sourceFile": "File:████████ Winter ████████ Teaser GIF 2.gif",
+     "width": 800
+    },
+    {
+     "file": "levels/level-298/thumb.webp",
+     "height": 180,
+     "role": "thumb",
+     "sourceFile": "File:████████ Winter ████████ Teaser GIF 2.gif",
+     "width": 320
+    },
+    {
+     "file": "levels/level-298/body-1.png",
+     "height": 151,
+     "role": "body",
+     "sourceFile": "File:NEW LEVEL TEASERS - After Party Update.png",
+     "width": 272
+    }
+   ],
+   "items": [],
+   "kind": "main",
+   "leadHtml": "<p><i>\"DON'T GET LOST IN WINTER PLAYPARK\"</i>\n</p><p><small>- The level's name reveal in the <a href=\"https://www.tiktok.com/@escapethebackroomsgame/video/7717325978220891414\" rel=\"noopener nofollow\" target=\"_blank\">After Party Update trailer</a>.</small>\n</p>",
+   "name": "Level 298",
+   "order": 26,
+   "part": null,
+   "sanity": null,
+   "secretParentId": null,
+   "sourceUrl": "https://escapethebackrooms.fandom.com/wiki/Level_298",
+   "subtitle": "Winter Playpark",
+   "summary": "Winter Playpark appears to be an outside environment at night with a red sky, snow covering the ground, trees, and a gas station within the snowy fields.",
+   "walkthroughHtml": null
+  },
+  {
+   "appearanceHtml": "<p>Level B25 appears to be a modern fancy looking location with chairs, plants, a pool, and other various locations.\n</p>",
+   "difficulty": null,
+   "difficultyLabel": "Unknown",
+   "entities": [],
+   "entrances": [],
+   "exits": [],
+   "exitsRaw": "N/A",
+   "extraSections": [
+    {
+     "html": "<h3>Added in</h3>\n\tAfter Party Update (Upcoming update releasing on December 17th)\n\n\t\t<h3>Made in Devlog</h3>\n\tN/A",
+     "title": "Production"
+    },
+    {
+     "html": "<p>N/A\n</p>",
+     "title": "Mission"
+    },
+    {
+     "html": "<p>N/A\n</p>",
+     "title": "Items"
+    },
+    {
+     "html": "<p>N/A\n</p>",
+     "title": "Entities"
+    },
+    {
+     "html": "<p>Only two objects have been seen to be in this level. These objects are:\n</p>\n<ul><li>Doors</li>\n<li>Note</li></ul>",
+     "title": "Objects"
+    },
+    {
+     "html": "<h3>Entrances</h3>\n<ul><li>N/A</li></ul>\n<h3>Exits</h3>\n<ul><li>N/A</li></ul>",
+     "title": "Entrances & Exits"
+    },
+    {
+     "html": "<table>\n<tbody><tr>\n<th><b>Date</b>\n</th>\n<th><b>Origin</b>\n</th>\n<th><b>Image</b>\n</th>\n<th><b>Description</b>\n</th>\n<th><b>Source</b>\n</th></tr>\n<tr>\n<td>November 13, 2026\n</td>\n<td>NEW LEVEL TEASERS -  After Party Update Steam post\n</td>\n<td><img src=\"#IMG#/images/levels/level-b25/body-2.png\" alt=\"NEW LEVEL TEASERS - After Party Update\" width=\"272\" height=\"151\">\n</td>\n<td>The level was revealed for the first time with two pictures under the name \"██25\", and the reveal that it will be apart of the \"After Party Update\".\n</td>\n<td><a href=\"https://store.steampowered.com/news/app/1943950/view/684144535690806175\" rel=\"noopener nofollow\" target=\"_blank\">Post (Steam)</a>\n</td></tr>\n<tr>\n<td>November 14th, 2026\n</td>\n<td><a href=\"https://www.tiktok.com/@escapethebackroomsgame\" rel=\"noopener nofollow\" target=\"_blank\">Escape the Backrooms TikTok account</a>\n</td>\n<td>N/A\n</td>\n<td>A look at a room with a computer and a \"Relax You're Here Forever\" message are shown.\n</td>\n<td><a href=\"https://www.tiktok.com/@escapethebackroomsgame/video/7707710669835062550\" rel=\"noopener nofollow\" target=\"_blank\">Video (TikTok)</a>\n</td></tr>\n<tr>\n<td>November 24th, 2026\n</td>\n<td><a href=\"https://www.tiktok.com/@escapethebackroomsgame\" rel=\"noopener nofollow\" target=\"_blank\">Escape the Backrooms TikTok account</a>\n</td>\n<td>N/A\n</td>\n<td>New footage of the level is shown throughout the video. The video caption reads \"we all have our loops...\".\n</td>\n<td><a href=\"https://www.tiktok.com/@escapethebackroomsgame/video/7710289558679620886\" rel=\"noopener nofollow\" target=\"_blank\">Video (TikTok)</a>\n</td></tr>\n<tr>\n<td>December 9th, 2026\n</td>\n<td><a href=\"https://www.tiktok.com/@escapethebackroomsgame\" rel=\"noopener nofollow\" target=\"_blank\">Escape the Backrooms TikTok account</a>\n</td>\n<td>N/A\n</td>\n<td>The release date of the update the level is going to be apart of is revealed along with footage of the houses area opening into <a href=\"#APP#/levels/afterparty/\">The Afterparty</a> at the beginning, the level's name revealed to be Level B25, footage of a big room with a bunch of chairs and plants, and the caption \"TAKE A SEAT IN LEVEL B25\".\n</td>\n<td><a href=\"https://www.tiktok.com/@escapethebackroomsgame/video/7717325978220891414\" rel=\"noopener nofollow\" target=\"_blank\">Video (TikTok)</a>\n</td></tr></tbody></table>",
+     "title": "History"
+    },
+    {
+     "html": "<h3>The level</h3>\n<ul><li>Various messages seen throughout the level, the currently known ones include \"Relax You're Here Forever\", and \"Same Furniture Different Reality.\" on a framed picture.</li>\n<li>A look at the doors room of the level from another angle can be seen on the cover of the Steam post where the level was announced, which reveals that there's a pool in the middle of it.</li></ul>",
+     "title": "Trivia"
+    }
+   ],
+   "hazards": [],
+   "id": "level-b25",
+   "images": [
+    {
+     "file": "levels/level-b25/hero.webp",
+     "height": 450,
+     "role": "hero",
+     "sourceFile": "File:██25 Teaser GIF 2.gif",
+     "width": 800
+    },
+    {
+     "file": "levels/level-b25/thumb.webp",
+     "height": 180,
+     "role": "thumb",
+     "sourceFile": "File:██25 Teaser GIF 2.gif",
+     "width": 320
+    },
+    {
+     "file": "levels/level-b25/body-2.png",
+     "height": 151,
+     "role": "body",
+     "sourceFile": "File:NEW LEVEL TEASERS - After Party Update.png",
+     "width": 272
+    }
+   ],
+   "items": [],
+   "kind": "main",
+   "leadHtml": "<b>\"Then I suggest looking away because this is what it looks like in-game.\"</b>\n<p>This page is about an upcoming addition to Escape the Backrooms and contains spoilers, so be warned!<b></b>\n</p>\n\n<p><i>\"TAKE A SEAT IN LEVEL B25\"</i>\n</p><p><small>- The level's name reveal in the <a href=\"https://www.tiktok.com/@escapethebackroomsgame/video/7717325978220891414\" rel=\"noopener nofollow\" target=\"_blank\">After Party Update trailer</a>.</small>\n</p>",
+   "name": "Level B25",
+   "order": 27,
+   "part": null,
+   "sanity": null,
+   "secretParentId": null,
+   "sourceUrl": "https://escapethebackrooms.fandom.com/wiki/Level_B25",
+   "subtitle": null,
+   "summary": "Level B25 appears to be a modern fancy looking location with chairs, plants, a pool, and other various locations.",
+   "walkthroughHtml": null
+  },
+  {
+   "appearanceHtml": "<p>Level 52 is a school infested with Partygoers, and also where The Fun War happened. Near the beginning of the Level, there are some dead <a href=\"#APP#/entities/partypooper/\">Partypoopers</a>, with graffiti on the wall saying, \"WE WON THE WAR\". Despite <a href=\"#APP#/entities/partypooper/\">Partypoopers</a> seemingly having gone extinct due to The Fun War, 1 <a href=\"#APP#/entities/partypooper/\">Partypooper</a> is still alive in this Level. \n</p>",
    "difficulty": 5,
    "difficultyLabel": "Class 5",
    "entities": [
-    "partygoer",
-    "partypooper"
+    "partypooper",
+    "partygoer"
    ],
    "entrances": [
     "level-fun-plus"
@@ -3071,7 +3336,7 @@
      "title": "Production"
     },
     {
-     "html": "<p>Only 2 entities can be found in this level. These entities are:\n</p>\n<ul><li><a href=\"#APP#/entities/partygoer/\">Partygoer</a> (15)</li>\n<li><a href=\"#APP#/entities/partypooper/\">Partypooper</a> (1 alive, 4 dead)</li></ul>",
+     "html": "<p>Only 2 entities can be found in this level. These entities are:\n</p>\n<ul><li>Partygoer (15)</li>\n<li><a href=\"#APP#/entities/partypooper/\">Partypooper</a> (1 alive, 4 dead)</li></ul>",
      "title": "Entities"
     },
     {
@@ -3079,7 +3344,7 @@
      "title": "Items"
     },
     {
-     "html": "<h3>Entrances</h3>\n<ul><li>Open the gate in <a href=\"#APP#/levels/level-fun-plus/\">Level Fun+</a> and enter it to get here.</li></ul>\n<h3>Exits</h3>\n<ul><li>Follow the <a href=\"#APP#/entities/partypooper/\">Partypooper</a> until he arrives at the exit. Then, go up the stairs and you will get to <a href=\"#APP#/levels/level-55-1/\">Level 55.1</a>.</li>\n<li>Go through <a href=\"#APP#/levels/the-hub/\">The Hub</a> Door at the start of the level to get to <a href=\"#APP#/levels/the-hub/\">The Hub</a>.</li></ul>",
+     "html": "<h3>Entrances</h3>\n<ul><li>Open the gate in <a href=\"#APP#/levels/level-fun-plus/\">Level Fun+</a> and enter it to get here.</li></ul>\n<h3>Exits</h3>\n<ul><li>Follow the Partypooper until he arrives at the exit. Then, go up the stairs and you will get to <a href=\"#APP#/levels/level-55-1/\">Level 55.1</a>.</li>\n<li>Go through <a href=\"#APP#/levels/the-hub/\">The Hub</a> Door at the start of the level to get to <a href=\"#APP#/levels/the-hub/\">The Hub</a>.</li></ul>",
      "title": "Entrances & Exits"
     },
     {
@@ -3141,14 +3406,14 @@
    "kind": "main",
    "leadHtml": "<p><i>\"THEY KNOW THE WAY OUT OF THERE...FOLLOW THEM\"</i>\n</p><p><small>- The Note at the start of the Level</small>\n</p>",
    "name": "Level 52",
-   "order": 25,
+   "order": 28,
    "part": 4,
    "sanity": "Class 1 - Minimal Sanity Risk",
    "secretParentId": "level-fun-plus",
    "sourceUrl": "https://escapethebackrooms.fandom.com/wiki/Level_52",
    "subtitle": null,
    "summary": "Level 52 is a infinite school consisting of hallways, cafeterias, and classrooms similar to a school in the frontrooms.",
-   "walkthroughHtml": "<h3>Part 1: Find the Partypooper</h3>\n<p>Once you first spawn in, you will be in the starting class, which is a room with pillars and desks that contain items. There are also doors that lead to the rest of the level. Proceed through these doors and go through the hallway.\n</p>\n<h3>Part 2: Follow the Partypooper</h3>\n<p>Shortly into the Level, you will find a <a href=\"#APP#/entities/partypooper/\">Partypooper</a>. Once getting close to him, he will start moving. Follow the <a href=\"#APP#/entities/partypooper/\">Partypooper</a>, as he will guide you to the exit. However, if he crouches, you must crouch as well because it means that there is a <a href=\"#APP#/entities/partygoer/\">Partygoer</a> nearby. If he is standing up, that means it's safe. If you don't crouch when the <a href=\"#APP#/entities/partypooper/\">Partypooper</a> crouches, the <a href=\"#APP#/entities/partygoer/\">Partygoers</a> will come after you. After a short while of travelling through the school with the <a href=\"#APP#/entities/partypooper/\">Partypooper</a>, you will arrive at the exit. The <a href=\"#APP#/entities/partypooper/\">Partypooper</a> will wave, and now you must go up the stairs to get to <a href=\"#APP#/levels/level-55-1/\">Level 55.1</a>.\n</p>"
+   "walkthroughHtml": "<h3>Part 1: Find the Partypooper</h3>\n<p>Once you first spawn in, you will be in the starting class, which is a room with pillars and desks that contain items. There are also doors that lead to the rest of the level. Proceed through these doors and go through the hallway.\n</p>\n<h3>Part 2: Follow the Partypooper</h3>\n<p>Shortly into the Level, you will find a <a href=\"#APP#/entities/partypooper/\">Partypooper</a>. Once getting close to him, he will start moving. Follow the <a href=\"#APP#/entities/partypooper/\">Partypooper</a>, as he will guide you to the exit. However, if he crouches, you must crouch as well because it means that there is a Partygoer nearby. If he is standing up, that means it's safe. If you don't crouch when the <a href=\"#APP#/entities/partypooper/\">Partypooper</a> crouches, the Partygoers will come after you. After a short while of travelling through the school with the <a href=\"#APP#/entities/partypooper/\">Partypooper</a>, you will arrive at the exit. The <a href=\"#APP#/entities/partypooper/\">Partypooper</a> will wave, and now you must go up the stairs to get to <a href=\"#APP#/levels/level-55-1/\">Level 55.1</a>.\n</p>"
   },
   {
    "appearanceHtml": "<h3>Level 55.1</h3>\n<p>Level 55.1 is a large room with a massive vertical tunnel in the center, and an elevator is connected to the tunnel that can be used to access the various layers. The tunnel has three areas that you can access: Level 0.2, Level 0.3, and <a href=\"#APP#/levels/level-0-11/\">Level 0.11</a>. However, these are smaller versions of their respective levels aside from Level 0.2 and Level 0.3.\n</p>\n<h3>Level 0.2</h3>\n<p>Level 0.2 resembles <a href=\"#APP#/levels/level-0/\">Level 0</a> but with white walls and red carpet.\n</p>\n<h3>Level 0.3</h3>\n<p>Level 0.3 resembles <a href=\"#APP#/levels/level-0/\">Level 0</a> but with a blue hue present everywhere in the area. The <a href=\"#APP#/entities/bacteria/\">Bacteria</a> roams around <a href=\"#APP#/levels/level-0-3/\">Level 0.3</a>.\n</p>\n<h3>Level 0.11</h3>\n<p><a href=\"#APP#/levels/level-0-11/\">Level 0.11</a> resembles <a href=\"#APP#/levels/level-0/\">Level 0</a> but everything is damaged, and the majority of the place is dark. Unlike the original <a href=\"#APP#/levels/level-0-11/\">Level 0.11</a>, <a href=\"#APP#/levels/level-0-11/\">Level 0.11</a> has <a href=\"#APP#/entities/smiler/\">Smilers</a> and a <a href=\"#APP#/entities/skin-stealer/\">Skin-Stealer</a> roaming around. There are also two groups of 3 inanimate <a href=\"#APP#/entities/moai-statue/\">Moai Statues</a> you can find. \n</p>",
@@ -3207,7 +3472,7 @@
      "title": "Audio"
     },
     {
-     "html": "<ul><li>This is an original Sublevel custom-made just for the game.</li>\n<li>This is the only Sublevel whose parent level isn't in the game.</li>\n<li>The ambience of this Level is reused from the lights out ambience in <a href=\"#APP#/levels/the-end/\">The End</a>.</li>\n<li>The appearance of this Level originates from a Streetview on Google Earth, which appeared as the large tunnel with <a href=\"#APP#/levels/level-0/\">Level 0</a> nearby it. The location of it is \"Fort Campbell\" and it is now removed, however The Hub Mode description mentions how the level first appeared on a satellite image referencing the Google Earth appearance of the level. The idea of the Level containing multiple Sublevels traversable through the use of an Elevator is an original idea.</li>\n<li>Despite the video where this level was revealed, it doesn't appear on the backrooms wikidot.</li>\n<li>In the game files, this Level is called \"Tunnel Level\".</li>\n<li>The <a href=\"#APP#/entities/moai-statue/\">Moai Statues</a> are a reference to the removed <a href=\"#APP#/entities/moai-statue/\">Moai Statue</a> Entities in Level 0.11.</li>\n<li>This Level was originally shown to have a view of <a href=\"#APP#/levels/level-0/\">Level 0</a> at the top floor similar to the original image of this Level, but this for some reason got removed.\n<ul><li>This could have been due to the Level not being connected to <a href=\"#APP#/levels/level-0/\">Level 0</a>, but instead <a href=\"#APP#/levels/level-52/\">Level 52</a>.</li></ul></li>\n<li>The lever to control the Elevator was originally planned to be separate from the elevator, meaning that you would have to have somebody at the top controlling the elevator, but this would have made the Level impossible to complete in Singleplayer, so the Lever got moved to the elevator for both Singleplayer and Multiplayer. It is unknown why this wasn't kept for Multiplayer, but it might return.</li>\n<li>If you use a <a href=\"#APP#/items/flashlight/\">Flashlight</a> to see the dark areas of the top floor, you will find a wall texture similar to the <a href=\"#APP#/levels/level-0/\">Level 0</a> one.</li>\n<li>This is the only Level in the game to have fall damage.</li></ul>",
+     "html": "<ul><li>This is an original Sublevel custom-made just for the game.</li>\n<li>This is the only Sublevel whose parent level isn't in the game.</li>\n<li>The ambience of this Level is reused from the lights out ambience in <a href=\"#APP#/levels/the-end/\">The End</a>.</li>\n<li>The appearance of this Level originates from a Streetview on Google Earth, which appeared as the large tunnel with <a href=\"#APP#/levels/level-0/\">Level 0</a> nearby it. The location of it is \"Fort Campbell\" and it is now removed, however The Hub Mode description mentions how the level first appeared on a satellite image referencing the Google Earth appearance of the level. The idea of the Level containing multiple Sublevels traversable through the use of an Elevator is an original idea.</li>\n<li>Despite the video where this level was revealed, it doesn't appear on the backrooms wikidot.</li>\n<li>In the game files, this Level is called \"Tunnel Level\".</li>\n<li>The Moai Statues are a reference to the removed Moai Statue Entities in Level 0.11.</li>\n<li>This Level was originally shown to have a view of <a href=\"#APP#/levels/level-0/\">Level 0</a> at the top floor similar to the original image of this Level, but this for some reason got removed.\n<ul><li>This could have been due to the Level not being connected to <a href=\"#APP#/levels/level-0/\">Level 0</a>, but instead <a href=\"#APP#/levels/level-52/\">Level 52</a>.</li></ul></li>\n<li>The lever to control the Elevator was originally planned to be separate from the elevator, meaning that you would have to have somebody at the top controlling the elevator, but this would have made the Level impossible to complete in Singleplayer, so the Lever got moved to the elevator for both Singleplayer and Multiplayer. It is unknown why this wasn't kept for Multiplayer, but it might return.</li>\n<li>If you use a <a href=\"#APP#/items/flashlight/\">Flashlight</a> to see the dark areas of the top floor, you will find a wall texture similar to the <a href=\"#APP#/levels/level-0/\">Level 0</a> one.</li>\n<li>This is the only Level in the game to have fall damage.</li></ul>",
      "title": "Trivia"
     }
    ],
@@ -3279,14 +3544,14 @@
    "kind": "main",
    "leadHtml": "<b>\"So the next level i'm going to add is a custom level called Level 55.1\"</b>\n<p>This page is about something that is entirely made specifically for Escape the Backrooms, so don't expect to find it on other Backrooms wikis.<b></b>\n</p>\n\n<p><i>\"WE NEED MORE EViDENCE TO STUDY THEM\"</i>\n</p><p><small>- The Note at the start of the Level</small>\n</p>",
    "name": "Level 55.1",
-   "order": 26,
+   "order": 29,
    "part": 4,
    "sanity": null,
    "secretParentId": "level-52",
    "sourceUrl": "https://escapethebackrooms.fandom.com/wiki/Level_55.1",
    "subtitle": null,
    "summary": "Level 55.1 Level 55.1 is a large room with a massive vertical tunnel in the center, and an elevator is connected to the tunnel that can be used to access the various layers. The tunnel has three areas that you can access: Level 0.2, Level 0.3, and Level 0.11 . However, these are smaller versions of their respective levels aside from Level 0.2 and Level 0.3.",
-   "walkthroughHtml": "<h3>Part 1: Photography left off</h3>\n<p>Upon spawning in, you might want to pick up some items on the tables of the first hallway, they might be useful. Then, head to the tunnel itself and pick up a <a href=\"#APP#/items/camera/\">Camera</a> from the table next to the 6 computers. On the <a href=\"#APP#/items/camera/\">Camera</a>, you'll see a photo attached to it. To escape the level, you and your teammates must travel to the locations using the elevator and use the <a href=\"#APP#/items/camera/\">Camera</a> to take pictures of the photos.\n</p><p><b>The Photos Include:</b>\n</p>\n<ul><li>If you're playing alone, the first photo is of a message spray painted on one of the walls reading \"Who is here?\" in Level 0.2. If you're not playing alone, it will be an image of 1-3 players depending on how many people you're playing with.</li>\n<li>A construction area in Level 0.2.</li>\n<li>A rundown van in Level 0.3.</li>\n<li>The <a href=\"#APP#/entities/bacteria/\">Bacteria</a> in Level 0.3.</li>\n<li>The <a href=\"#APP#/entities/moai-statue/\">Moai Statues</a> in <a href=\"#APP#/levels/level-0-11/\">Level 0.11</a>.</li>\n<li>The <a href=\"#APP#/entities/skin-stealer/\">Skin-Stealer</a> in <a href=\"#APP#/levels/level-0-11/\">Level 0.11</a> (disguised or not).</li></ul>\n<h3>Part 2: Overgrown</h3>\n<p>After everything has been photographed, the screen on all the <a href=\"#APP#/items/camera/\">Cameras</a> will turn white and the iron gate in the ceiling will open. Take the elevator up through the gate instead of deeper into the tunnel, and upon reaching the top, a new area will be accessible. In there, there's a room that looks like an overgrown version of <a href=\"#APP#/levels/level-0/\">Level 0</a>. Most importantly, the room has 2 doors at the end. On the other side of the doors, there is a white void. Jumping in the white void will give you the Wrong Door <a href=\"#APP#/guides/endings/\">Ending</a>. \n</p>"
+   "walkthroughHtml": "<h3>Part 1: Photography left off</h3>\n<p>Upon spawning in, you might want to pick up some items on the tables of the first hallway, they might be useful. Then, head to the tunnel itself and pick up a <a href=\"#APP#/items/camera/\">Camera</a> from the table next to the 6 computers. On the <a href=\"#APP#/items/camera/\">Camera</a>, you'll see a photo attached to it. To escape the level, you and your teammates must travel to the locations using the elevator and use the <a href=\"#APP#/items/camera/\">Camera</a> to take pictures of the photos.\n</p><p><b>The Photos Include:</b>\n</p>\n<ul><li>If you're playing alone, the first photo is of a message spray painted on one of the walls reading \"Who is here?\" in Level 0.2. If you're not playing alone, it will be an image of 1-3 players depending on how many people you're playing with.</li>\n<li>A construction area in Level 0.2.</li>\n<li>A rundown van in Level 0.3.</li>\n<li>The <a href=\"#APP#/entities/bacteria/\">Bacteria</a> in Level 0.3.</li>\n<li>The Moai Statues in <a href=\"#APP#/levels/level-0-11/\">Level 0.11</a>.</li>\n<li>The <a href=\"#APP#/entities/skin-stealer/\">Skin-Stealer</a> in <a href=\"#APP#/levels/level-0-11/\">Level 0.11</a> (disguised or not).</li></ul>\n<h3>Part 2: Overgrown</h3>\n<p>After everything has been photographed, the screen on all the <a href=\"#APP#/items/camera/\">Cameras</a> will turn white and the iron gate in the ceiling will open. Take the elevator up through the gate instead of deeper into the tunnel, and upon reaching the top, a new area will be accessible. In there, there's a room that looks like an overgrown version of <a href=\"#APP#/levels/level-0/\">Level 0</a>. Most importantly, the room has 2 doors at the end. On the other side of the doors, there is a white void. Jumping in the white void will give you the Wrong Door <a href=\"#APP#/guides/endings/\">Ending</a>. \n</p>"
   },
   {
    "appearanceHtml": "<p>Level 421 is a giant children's hospital called \"Bruce's Discovery Center\" with a shark mascot named Bruce. The level is split into three areas: the M.E.G. base, Bruce's Discovery Center, and the Plastic Mariana. \n</p>\n<h3>The M.E.G. base</h3>\n<p>The M.E.G. base is a small room seemingly owned by M.E.G. containing four chambers of <a href=\"#APP#/items/plastic-ball-2/\">plastic balls</a> with one broken and missing a lot of balls with one color changing in a path throughout the other balls.\n</p>\n<h3>Bruce's Discovery Center</h3>\n<p>Bruce's Discovery Center consists of a bunch of hallways with hospital rooms, posters on the wall, chairs, <a href=\"#APP#/entities/mini-bruce/\">Mini-Bruces</a>, and multiple <a href=\"#APP#/entities/scratcher/\">Scratchers</a> roaming throughout.\n</p>\n<h3>The Plastic Mariana</h3>\n<p>The Plastic Mariana is a giant ball pit with pillars, playgrounds, four lighthouses, and other objects scattered throughout, with a <a href=\"#APP#/entities/bruce/\">shark</a> named after the level mascot roaming the ball pit. A room with four basketball hoops can also be reached after turning on the four lighthouses in the area.\n</p>",
@@ -3297,7 +3562,7 @@
     "scratcher",
     "bruce",
     "light-snake",
-    "unknown-dark-entity"
+    "monstrous-bird"
    ],
    "entrances": [
     "the-bunker"
@@ -3344,7 +3609,7 @@
      "title": "History"
     },
     {
-     "html": "<h3>The level</h3>\n<ul><li>This level is one of the only two secret levels to not have an achievement for completing it. The other being <a href=\"#APP#/levels/the-bunker/\">the Bunker</a>.</li>\n<li>This is currently the level with the most amount of entity species in the game, having a total of five.</li>\n<li>This is the first and currently only secret level to have more card scanners after its entry scanner, and to have a color-coded lock, and its the first and currently only level to have colored notes.</li>\n<li>This is the second level to have lighthouses in it, the other being <a href=\"#APP#/levels/level-7/\">Level 7</a>.</li>\n<li>The three posters found throughout the level say the following:\n<ul><li>SMILE! WE'RE HERE TO TAKE CARE OF YOU.</li>\n<li>DIVE INTO THE FUN!</li>\n<li>STAY CALM! YOU ARE PROTECTED WITH US</li></ul></li>\n<li>Scratch marks can be seen throughout the level, which hence the name Scratcher, were probably left by them.</li>\n<li>The ambiences of this level are reused from <a href=\"#APP#/levels/level-exclamation-tilde-exclamation/\">Level !~!</a>, <a href=\"#APP#/levels/level-0-11/\">Level 0.11</a>, <a href=\"#APP#/levels/level-you-cheated/\">Level You Cheated</a>, and <a href=\"#APP#/levels/level-6/\">Level 6</a>.</li>\n<li>This is the first secret level to release after Version 1.0.</li>\n<li>This level is the first and currently only one to release on its own.\n<ul><li>This goes against what Fancy said in his <a href=\"https://www.youtube.com/watch?v=_S2EXOKlo_c\" rel=\"noopener nofollow\" target=\"_blank\">4th</a> Escape the Backrooms devlog, where he stated that he was initially going to release the new levels one by one but decided against it due to not wanting players to play the game for a tiny bit more and then have to wait again and the new levels having been very complete.</li></ul></li>\n<li>This is currently the only level in the game that hasn't been talked about in Fancy's Devlogs.</li>\n<li>Despite this level being announced after <a href=\"#APP#/levels/the-afterparty/\">The Afterparty</a>, the complete <a href=\"#APP#/levels/level-you-cheated/\">Level You Cheated</a>, the <a href=\"#APP#/levels/unknown-dark-level/\">Unknown Dark Level</a>, and <a href=\"#APP#/entities/unknown-dark-entity/\">Level ???</a>, it still released before them.\n<ul><li>This is the first and currently only time this has ever happened.</li></ul></li>\n<li>This level had a dedicated <a href=\"https://www.youtube.com/watch?v=KCjQmW-4Rro\" rel=\"noopener nofollow\" target=\"_blank\">trailer</a> for it.\n<ul><li>This is one of the only two levels to have its own trailer, the other being <a href=\"#APP#/levels/the-afterparty/\">The Afterparty</a>.</li></ul></li></ul>\n<h3>Lore &amp; theories</h3>\n<ul><li>A description of the level that explains the level's lore was given with the level name reveal, \"The M.E.G were researching a new entity - a living, sentient, plastic polymer ball. Now it's escaped into a children's hospital, and a no-clip zone has been located inside Bruce's Discovery Centre. Where will it lead?\".\n<ul><li>In this description, Center is spelled as \"Centre\", due to Secret Mode being an England studio.</li></ul></li></ul>\n<ul><li>A TikTok <a href=\"https://www.tiktok.com/@escapethebackroomsgame/video/7681327930315738390\" rel=\"noopener nofollow\" target=\"_blank\">video</a> from the Escape the Backrooms TikTok account gave some information on the entities in the level.\n<ul><li>The Scratchers appear damaged due to them being experimented on by scientists, who believed they would die if abandoned, but that is not the case as the Scratchers are still alive.</li>\n<li>It was said that the <a href=\"#APP#/entities/mini-bruce/\">Mini-Bruces</a> are neutral but not an instant threat to one's health, which is interesting since they don't seem to do anything.</li>\n<li>The only information given on Bruce that wasn't survival advice said that it's an entity that looks and acts like a shark and that the archive notes aren't lengthy.</li>\n<li>Not much research was done on the <a href=\"#APP#/entities/light-snake/\">Light Snake</a> and that it seems to be friendly if players light up its surroundings, which it's entirely non-hostile, and this was hinting at having to turn on all four lighthouses so it can form a circle that a player can noclip through to get to the basketball hoop room.</li>\n<li>The information was said to come from the unredacted files of the M.E.G. archive, which seems to be a made-up thing by Secret Mode, but it might be or might be related to the computer documents from the computers in <a href=\"#APP#/levels/the-hub/\">The Hub's</a> <a href=\"#APP#/levels/the-m-e-g-base/\">M.E.G. base</a>.</li></ul></li></ul>\n<h3>Community</h3>\n<ul><li>So far, only Secret Mode and Mattfor have discussed and shown this level before.</li>\n<li>When the level was first revealed, the caption \"Endless... Suffocating.../Endless. Suffocating.\" accompanied it, and the title of \"Bruce's Discovery Center\" was hidden as \"bruce's [Redacted]\".\n<ul><li>In the first teaser image of the level, the title could be seen on a sign in a caged area, but it was distant, making it hard to tell what it said.</li>\n<li>Before the level was revealed to be Level 421, there was only one indication on the level being Level 421, which was the endless suffocating caption, since it seems to be referring to the fact that the Plastic Mariana is an endless ball pit.</li></ul></li>\n<li>The teaser images apart of the level name reveal are titled, \"Plastic_Mariana_17a_w_WIP\", \"Plastic_Mariana_2a_w_WIP\", \"Plastic_Mariana_20a_w_WIP\", \"Plastic_Mariana_5a_w_WIP\" in order. The most notable part about them being \"Plastic_Mariana\", the sub-name of the level.</li>\n<li>If you brighten the teaser images apart of the level name reveal, more of the level can be seen.\n<ul><li>In the caged off area image, a hallway with more chairs on the left side, windows from the caged off area on the left, and a wooden door and a further down corridor on the right can be seen.</li>\n<li>In the dark room with stairs image, there's a single ball pit ball that's on the left of the <a href=\"#APP#/entities/mini-bruce/\">Mini-Bruce</a>, and what's past the corridor below the stairs includes a blue arch block and what appears to be another door or some sort of corridor.</li></ul></li></ul>\n<h3>Bugs</h3>\n<ul><li>Sometimes, scanning an ID card too close to the card scanner at the entrance to the M.E.G. base will cause the scanner to not scan the card.</li>\n<li>The sound of the Scratcher that walks by at the start of Bruce's Discovery Center is a separate sound from the Scratcher itself, so if a player gets close to it, two whispering sounds can be heard by them.</li>\n<li>Sometimes, the Scratcher that walks by at the start of Bruce's Discovery Center will not appear.</li>\n<li>A plastic ball can be found clipped into the ground in Bruce's Discovery Center.</li>\n<li>Untextured <a href=\"#APP#/items/toy/\">Toys</a> can be found on a stretcher in Bruce's Discovery Center.</li>\n<li>Stepping into any ball pit will cause the sounds of moving in a ball pit to continue playing for that player when stepping out.</li>\n<li>If a player is in a ball pit or the game thinks you are, they can look down and be able to grab endless balls from around them.</li></ul>\n<h3>Media &amp; references</h3>\n<ul><li>The name of the hospital's shark mascot Bruce might be a reference to the movie <a href=\"https://en.wikipedia.org/wiki/Finding_Nemo\" rel=\"noopener nofollow\" target=\"_blank\">Finding Nemo</a>, which has a great white shark named Bruce.</li>\n<li>The \"SMILE!\" poster is a clear reference to the cover of the movie <a href=\"https://en.wikipedia.org/wiki/Jaws_(film)\" rel=\"noopener nofollow\" target=\"_blank\">Jaws</a>.</li></ul>\n<h3>Level inspiration</h3>\n<ul><li>This level is based on the Backrooms level, \"<a href=\"https://backrooms-wiki.wikidot.com/level-421\" rel=\"noopener nofollow\" target=\"_blank\">Level 421 - Plastic Mariana</a>\" from the Backrooms wikidot.\n<ul><li>The children's hospital and Bruce mascot parts of the level seem to be original, as they are not apart of the original level.</li></ul></li></ul>",
+     "html": "<h3>The level</h3>\n<ul><li>This level is one of the only two secret levels to not have an achievement for completing it. The other being <a href=\"#APP#/levels/the-bunker/\">the Bunker</a>.</li>\n<li>This is currently the level with the most amount of entity species in the game, having a total of five.</li>\n<li>This is the first and currently only secret level to have more card scanners after its entry scanner, and to have a color-coded lock, and its the first and currently only level to have colored notes.</li>\n<li>This is the second level to have lighthouses in it, the other being <a href=\"#APP#/levels/level-7/\">Level 7</a>.</li>\n<li>The three posters found throughout the level say the following:\n<ul><li>SMILE! WE'RE HERE TO TAKE CARE OF YOU.</li>\n<li>DIVE INTO THE FUN!</li>\n<li>STAY CALM! YOU ARE PROTECTED WITH US</li></ul></li>\n<li>Scratch marks can be seen throughout the level, which hence the name Scratcher, were probably left by them.</li>\n<li>The ambiences of this level are reused from <a href=\"#APP#/levels/level-exclamation-tilde-exclamation/\">Level !~!</a>, <a href=\"#APP#/levels/level-0-11/\">Level 0.11</a>, <a href=\"#APP#/levels/level-you-cheated/\">Level You Cheated</a>, and <a href=\"#APP#/levels/level-6/\">Level 6</a>.</li>\n<li>This is the first secret level to release after Version 1.0.</li>\n<li>This level is the first and currently only one to release on its own.\n<ul><li>This goes against what Fancy said in his <a href=\"https://www.youtube.com/watch?v=_S2EXOKlo_c\" rel=\"noopener nofollow\" target=\"_blank\">4th</a> Escape the Backrooms devlog, where he stated that he was initially going to release the new levels one by one but decided against it due to not wanting players to play the game for a tiny bit more and then have to wait again and the new levels having been very complete.</li></ul></li>\n<li>This is currently the only level in the game that hasn't been talked about in Fancy's Devlogs.</li>\n<li>Despite this level being announced after <a href=\"#APP#/levels/afterparty/\">The Afterparty</a>, the complete <a href=\"#APP#/levels/level-you-cheated/\">Level You Cheated</a>, the <a href=\"#APP#/levels/unknown-dark-level/\">Unknown Dark Level</a>, and <a href=\"#APP#/entities/monstrous-bird/\">Level ???</a>, it still released before them.\n<ul><li>This is the first and currently only time this has ever happened.</li></ul></li>\n<li>This level had a dedicated <a href=\"https://www.youtube.com/watch?v=KCjQmW-4Rro\" rel=\"noopener nofollow\" target=\"_blank\">trailer</a> for it.\n<ul><li>This is one of the only two levels to have its own trailer, the other being <a href=\"#APP#/levels/afterparty/\">The Afterparty</a>.</li></ul></li></ul>\n<h3>Lore &amp; theories</h3>\n<ul><li>A description of the level that explains the level's lore was given with the level name reveal, \"The M.E.G were researching a new entity - a living, sentient, plastic polymer ball. Now it's escaped into a children's hospital, and a no-clip zone has been located inside Bruce's Discovery Centre. Where will it lead?\".\n<ul><li>In this description, Center is spelled as \"Centre\", due to Secret Mode being an England studio.</li></ul></li></ul>\n<ul><li>A TikTok <a href=\"https://www.tiktok.com/@escapethebackroomsgame/video/7681327930315738390\" rel=\"noopener nofollow\" target=\"_blank\">video</a> from the Escape the Backrooms TikTok account gave some information on the entities in the level.\n<ul><li>The Scratchers appear damaged due to them being experimented on by scientists, who believed they would die if abandoned, but that is not the case as the Scratchers are still alive.</li>\n<li>It was said that the <a href=\"#APP#/entities/mini-bruce/\">Mini-Bruces</a> are neutral but not an instant threat to one's health, which is interesting since they don't seem to do anything.</li>\n<li>The only information given on Bruce that wasn't survival advice said that it's an entity that looks and acts like a shark and that the archive notes aren't lengthy.</li>\n<li>Not much research was done on the <a href=\"#APP#/entities/light-snake/\">Light Snake</a> and that it seems to be friendly if players light up its surroundings, which it's entirely non-hostile, and this was hinting at having to turn on all four lighthouses so it can form a circle that a player can noclip through to get to the basketball hoop room.</li>\n<li>The information was said to come from the unredacted files of the M.E.G. archive, which seems to be a made-up thing by Secret Mode, but it might be or might be related to the computer documents from the computers in <a href=\"#APP#/levels/the-hub/\">The Hub's</a> <a href=\"#APP#/levels/the-m-e-g-base/\">M.E.G. base</a>.</li></ul></li></ul>\n<h3>Community</h3>\n<ul><li>So far, only Secret Mode and Mattfor have discussed and shown this level before.</li>\n<li>When the level was first revealed, the caption \"Endless... Suffocating.../Endless. Suffocating.\" accompanied it, and the title of \"Bruce's Discovery Center\" was hidden as \"bruce's [Redacted]\".\n<ul><li>In the first teaser image of the level, the title could be seen on a sign in a caged area, but it was distant, making it hard to tell what it said.</li>\n<li>Before the level was revealed to be Level 421, there was only one indication on the level being Level 421, which was the endless suffocating caption, since it seems to be referring to the fact that the Plastic Mariana is an endless ball pit.</li></ul></li>\n<li>The teaser images apart of the level name reveal are titled, \"Plastic_Mariana_17a_w_WIP\", \"Plastic_Mariana_2a_w_WIP\", \"Plastic_Mariana_20a_w_WIP\", \"Plastic_Mariana_5a_w_WIP\" in order. The most notable part about them being \"Plastic_Mariana\", the sub-name of the level.</li>\n<li>If you brighten the teaser images apart of the level name reveal, more of the level can be seen.\n<ul><li>In the caged off area image, a hallway with more chairs on the left side, windows from the caged off area on the left, and a wooden door and a further down corridor on the right can be seen.</li>\n<li>In the dark room with stairs image, there's a single ball pit ball that's on the left of the <a href=\"#APP#/entities/mini-bruce/\">Mini-Bruce</a>, and what's past the corridor below the stairs includes a blue arch block and what appears to be another door or some sort of corridor.</li></ul></li></ul>\n<h3>Bugs</h3>\n<ul><li>Sometimes, scanning an ID card too close to the card scanner at the entrance to the M.E.G. base will cause the scanner to not scan the card.</li>\n<li>The sound of the Scratcher that walks by at the start of Bruce's Discovery Center is a separate sound from the Scratcher itself, so if a player gets close to it, two whispering sounds can be heard by them.</li>\n<li>Sometimes, the Scratcher that walks by at the start of Bruce's Discovery Center will not appear.</li>\n<li>A plastic ball can be found clipped into the ground in Bruce's Discovery Center.</li>\n<li>Untextured <a href=\"#APP#/items/toy/\">Toys</a> can be found on a stretcher in Bruce's Discovery Center.</li>\n<li>Stepping into any ball pit will cause the sounds of moving in a ball pit to continue playing for that player when stepping out.</li>\n<li>If a player is in a ball pit or the game thinks you are, they can look down and be able to grab endless balls from around them.</li></ul>\n<h3>Media &amp; references</h3>\n<ul><li>The name of the hospital's shark mascot Bruce might be a reference to the movie <a href=\"https://en.wikipedia.org/wiki/Finding_Nemo\" rel=\"noopener nofollow\" target=\"_blank\">Finding Nemo</a>, which has a great white shark named Bruce.</li>\n<li>The \"SMILE!\" poster is a clear reference to the cover of the movie <a href=\"https://en.wikipedia.org/wiki/Jaws_(film)\" rel=\"noopener nofollow\" target=\"_blank\">Jaws</a>.</li></ul>\n<h3>Level inspiration</h3>\n<ul><li>This level is based on the Backrooms level, \"<a href=\"https://backrooms-wiki.wikidot.com/level-421\" rel=\"noopener nofollow\" target=\"_blank\">Level 421 - Plastic Mariana</a>\" from the Backrooms wikidot.\n<ul><li>The children's hospital and Bruce mascot parts of the level seem to be original, as they are not apart of the original level.</li></ul></li></ul>",
      "title": "Trivia"
     }
    ],
@@ -4510,7 +4775,7 @@
      "title": "Entrances & Exits"
     },
     {
-     "html": "<ul><li>Originally, this Level was actually the rest of the <a href=\"#APP#/levels/level-188/\">Level 188</a> Courtyard, and Fancy thought it looked too generic. Then, he added Level 🗿 but just ended up making <a href=\"#APP#/levels/level-0-11/\">Level 0.11</a> instead because of how similar they look. However, the <a href=\"#APP#/entities/moai-statue/\">Moai Statues</a> were still included throughout the Level in open areas. After awhile of the <a href=\"#APP#/entities/moai-statue/\">Statues</a> being in the Level, he thought they looked absolutely ridiculous, and then he just deleted them all, resulting in the Level to become <a href=\"#APP#/levels/level-0-11/\">Level 0.11</a>.</li>\n<li>This is currently the only Level to have been Scrapped.</li>\n<li>In the <a href=\"#APP#/levels/level-0-11/\">Level 0.11</a> layer of <a href=\"#APP#/levels/level-55-1/\">Level 55.1</a>, there are <a href=\"#APP#/entities/moai-statue/\">Moai Statues</a> present, which is likely a reference to this Level.</li></ul>",
+     "html": "<ul><li>Originally, this Level was actually the rest of the <a href=\"#APP#/levels/level-188/\">Level 188</a> Courtyard, and Fancy thought it looked too generic. Then, he added Level 🗿 but just ended up making <a href=\"#APP#/levels/level-0-11/\">Level 0.11</a> instead because of how similar they look. However, the Moai Statues were still included throughout the Level in open areas. After awhile of the Statues being in the Level, he thought they looked absolutely ridiculous, and then he just deleted them all, resulting in the Level to become <a href=\"#APP#/levels/level-0-11/\">Level 0.11</a>.</li>\n<li>This is currently the only Level to have been Scrapped.</li>\n<li>In the <a href=\"#APP#/levels/level-0-11/\">Level 0.11</a> layer of <a href=\"#APP#/levels/level-55-1/\">Level 55.1</a>, there are Moai Statues present, which is likely a reference to this Level.</li></ul>",
      "title": "Trivia"
     }
    ],
@@ -4623,176 +4888,6 @@
    "walkthroughHtml": "<h3>Part 1: The Van</h3>\n<p>Once you get to the Layer from <a href=\"#APP#/levels/level-55-1/\">Level 55.1</a>, you must have a <a href=\"#APP#/items/camera/\">Camera</a> with you, and you must find a Damaged Van in the Level. Once you find it, take a Picture of it and the Photo on the <a href=\"#APP#/items/camera/\">Camera</a> will change to the <a href=\"#APP#/entities/bacteria/\">Bacteria</a>.\n</p>\n<h3>Part 2: The Bacteria</h3>\n<p>Once you've taken a Photo of the Van, you must take a Photo of the <a href=\"#APP#/entities/bacteria/\">Bacteria</a>. A good way of doing this is by getting the <a href=\"#APP#/entities/bacteria/\">Bacteria</a> to spot you and hide in a Locker. When the <a href=\"#APP#/entities/bacteria/\">Bacteria</a> walks away, get out of the Locker and get a Photo of it. Once you have taken a Photo of the <a href=\"#APP#/entities/bacteria/\">Bacteria</a>, you can go to the <a href=\"#APP#/levels/level-0-11/\">Level 0.11</a> Layer to continue <a href=\"#APP#/levels/level-55-1/\">Level 55.1</a>.\n</p>"
   },
   {
-   "appearanceHtml": "<p>Level B25 appears to be a modern fancy looking location with chairs, plants, a pool, and other various locations.\n</p>",
-   "difficulty": null,
-   "difficultyLabel": "Unknown",
-   "entities": [],
-   "entrances": [],
-   "exits": [],
-   "exitsRaw": "N/A",
-   "extraSections": [
-    {
-     "html": "<h3>Added in</h3>\n\tAfter Party Update (Upcoming update releasing on December 17th)\n\n\t\t<h3>Made in Devlog</h3>\n\tN/A",
-     "title": "Production"
-    },
-    {
-     "html": "<p>N/A\n</p>",
-     "title": "Mission"
-    },
-    {
-     "html": "<p>N/A\n</p>",
-     "title": "Items"
-    },
-    {
-     "html": "<p>N/A\n</p>",
-     "title": "Entities"
-    },
-    {
-     "html": "<p>Only two objects have been seen to be in this level. These objects are:\n</p>\n<ul><li>Doors</li>\n<li>Note</li></ul>",
-     "title": "Objects"
-    },
-    {
-     "html": "<h3>Entrances</h3>\n<ul><li>N/A</li></ul>\n<h3>Exits</h3>\n<ul><li>N/A</li></ul>",
-     "title": "Entrances & Exits"
-    },
-    {
-     "html": "<table>\n<tbody><tr>\n<th><b>Date</b>\n</th>\n<th><b>Origin</b>\n</th>\n<th><b>Image</b>\n</th>\n<th><b>Description</b>\n</th>\n<th><b>Source</b>\n</th></tr>\n<tr>\n<td>November 13, 2026\n</td>\n<td>NEW LEVEL TEASERS -  After Party Update Steam post\n</td>\n<td><img src=\"#IMG#/images/levels/level-b25/body-2.png\" alt=\"NEW LEVEL TEASERS - After Party Update\" width=\"272\" height=\"151\">\n</td>\n<td>The level was revealed for the first time with two pictures under the name \"██25\", and the reveal that it will be apart of the \"After Party Update\".\n</td>\n<td><a href=\"https://store.steampowered.com/news/app/1943950/view/684144535690806175\" rel=\"noopener nofollow\" target=\"_blank\">Post (Steam)</a>\n</td></tr>\n<tr>\n<td>November 14th, 2026\n</td>\n<td><a href=\"https://www.tiktok.com/@escapethebackroomsgame\" rel=\"noopener nofollow\" target=\"_blank\">Escape the Backrooms TikTok account</a>\n</td>\n<td>N/A\n</td>\n<td>A look at a room with a computer and a \"Relax You're Here Forever\" message are shown.\n</td>\n<td><a href=\"https://www.tiktok.com/@escapethebackroomsgame/video/7707710669835062550\" rel=\"noopener nofollow\" target=\"_blank\">Video (TikTok)</a>\n</td></tr>\n<tr>\n<td>November 24th, 2026\n</td>\n<td><a href=\"https://www.tiktok.com/@escapethebackroomsgame\" rel=\"noopener nofollow\" target=\"_blank\">Escape the Backrooms TikTok account</a>\n</td>\n<td>N/A\n</td>\n<td>New footage of the level is shown throughout the video. The video caption reads \"we all have our loops...\".\n</td>\n<td><a href=\"https://www.tiktok.com/@escapethebackroomsgame/video/7710289558679620886\" rel=\"noopener nofollow\" target=\"_blank\">Video (TikTok)</a>\n</td></tr>\n<tr>\n<td>December 9th, 2026\n</td>\n<td><a href=\"https://www.tiktok.com/@escapethebackroomsgame\" rel=\"noopener nofollow\" target=\"_blank\">Escape the Backrooms TikTok account</a>\n</td>\n<td>N/A\n</td>\n<td>The release date of the update the level is going to be apart of is revealed along with footage of the houses area opening into <a href=\"#APP#/levels/the-afterparty/\">The Afterparty</a> at the beginning, the level's name revealed to be Level B25, footage of a big room with a bunch of chairs and plants, and the caption \"TAKE A SEAT IN LEVEL B25\".\n</td>\n<td><a href=\"https://www.tiktok.com/@escapethebackroomsgame/video/7717325978220891414\" rel=\"noopener nofollow\" target=\"_blank\">Video (TikTok)</a>\n</td></tr></tbody></table>",
-     "title": "History"
-    },
-    {
-     "html": "<h3>The level</h3>\n<ul><li>Various messages seen throughout the level, the currently known ones include \"Relax You're Here Forever\", and \"Same Furniture Different Reality.\" on a framed picture.</li>\n<li>A look at the doors room of the level from another angle can be seen on the cover of the Steam post where the level was announced, which reveals that there's a pool in the middle of it.</li></ul>",
-     "title": "Trivia"
-    }
-   ],
-   "hazards": [],
-   "id": "level-b25",
-   "images": [
-    {
-     "file": "levels/level-b25/hero.webp",
-     "height": 450,
-     "role": "hero",
-     "sourceFile": "File:██25 Teaser GIF 2.gif",
-     "width": 800
-    },
-    {
-     "file": "levels/level-b25/thumb.webp",
-     "height": 180,
-     "role": "thumb",
-     "sourceFile": "File:██25 Teaser GIF 2.gif",
-     "width": 320
-    },
-    {
-     "file": "levels/level-b25/body-2.png",
-     "height": 151,
-     "role": "body",
-     "sourceFile": "File:NEW LEVEL TEASERS - After Party Update.png",
-     "width": 272
-    }
-   ],
-   "items": [],
-   "kind": "upcoming",
-   "leadHtml": "<b>\"Then I suggest looking away because this is what it looks like in-game.\"</b>\n<p>This page is about an upcoming addition to Escape the Backrooms and contains spoilers, so be warned!<b></b>\n</p>\n\n<p><i>\"TAKE A SEAT IN LEVEL B25\"</i>\n</p><p><small>- The level's name reveal in the <a href=\"https://www.tiktok.com/@escapethebackroomsgame/video/7717325978220891414\" rel=\"noopener nofollow\" target=\"_blank\">After Party Update trailer</a>.</small>\n</p>",
-   "name": "Level B25",
-   "order": null,
-   "part": null,
-   "sanity": null,
-   "secretParentId": null,
-   "sourceUrl": "https://escapethebackrooms.fandom.com/wiki/Level_B25",
-   "subtitle": null,
-   "summary": "Level B25 appears to be a modern fancy looking location with chairs, plants, a pool, and other various locations.",
-   "walkthroughHtml": null
-  },
-  {
-   "appearanceHtml": "<p>The Afterparty is a series of abandoned and strange fancy rooms with various party things such as cake, Balloons, playgrounds, and dead <a href=\"#APP#/entities/partypooper/\">Partypoopers</a>.\n</p>",
-   "difficulty": null,
-   "difficultyLabel": "Unknown",
-   "entities": [
-    "partygoer",
-    "partypooper"
-   ],
-   "entrances": [],
-   "exits": [],
-   "exitsRaw": "N/A",
-   "extraSections": [
-    {
-     "html": "<h3>Added in</h3>\n\tAfter Party Update (Upcoming update releasing on December 17th)\n\n\t\t<h3>Made in Devlog</h3>\n\t<a href=\"https://www.youtube.com/watch?v=vgVEkrmMycA&amp;t=31s\" rel=\"noopener nofollow\" target=\"_blank\">13</a>",
-     "title": "Production"
-    },
-    {
-     "html": "<p>N/A\n</p>",
-     "title": "Mission"
-    },
-    {
-     "html": "<p>N/A\n</p>",
-     "title": "Items"
-    },
-    {
-     "html": "<p>Only one entity is confirmed to be present in the level, but dead. This entity is:\n</p>\n<ul><li><a href=\"#APP#/entities/partypooper/\">Partypooper</a></li></ul>",
-     "title": "Entities"
-    },
-    {
-     "html": "<p>Only three objects have been seen to be in this level. This object is:\n</p>\n<ul><li>Doors</li>\n<li>Balloons</li>\n<li>Slides</li></ul>",
-     "title": "Objects"
-    },
-    {
-     "html": "<h3>Entrances</h3>\n<ul><li>N/A</li></ul>\n<h3>Exits</h3>\n<ul><li>N/A</li></ul>",
-     "title": "Entrances & Exits"
-    },
-    {
-     "html": "<table>\n<tbody><tr>\n<th><b>Date</b>\n</th>\n<th><b>Origin</b>\n</th>\n<th><b>Image</b>\n</th>\n<th><b>Description</b>\n</th>\n<th><b>Source</b>\n</th></tr>\n<tr>\n<td>June 19, 2026\n</td>\n<td><a href=\"https://www.youtube.com/watch?v=vgVEkrmMycA\" rel=\"noopener nofollow\" target=\"_blank\">I Spent a 4 YEARS Turning the Backrooms into a GAME...</a>\n</td>\n<td><img src=\"#IMG#/images/levels/the-afterparty/body-3.jpg\" alt=\"I Spent a 4 YEARS Turning the Backrooms into a GAME... Thumbnail\" width=\"640\" height=\"360\">\n</td>\n<td>Fancy discussed a few things about the level in this devlog.\n</td>\n<td><a href=\"https://www.youtube.com/watch?v=vgVEkrmMycA&amp;t=31s\" rel=\"noopener nofollow\" target=\"_blank\">Video scene (YouTube)</a>\n</td></tr>\n<tr>\n<td>October 1, 2026\n</td>\n<td><a href=\"https://store.steampowered.com/news/app/1943950/view/692022026548805864?l=english\" rel=\"noopener nofollow\" target=\"_blank\">Steam post</a>\n</td>\n<td>N/A\n</td>\n<td>It is revealed that something will be announced for Escape the Backrooms at <a href=\"https://iii-initiative.com/en/\" rel=\"noopener nofollow\" target=\"_blank\">The Triple-i Initiative</a>.\n</td>\n<td><a href=\"https://store.steampowered.com/news/app/1943950/view/692022026548805864?l=english\" rel=\"noopener nofollow\" target=\"_blank\">Post (Steam)</a>\n</td></tr>\n<tr>\n<td>October 8, 2026\n</td>\n<td><a href=\"https://www.youtube.com/watch?v=LVlyMMWeXfQ\" rel=\"noopener nofollow\" target=\"_blank\">The Triple-i Initiative October 2026</a>\n</td>\n<td><img src=\"#IMG#/images/levels/the-afterparty/body-4.jpg\" alt=\"Escape the Backrooms - After Party Update Trailer Thumbnail\" width=\"640\" height=\"360\">\n</td>\n<td>A trailer for the release date of The Afterparty and more unconfirmed new levels was released during <a href=\"https://iii-initiative.com/en/\" rel=\"noopener nofollow\" target=\"_blank\">The Triple-i Initiative</a>.\n</td>\n<td><a href=\"https://www.youtube.com/watch?v=csuzytGT-G0\" rel=\"noopener nofollow\" target=\"_blank\">Trailer (YouTube)</a>\n</td></tr>\n<tr>\n<td>November 3rd, 2026\n</td>\n<td><a href=\"https://www.tiktok.com/@escapethebackroomsgame\" rel=\"noopener nofollow\" target=\"_blank\">Escape the Backrooms TikTok account</a>\n</td>\n<td>N/A\n</td>\n<td>New images of presumably The Afterparty are shown throughout the video with the level under the name \"Level [REDACTED]\".\n</td>\n<td><a href=\"https://www.tiktok.com/@escapethebackroomsgame/video/7703983291015236886\" rel=\"noopener nofollow\" target=\"_blank\">Video (TikTok)</a>\n</td></tr>\n<tr>\n<td>November 10th, 2026\n</td>\n<td><a href=\"https://www.tiktok.com/@escapethebackroomsgame\" rel=\"noopener nofollow\" target=\"_blank\">Escape the Backrooms TikTok account</a>\n</td>\n<td>N/A\n</td>\n<td>More new footage of presumably The Afterparty was shown throughout the video with the level still under the name \"Level [REDACTED]\".\n</td>\n<td><a href=\"https://www.tiktok.com/@escapethebackroomsgame/video/7706544215823584534\" rel=\"noopener nofollow\" target=\"_blank\">Video (TikTok)</a>\n</td></tr></tbody></table>",
-     "title": "History"
-    },
-    {
-     "html": "<h3>The level</h3>\n<ul><li>In Fancy's 13th Escape the Backrooms devlog, it was said that the level is a class variable danger level, which means the actual danger of the level is uncertain. No level in the game so far has been a class variable, however.</li>\n<li>This is the only level planned to release in the After Party Update that has been discussed in a Fancy Devlog so far.</li>\n<li>This level had a partially dedicated <a href=\"https://www.youtube.com/watch?v=csuzytGT-G0\" rel=\"noopener nofollow\" target=\"_blank\">trailer</a> for it.\n<ul><li>This is one of the only two levels to have its own trailer, the other being <a href=\"#APP#/levels/level-421/\">Level 421</a>.</li></ul></li></ul>\n<h3>Production facts</h3>\n<ul><li>The highlighted wiki text when Fancy explained this level in his 13th Escape the Backrooms devlog reads, \"<b>The Afterparty</b> appears to be an abandoned series of party rooms. Popped balloons, deflated balloons, unpopped balloons, and birthday cakes can be found all around the level.\". What Fancy said is, \"which appears to be an abandoned series of party rooms with balloons and birthday cakes found all around.\".</li>\n<li>In Fancy's 13th Escape the Backrooms devlog, Fancy described the party rooms as \"super liminal rooms with tables that kind of remind you of the ones you'd see at a party\".</li></ul>\n<h3>Lore &amp; theories</h3>\n<ul><li>In Fancy's 13th Escape the Backrooms devlog, Fancy said the lore of this level is that \"after the Partygoers won the Fun War, they threw the craziest party in Backrooms history\" and that \"word around the Backrooms is that the Partygoers really know how to have a good time.\". Right after this in that same devlog, a montage plays of the Partygoers partying in the <a href=\"#APP#/levels/level-fun-plus/\">Level Fun+</a> arcade sector, <a href=\"#APP#/levels/level-52/\">Level 52</a> and The Afterparty while the song \"<a href=\"https://www.youtube.com/watch?v=NWCNpCHeMf0\" rel=\"noopener nofollow\" target=\"_blank\">BACK2BACK</a>\" plays.</li></ul>\n<h3>Level inspiration</h3>\n<ul><li>This level is based on the Backrooms level \"<a href=\"https://backrooms-freewriting.fandom.com/wiki/The_Afterparty\" rel=\"noopener nofollow\" target=\"_blank\">The Afterparty</a>\".</li></ul>",
-     "title": "Trivia"
-    }
-   ],
-   "hazards": [],
-   "id": "the-afterparty",
-   "images": [
-    {
-     "file": "levels/the-afterparty/hero.png",
-     "height": 450,
-     "role": "hero",
-     "sourceFile": "File:The Afterparty Party Room.png",
-     "width": 800
-    },
-    {
-     "file": "levels/the-afterparty/thumb.png",
-     "height": 180,
-     "role": "thumb",
-     "sourceFile": "File:The Afterparty Party Room.png",
-     "width": 320
-    },
-    {
-     "file": "levels/the-afterparty/body-3.jpg",
-     "height": 360,
-     "role": "body",
-     "sourceFile": "File:I Spent a 4 YEARS Turning the Backrooms into a GAME... Thumbnail.jpg",
-     "width": 640
-    },
-    {
-     "file": "levels/the-afterparty/body-4.jpg",
-     "height": 360,
-     "role": "body",
-     "sourceFile": "File:Escape the Backrooms - After Party Update Trailer Thumbnail.jpg",
-     "width": 640
-    }
-   ],
-   "items": [],
-   "kind": "upcoming",
-   "leadHtml": "<b>\"Then I suggest looking away because this is what it looks like in-game.\"</b>\n<p>This page is about an upcoming addition to Escape the Backrooms and contains spoilers, so be warned!<b></b>\n</p>\n\n<b>\"All hail Plankton!\"</b>\n<p>This page is about something connected to the lore of Escape the Backrooms and likely contains theories.<b></b>\n</p>\n\n<p><i>\"So the lore behind this level is that after the <a href=\"#APP#/entities/partygoer/\">Partygoers</a> won The Fun War, they threw the craziest party in Backrooms history\"</i>\n</p><p><small>- Fancy in his <a href=\"https://www.youtube.com/watch?v=vgVEkrmMycA\" rel=\"noopener nofollow\" target=\"_blank\">13th</a> Escape the Backrooms Devlog.</small>\n</p>",
-   "name": "The Afterparty",
-   "order": null,
-   "part": null,
-   "sanity": null,
-   "secretParentId": null,
-   "sourceUrl": "https://escapethebackrooms.fandom.com/wiki/The_Afterparty",
-   "subtitle": null,
-   "summary": "The Afterparty is a series of abandoned and strange fancy rooms with various party things such as cake, Balloons, playgrounds, and dead Partypoopers .",
-   "walkthroughHtml": null
-  },
-  {
    "appearanceHtml": "<p>This level appears to be either a parking lot, a highway lit up with many streetlights, or something else due to the fact that it it hard to tell. The level seems to take place at night.\n</p>",
    "difficulty": null,
    "difficultyLabel": "Unknown",
@@ -4866,86 +4961,6 @@
    "sourceUrl": "https://escapethebackrooms.fandom.com/wiki/Unknown_Dark_Level",
    "subtitle": null,
    "summary": "This level appears to be either a parking lot, a highway lit up with many streetlights, or something else due to the fact that it it hard to tell. The level seems to take place at night.",
-   "walkthroughHtml": null
-  },
-  {
-   "appearanceHtml": "<p>Winter Playpark appears to be an outside environment at night with a red sky, snow covering the ground, trees, and a gas station within the snowy fields.\n</p>",
-   "difficulty": null,
-   "difficultyLabel": "Unknown",
-   "entities": [],
-   "entrances": [],
-   "exits": [],
-   "exitsRaw": "N/A",
-   "extraSections": [
-    {
-     "html": "<h3>Added in</h3>\n\tAfter Party Update (Upcoming update releasing on December 17th)\n\n\t\t<h3>Made in Devlog</h3>\n\tN/A",
-     "title": "Production"
-    },
-    {
-     "html": "<p>N/A\n</p>",
-     "title": "Mission"
-    },
-    {
-     "html": "<p>N/A\n</p>",
-     "title": "Items"
-    },
-    {
-     "html": "<p>N/A\n</p>",
-     "title": "Entities"
-    },
-    {
-     "html": "<p>N/A\n</p>",
-     "title": "Objects"
-    },
-    {
-     "html": "<h3>Entrances</h3>\n<ul><li>N/A</li></ul>\n<h3>Exits</h3>\n<ul><li>N/A</li></ul>",
-     "title": "Entrances & Exits"
-    },
-    {
-     "html": "<table>\n<tbody><tr>\n<th><b>Date</b>\n</th>\n<th><b>Origin</b>\n</th>\n<th><b>Image</b>\n</th>\n<th><b>Description</b>\n</th>\n<th><b>Source</b>\n</th></tr>\n<tr>\n<td>November 13, 2026\n</td>\n<td>NEW LEVEL TEASERS -  After Party Update Steam post\n</td>\n<td><img src=\"#IMG#/images/levels/winter-playpark/body-2.png\" alt=\"NEW LEVEL TEASERS - After Party Update\" width=\"272\" height=\"151\">\n</td>\n<td>The level was revealed for the first time with three pictures under the name \"████████ Winter ████████\", and the reveal that it will be apart of the \"After Party Update\".\n</td>\n<td><a href=\"https://store.steampowered.com/news/app/1943950/view/684144535690806175\" rel=\"noopener nofollow\" target=\"_blank\">Post (Steam)</a>\n</td></tr>\n<tr>\n<td>November 14th, 2026\n</td>\n<td><a href=\"https://www.tiktok.com/@escapethebackroomsgame\" rel=\"noopener nofollow\" target=\"_blank\">Escape the Backrooms TikTok account</a>\n</td>\n<td>N/A\n</td>\n<td>A look at a concrete interior with what appears to be a map of the level with red lights on it, a note, and a fireplace are shown.\n</td>\n<td><a href=\"https://www.tiktok.com/@escapethebackroomsgame/video/7707710669835062550\" rel=\"noopener nofollow\" target=\"_blank\">Video (TikTok)</a>\n</td></tr>\n<tr>\n<td>November 17th, 2026\n</td>\n<td><a href=\"https://www.tiktok.com/@escapethebackroomsgame\" rel=\"noopener nofollow\" target=\"_blank\">Escape the Backrooms TikTok account</a>\n</td>\n<td>N/A\n</td>\n<td>New footage of the level is shown throughout the video. The video caption reads \"M.E.G has recieved a new transmission, picking up Level [REDACTED] More information to follow\".\n</td>\n<td><a href=\"https://www.tiktok.com/@escapethebackroomsgame/video/7709164943450328342\" rel=\"noopener nofollow\" target=\"_blank\">Video (TikTok)</a>\n</td></tr>\n<tr>\n<td>November 28th, 2026\n</td>\n<td><a href=\"https://www.tiktok.com/@escapethebackroomsgame\" rel=\"noopener nofollow\" target=\"_blank\">Escape the Backrooms TikTok account</a>\n</td>\n<td>N/A\n</td>\n<td>New footage of the level is shown throughout the video with a caption in the video that reads \"it's winter in the backrooms\". The video caption reads \"get your big coat, winter is coming\".\n</td>\n<td><a href=\"https://www.tiktok.com/@escapethebackroomsgame/video/7712873149586590998\" rel=\"noopener nofollow\" target=\"_blank\">Video (TikTok)</a>\n</td></tr>\n<tr>\n<td>December 8th, 2026\n</td>\n<td><a href=\"https://www.tiktok.com/@escapethebackroomsgame\" rel=\"noopener nofollow\" target=\"_blank\">Escape the Backrooms TikTok account</a>\n</td>\n<td>N/A\n</td>\n<td>A fireplace in the level is seen throughout the video with a caption in the video that reads \"come relax by the Backrooms fireplace\" that fades out 9 seconds in. The video caption reads \"the nights are drawing in, come get cosy in the backrooms\".\n</td>\n<td><a href=\"https://www.tiktok.com/@escapethebackroomsgame/video/7715110268656815382\" rel=\"noopener nofollow\" target=\"_blank\">Video (TikTok)</a>\n</td></tr>\n<tr>\n<td>December 9th, 2026\n</td>\n<td><a href=\"https://www.tiktok.com/@escapethebackroomsgame\" rel=\"noopener nofollow\" target=\"_blank\">Escape the Backrooms TikTok account</a>\n</td>\n<td>N/A\n</td>\n<td>The release date of the update the level is going to be apart of is revealed along with the level's name revealed to be Winter Playpark, footage of an area in the forest with a lamppost on a seat, and the caption \"DON'T GET LOST IN WINTER PLAYPARK\".\n</td>\n<td><a href=\"https://www.tiktok.com/@escapethebackroomsgame/video/7717325978220891414\" rel=\"noopener nofollow\" target=\"_blank\">Video (TikTok)</a>\n</td></tr></tbody></table>",
-     "title": "History"
-    },
-    {
-     "html": "<h3>The level</h3>\n<ul><li>A look at the gas station of the level from a closer angle can be seen on the cover of the Steam post where the level was announced.</li></ul>\n<h3>Production facts</h3>\n<ul><li>All three of the level teasers from the Steam post where the level was announced have a unreal engine error message at the top left corner.</li></ul>\n<h3>Inspiration</h3>\n<ul><li>This level is based on the Backrooms level \"<a href=\"https://backrooms-wiki.wikidot.com/level-298\" rel=\"noopener nofollow\" target=\"_blank\">Level 298: Winter Playpark</a>\" from the Backrooms wikidot.\n<ul><li>The name Level 298 first appeared on the Lost in Transit cosmetic from the Character Select on a box.</li></ul></li></ul>",
-     "title": "Trivia"
-    }
-   ],
-   "hazards": [],
-   "id": "winter-playpark",
-   "images": [
-    {
-     "file": "levels/winter-playpark/hero.webp",
-     "height": 450,
-     "role": "hero",
-     "sourceFile": "File:████████ Winter ████████ Teaser GIF 2.gif",
-     "width": 800
-    },
-    {
-     "file": "levels/winter-playpark/thumb.webp",
-     "height": 180,
-     "role": "thumb",
-     "sourceFile": "File:████████ Winter ████████ Teaser GIF 2.gif",
-     "width": 320
-    },
-    {
-     "file": "levels/winter-playpark/body-2.png",
-     "height": 151,
-     "role": "body",
-     "sourceFile": "File:NEW LEVEL TEASERS - After Party Update.png",
-     "width": 272
-    }
-   ],
-   "items": [],
-   "kind": "upcoming",
-   "leadHtml": "<b>\"Then I suggest looking away because this is what it looks like in-game.\"</b>\n<p>This page is about an upcoming addition to Escape the Backrooms and contains spoilers, so be warned!<b></b>\n</p>\n\n<p><i>\"DON'T GET LOST IN WINTER PLAYPARK\"</i>\n</p><p><small>- The level's name reveal in the <a href=\"https://www.tiktok.com/@escapethebackroomsgame/video/7717325978220891414\" rel=\"noopener nofollow\" target=\"_blank\">After Party Update trailer</a>.</small>\n</p>",
-   "name": "Winter Playpark",
-   "order": null,
-   "part": null,
-   "sanity": null,
-   "secretParentId": null,
-   "sourceUrl": "https://escapethebackrooms.fandom.com/wiki/Winter_Playpark",
-   "subtitle": null,
-   "summary": "Winter Playpark appears to be an outside environment at night with a red sky, snow covering the ground, trees, and a gas station within the snowy fields.",
    "walkthroughHtml": null
   }
  ]

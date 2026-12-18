@@ -1,7 +1,7 @@
 {
  "$meta": {
-  "count": 32,
-  "fetchedAt": "2026-12-17T10:46:56+00:00",
+  "count": 33,
+  "fetchedAt": "2026-12-18T10:16:57+00:00",
   "license": "CC BY-SA 3.0",
   "source": "https://escapethebackrooms.fandom.com"
  },
@@ -1082,6 +1082,63 @@
    "survival": null
   },
   {
+   "dangerLabel": "Unknown",
+   "id": "monstrous-bird",
+   "images": [
+    {
+     "file": "entities/monstrous-bird/hero.png",
+     "height": 365,
+     "role": "hero",
+     "sourceFile": "File:Giant Bird Entity.png",
+     "width": 247
+    },
+    {
+     "file": "entities/monstrous-bird/thumb.png",
+     "height": 365,
+     "role": "thumb",
+     "sourceFile": "File:Giant Bird Entity.png",
+     "width": 247
+    },
+    {
+     "file": "entities/monstrous-bird/body-3.jpg",
+     "height": 360,
+     "role": "body",
+     "sourceFile": "File:I Spent a 4 YEARS Turning the Backrooms into a GAME... Thumbnail.jpg",
+     "width": 640
+    }
+   ],
+   "levels": [
+    "level-421"
+   ],
+   "name": "Monstrous Bird",
+   "sections": [
+    {
+     "html": "<p>The entity appears to be a dark, giant human-sized creature with glowing blue eyes and something on its head. It also has two really long fingers on its hand.\n</p>",
+     "title": "Appearance"
+    },
+    {
+     "html": "<p>It's unknown for certain where the entity will be, although it will likely be in the new level Fancy mentioned when it appeared considering this entity has never been seen before, and it wouldn't appear for no reason at that moment. It might also be in <a href=\"#APP#/levels/level-5/\">Level 5</a> considering that's where it appeared at. \n</p>",
+     "title": "Location"
+    },
+    {
+     "html": "<p>N/A\n</p>",
+     "title": "Behavior"
+    },
+    {
+     "html": "<table>\n<tbody><tr>\n<th><b>Date</b>\n</th>\n<th><b>Origin</b>\n</th>\n<th><b>Image</b>\n</th>\n<th><b>Description</b>\n</th>\n<th><b>Source</b>\n</th></tr>\n<tr>\n<td>June 19, 2026\n</td>\n<td><a href=\"https://www.youtube.com/watch?v=vgVEkrmMycA\" rel=\"noopener nofollow\" target=\"_blank\">I Spent a 4 YEARS Turning the Backrooms into a GAME...</a>\n</td>\n<td><img src=\"#IMG#/images/entities/monstrous-bird/body-3.jpg\" alt=\"I Spent a 4 YEARS Turning the Backrooms into a GAME... Thumbnail\" width=\"640\" height=\"360\">\n</td>\n<td>As Fancy is mentioning his favorite new level in the next update, the entity appears for a second in the back.\n</td>\n<td><a href=\"https://www.youtube.com/watch?v=vgVEkrmMycA&amp;t=409s\" rel=\"noopener nofollow\" target=\"_blank\">Video scene (YouTube)</a>\n</td></tr></tbody></table>",
+     "title": "History"
+    },
+    {
+     "html": "<h3>Speculation</h3>\n<ul><li>There are a couple possibilities on what this entity is:\n<ul><li>The first and strongest possibility is <a href=\"https://backrooms-wiki.wikidot.com/entity-18\" rel=\"noopener nofollow\" target=\"_blank\">The Beast of Level 5</a>, which has a few points:\n<ul><li>Fancy was in Level 5 where it appeared, the main level the beast resides in on the Backrooms Wikidot.</li>\n<li>Its head kind of looks like the head of the beast when you look at just the head.</li>\n<li>It looks like it might be wearing a suit or some sort of clothing when looking at the back of it.</li>\n<li>If the beast is the entity, then the level Fancy was saying is his favorite in the update might be <a href=\"https://backrooms-wiki.wikidot.com/level-5-1\" rel=\"noopener nofollow\" target=\"_blank\">Level 5.1</a>, since if it's being added to the game, it would make sense that that's what would lead to the beast's addition.\n<ul><li>To add to the level being Level 5.1, it doesn't sound unrealistic for a level like Level 5.1 to be Fancy's favorite of the new levels.</li></ul></li></ul></li>\n<li>The second biggest possibility is a <a href=\"http://backrooms-mghc.wikidot.com/entity-47\" rel=\"noopener nofollow\" target=\"_blank\">Strangler</a> due to a few points and the entity and Stranglers both sharing some features:\n<ul><li>Both creatures have large beaks, snakelike appendages, and are hunched over.</li>\n<li>If the Strangler is the entity, then the level Fancy was saying is his favorite in the update might be <a href=\"http://backrooms-mghc.wikidot.com/level-58-1\" rel=\"noopener nofollow\" target=\"_blank\">Level 58.1</a>, since that is the main level Stranglers reside in.</li>\n<li>One thing that goes against the possibility of it being a Strangler is that it and its parent level is archived outside of the Backrooms Wikidot where it originates, as entity 47 on the Wikidot is now an entity known as <a href=\"https://backrooms-wiki.wikidot.com/entity-47\" rel=\"noopener nofollow\" target=\"_blank\">Teddy</a>, so it's unclear if Fancy would end up finding the entity because everything within the game seems to come from the Backrooms Wikidot and Fandom wiki.</li></ul></li>\n<li>The third possibility is an updated version of <a href=\"#APP#/entities/jerry/\">Jerry</a>, which has some points for it.\n<ul><li>It somewhat resembles a bird with a beak and a tongue, although it's hard to tell exactly what it is.</li>\n<li>If Jerry was changed to work with the game, this entity is probably how it would be done.</li>\n<li>Its eye color is blue just like Jerry's feathers, although its eyes in Fancy's <a href=\"https://www.youtube.com/watch?v=aFX6-Td1MUQ\" rel=\"noopener nofollow\" target=\"_blank\">7th</a> Escape the Backrooms devlog were red.</li>\n<li>If Jerry is the entity, then the level Fancy was saying is his favorite in the update might be <a href=\"https://backrooms-wiki.wikidot.com/trimmed:level-274\" rel=\"noopener nofollow\" target=\"_blank\">Level 274</a>, since that is the main level Jerry resides in.</li></ul></li></ul></li></ul>",
+     "title": "Trivia"
+    }
+   ],
+   "sourceUrl": "https://escapethebackrooms.fandom.com/wiki/Monstrous_Bird",
+   "species": "N/A",
+   "summary": "\"So the next level i'm going to add is Le-Hold up what's this?\" The topic of this page does not have an official name! So, to make sure the page at least has a title, a conjectural title is in place until an official name is revealed.",
+   "survival": null
+  },
+  {
    "dangerLabel": "Dangerous",
    "id": "mr-kitty",
    "images": [
@@ -1204,7 +1261,7 @@
      "title": "Behavior"
     },
     {
-     "html": "<h3>Do's</h3>\n<ul><li>Throw a <a href=\"#APP#/items/firework/\">Firework</a> directly at them from a safe distance to kill them and not kill yourself from the blast.</li>\n<li>Kill them so you can proceed through the Funhouse Sector.</li>\n<li>Take note of the closest Table to hide under when you're about to kill one.</li></ul>\n<h3>Don'ts</h3>\n<ul><li>Throw a <a href=\"#APP#/items/firework/\">Firework</a> when too close to them.</li>\n<li>Stand out in the open with no intent of hiding or killing one, <a href=\"#APP#/entities/partygoer/\">Partygoers</a> will come after you.</li></ul>",
+     "html": "<h3>Do's</h3>\n<ul><li>Throw a <a href=\"#APP#/items/firework/\">Firework</a> directly at them from a safe distance to kill them and not kill yourself from the blast.</li>\n<li>Kill them so you can proceed through the Funhouse Sector.</li>\n<li>Take note of the closest Table to hide under when you're about to kill one.</li></ul>\n<h3>Don'ts</h3>\n<ul><li>Throw a <a href=\"#APP#/items/firework/\">Firework</a> when too close to them.</li>\n<li>Stand out in the open with no intent of hiding or killing one, Partygoers will come after you.</li></ul>",
      "title": "Do's & Don'ts"
     },
     {
@@ -1256,11 +1313,11 @@
     }
    ],
    "levels": [
+    "afterparty",
     "level-exclamation",
     "level-52",
     "level-fun",
-    "level-fun-plus",
-    "the-afterparty"
+    "level-fun-plus"
    ],
    "name": "Partygoer",
    "sections": [
@@ -1277,7 +1334,7 @@
      "title": "Location"
     },
     {
-     "html": "<h3>Level Fun</h3>\n<p>They will stay standing still looking in a certain direction. If you get too close to one, or one of the Partygoers spots you, all of the nearest Partygoers (along with the one you got too close to) will chase you down. At that point, your only hope is to either hide underneath a Table or run all the way to the exit without getting caught. After you hide, all the Partygoers will return to their original spots. You can also get their attention by popping a bunch of Balloons on a Table.\n</p>\n<h3>Level !</h3>\n<p>In Level !, there is a pack of 6 Partygoers that will be in front of <a href=\"#APP#/entities/smiler/\">The Giant Smiler</a> in the back, and they simply just chase you in this Level. When the player runs through the side hall, one of the partygoers will follow you down the hall and rejoin the group when you exit the hall.\n</p>\n<h3>Level Fun+</h3>\n<h4>The Party &amp; Arcade Sector</h4>\n<p>In the Party Sector in <a href=\"#APP#/levels/level-fun-plus/\">Level Fun+</a>, 3 Partygoers will walk around the area. If one spots you, it will start chasing you. Simply just hide underneath a Table to avoid it. In the dark area of the Arcade Sector, there will only be one Partygoer, and he won't be able to spot you unless you get too close.\n</p>\n<h4>The Funhouse Sector</h4>\n<p>In the Funhouse Sector in <a href=\"#APP#/levels/level-fun-plus/\">Level Fun+</a>, in every room there will be steel doors. If the Party Host in the room spots you or after some time, all of the Partygoers will leave the room and start chasing the player. Simply hide underneath a Table and they will retreat back to the room.\n</p>\n<h3>Level 52</h3>\n<p>In Level 52, you must follow the <a href=\"#APP#/entities/partypooper/\">Partypooper</a> and if he crouches, you must too because it means a Partygoer is nearby. The Partygoers won't move, and if you don't crouch, the Partygoers will come after you and will kill the <a href=\"#APP#/entities/partypooper/\">Partypooper</a> first if you are farther from him.\n</p>",
+     "html": "<h3>Level Fun</h3>\n<p>They will stay standing still looking in a certain direction. If you get too close to one, or one of the Partygoers spots you, all of the nearest Partygoers (along with the one you got too close to) will chase you down. At that point, your only hope is to either hide underneath a Table or run all the way to the exit without getting caught. After you hide, all the Partygoers will return to their original spots. You can also get their attention by popping a bunch of Balloons on a Table.\n</p>\n<h3>Level !</h3>\n<p>In Level !, there is a pack of 6 Partygoers that will be in front of <a href=\"#APP#/entities/smiler/\">The Giant Smiler</a> in the back, and they simply just chase you in this Level. When the player runs through the side hall, one of the partygoers will follow you down the hall and rejoin the group when you exit the hall.\n</p>\n<h3>Level Fun+</h3>\n<h4>The Party &amp; Arcade Sector</h4>\n<p>In the Party Sector in <a href=\"#APP#/levels/level-fun-plus/\">Level Fun+</a>, 3 Partygoers will walk around the area. If one spots you, it will start chasing you. Simply just hide underneath a Table to avoid it. In the dark area of the Arcade Sector, there will only be one Partygoer, and he won't be able to spot you unless you get too close.\n</p>\n<h4>The Funhouse Sector</h4>\n<p>In the Funhouse Sector in <a href=\"#APP#/levels/level-fun-plus/\">Level Fun+</a>, in every room there will be steel doors. If the Party Host in the room spots you or after some time, all of the Partygoers will leave the room and start chasing the player. Simply hide underneath a Table and they will retreat back to the room.\n</p>\n<h3>Level 52</h3>\n<p>In Level 52, you must follow the Partypooper and if he crouches, you must too because it means a Partygoer is nearby. The Partygoers won't move, and if you don't crouch, the Partygoers will come after you and will kill the Partypooper first if you are farther from him.\n</p>",
      "title": "Behavior"
     },
     {
@@ -1333,11 +1390,11 @@
     }
    ],
    "levels": [
+    "afterparty",
     "level-52",
     "level-55-1",
     "level-fun-plus",
-    "level-you-cheated",
-    "the-afterparty"
+    "level-you-cheated"
    ],
    "name": "Partypooper",
    "sections": [
@@ -1721,6 +1778,71 @@
    }
   },
   {
+   "dangerLabel": "Moderate",
+   "id": "snow-angel",
+   "images": [
+    {
+     "file": "entities/snow-angel/hero.png",
+     "height": 508,
+     "role": "hero",
+     "sourceFile": "File:Found Footage Type Snow Angel.png",
+     "width": 598
+    },
+    {
+     "file": "entities/snow-angel/thumb.png",
+     "height": 272,
+     "role": "thumb",
+     "sourceFile": "File:Found Footage Type Snow Angel.png",
+     "width": 320
+    },
+    {
+     "file": "entities/snow-angel/body-1.webp",
+     "height": 360,
+     "role": "body",
+     "sourceFile": "File:████████ Winter ████████ Teaser GIF 1.gif",
+     "width": 640
+    }
+   ],
+   "levels": [],
+   "name": "Snow Angel",
+   "sections": [
+    {
+     "html": "<p>Snow Angels are humanoid, strong creatures with six wings on their backs, sharp toes, and one sideways eye on their face. Snow Angels are invisible and can only be seen with snowballs.\n</p>",
+     "title": "Appearance"
+    },
+    {
+     "html": "<p>This entity can be found in:  \n</p>\n<ul><li><a href=\"#APP#/levels/level-298/\">Level 298 - Winter Playpark</a></li></ul>",
+     "title": "Location"
+    },
+    {
+     "html": "<p>Snow Angels are present nearby structures throughout <a href=\"#APP#/levels/level-298/\">Level 298</a>. They will walk towards a player when nearby one, and their footprints can be seen in the snow. They are always invisible, but if one is hit with a snowball, it will glow blue for a couple seconds before turning invisible again. If a Vest Light is being shined directly at one, it will stay still, scream and eventually break the Vest Light. They can also teleport around every so often. If a Snow Angel reaches a player, they will witness their character freeze and the Snow Angel shrink as it screams. \n</p>",
+     "title": "Behavior"
+    },
+    {
+     "html": "<h3>Do's</h3>\n<ul><li>Look out for a Snow Angel's footprints.</li>\n<li>Carry a Vest Light so you can stun a Snow Angel.</li>\n<li>Keep a supply of snowballs to reveal one if you hear one.</li>\n<li>Use snowballs to reveal one if you hear one but don't know where it's at.</li></ul>\n<h3>Don'ts</h3>\n<ul><li>Explore structures without being cautious of where one could be.</li>\n<li>Keep your inventory full of things that aren't snowballs in case you need to reveal one but can't get a snowball.</li></ul>",
+     "title": "Do's & Don'ts"
+    },
+    {
+     "html": "<h3>Community</h3>\n<ul><li>The Snow Angel's model was found in the game files when the levels planned for the After Party Update were announced.</li></ul>\n<h3>Entity inspiration</h3>\n<ul><li>This entity is based on the level exclusive Snow Angel entities from Backrooms level \"<a href=\"https://backrooms-wiki.wikidot.com/level-298\" rel=\"noopener nofollow\" target=\"_blank\">Level 298: Winter Playpark</a>\" from the Backrooms wikidot.<figure><img src=\"#IMG#/images/entities/snow-angel/body-1.webp\" alt=\"████████ Winter ████████ Teaser GIF 1\" width=\"640\" height=\"360\"><figcaption></figcaption></figure></li></ul>",
+     "title": "Trivia"
+    }
+   ],
+   "sourceUrl": "https://escapethebackrooms.fandom.com/wiki/Snow_Angel",
+   "species": "Snow creature",
+   "summary": "Snow Angels are humanoid, strong creatures with six wings on their backs, sharp toes, and one sideways eye on their face. Snow Angels are invisible and can only be seen with snowballs.",
+   "survival": {
+    "donts": [
+     "Explore structures without being cautious of where one could be.",
+     "Keep your inventory full of things that aren't snowballs in case you need to reveal one but can't get a snowball."
+    ],
+    "dos": [
+     "Look out for a Snow Angel's footprints.",
+     "Carry a Vest Light so you can stun a Snow Angel.",
+     "Keep a supply of snowballs to reveal one if you hear one."
+    ]
+   }
+  },
+  {
    "dangerLabel": "Very Deadly",
    "id": "the-animated-king",
    "images": [
@@ -1947,63 +2069,6 @@
      "Stay close to your team unless you're playing alone so you don't have to swim to them."
     ]
    }
-  },
-  {
-   "dangerLabel": "Unknown",
-   "id": "unknown-dark-entity",
-   "images": [
-    {
-     "file": "entities/unknown-dark-entity/hero.png",
-     "height": 365,
-     "role": "hero",
-     "sourceFile": "File:Giant Bird Entity.png",
-     "width": 247
-    },
-    {
-     "file": "entities/unknown-dark-entity/thumb.png",
-     "height": 365,
-     "role": "thumb",
-     "sourceFile": "File:Giant Bird Entity.png",
-     "width": 247
-    },
-    {
-     "file": "entities/unknown-dark-entity/body-3.jpg",
-     "height": 360,
-     "role": "body",
-     "sourceFile": "File:I Spent a 4 YEARS Turning the Backrooms into a GAME... Thumbnail.jpg",
-     "width": 640
-    }
-   ],
-   "levels": [
-    "level-421"
-   ],
-   "name": "Unknown Dark Entity",
-   "sections": [
-    {
-     "html": "<p>The entity appears to be a dark, giant human-sized creature with glowing blue eyes and something on its head. It also has two really long fingers on its hand.\n</p>",
-     "title": "Appearance"
-    },
-    {
-     "html": "<p>It's unknown for certain where the entity will be, although it will likely be in the new level Fancy mentioned when it appeared considering this entity has never been seen before, and it wouldn't appear for no reason at that moment. It might also be in <a href=\"#APP#/levels/level-5/\">Level 5</a> considering that's where it appeared at. \n</p>",
-     "title": "Location"
-    },
-    {
-     "html": "<p>N/A\n</p>",
-     "title": "Behavior"
-    },
-    {
-     "html": "<table>\n<tbody><tr>\n<th><b>Date</b>\n</th>\n<th><b>Origin</b>\n</th>\n<th><b>Image</b>\n</th>\n<th><b>Description</b>\n</th>\n<th><b>Source</b>\n</th></tr>\n<tr>\n<td>June 19, 2026\n</td>\n<td><a href=\"https://www.youtube.com/watch?v=vgVEkrmMycA\" rel=\"noopener nofollow\" target=\"_blank\">I Spent a 4 YEARS Turning the Backrooms into a GAME...</a>\n</td>\n<td><img src=\"#IMG#/images/entities/unknown-dark-entity/body-3.jpg\" alt=\"I Spent a 4 YEARS Turning the Backrooms into a GAME... Thumbnail\" width=\"640\" height=\"360\">\n</td>\n<td>As Fancy is mentioning his favorite new level in the next update, the entity appears for a second in the back.\n</td>\n<td><a href=\"https://www.youtube.com/watch?v=vgVEkrmMycA&amp;t=409s\" rel=\"noopener nofollow\" target=\"_blank\">Video scene (YouTube)</a>\n</td></tr></tbody></table>",
-     "title": "History"
-    },
-    {
-     "html": "<h3>Speculation</h3>\n<ul><li>There are a couple possibilities on what this entity is:\n<ul><li>The first and strongest possibility is <a href=\"https://backrooms-wiki.wikidot.com/entity-18\" rel=\"noopener nofollow\" target=\"_blank\">The Beast of Level 5</a>, which has a few points:\n<ul><li>Fancy was in Level 5 where it appeared, the main level the beast resides in on the Backrooms Wikidot.</li>\n<li>Its head kind of looks like the head of the beast when you look at just the head.</li>\n<li>It looks like it might be wearing a suit or some sort of clothing when looking at the back of it.</li>\n<li>If the beast is the entity, then the level Fancy was saying is his favorite in the update might be <a href=\"https://backrooms-wiki.wikidot.com/level-5-1\" rel=\"noopener nofollow\" target=\"_blank\">Level 5.1</a>, since if it's being added to the game, it would make sense that that's what would lead to the beast's addition.\n<ul><li>To add to the level being Level 5.1, it doesn't sound unrealistic for a level like Level 5.1 to be Fancy's favorite of the new levels.</li></ul></li></ul></li>\n<li>The second biggest possibility is a <a href=\"http://backrooms-mghc.wikidot.com/entity-47\" rel=\"noopener nofollow\" target=\"_blank\">Strangler</a> due to a few points and the entity and Stranglers both sharing some features:\n<ul><li>Both creatures have large beaks, snakelike appendages, and are hunched over.</li>\n<li>If the Strangler is the entity, then the level Fancy was saying is his favorite in the update might be <a href=\"http://backrooms-mghc.wikidot.com/level-58-1\" rel=\"noopener nofollow\" target=\"_blank\">Level 58.1</a>, since that is the main level Stranglers reside in.</li>\n<li>One thing that goes against the possibility of it being a Strangler is that it and its parent level is archived outside of the Backrooms Wikidot where it originates, as entity 47 on the Wikidot is now an entity known as <a href=\"https://backrooms-wiki.wikidot.com/entity-47\" rel=\"noopener nofollow\" target=\"_blank\">Teddy</a>, so it's unclear if Fancy would end up finding the entity because everything within the game seems to come from the Backrooms Wikidot and Fandom wiki.</li></ul></li>\n<li>The third possibility is an updated version of <a href=\"#APP#/entities/jerry/\">Jerry</a>, which has some points for it.\n<ul><li>It somewhat resembles a bird with a beak and a tongue, although it's hard to tell exactly what it is.</li>\n<li>If Jerry was changed to work with the game, this entity is probably how it would be done.</li>\n<li>Its eye color is blue just like Jerry's feathers, although its eyes in Fancy's <a href=\"https://www.youtube.com/watch?v=aFX6-Td1MUQ\" rel=\"noopener nofollow\" target=\"_blank\">7th</a> Escape the Backrooms devlog were red.</li>\n<li>If Jerry is the entity, then the level Fancy was saying is his favorite in the update might be <a href=\"https://backrooms-wiki.wikidot.com/trimmed:level-274\" rel=\"noopener nofollow\" target=\"_blank\">Level 274</a>, since that is the main level Jerry resides in.</li></ul></li></ul></li></ul>",
-     "title": "Trivia"
-    }
-   ],
-   "sourceUrl": "https://escapethebackrooms.fandom.com/wiki/Unknown_Dark_Entity",
-   "species": "N/A",
-   "summary": "\"So the next level i'm going to add is Le-Hold up what's this?\" The topic of this page does not have an official name! So, to make sure the page at least has a title, a conjectural title is in place until an official name is revealed.",
-   "survival": null
   },
   {
    "dangerLabel": "Friendly",
